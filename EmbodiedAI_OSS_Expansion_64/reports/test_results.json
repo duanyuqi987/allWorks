@@ -1,0 +1,35 @@
+{
+  "incoming_records": 64,
+  "original_existing": 95,
+  "identity": {
+    "new_verified": 55,
+    "existing": 7,
+    "duplicate_new": 2
+  },
+  "stages": {
+    "checkout": {
+      "blocked": 11,
+      "pending": 44
+    },
+    "environment": {
+      "pending": 55
+    },
+    "analysis": {
+      "pending": 55
+    },
+    "offline": {
+      "pending": 55
+    },
+    "official": {
+      "pending": 55
+    },
+    "upstream_tests": {
+      "pending": 55
+    },
+    "automation": {
+      "pending": 55
+    }
+  },
+  "baseline_alias_unchecked": [],
+  "final_unique_total": 150
+}
