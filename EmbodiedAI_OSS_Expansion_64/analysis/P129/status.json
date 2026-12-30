@@ -1,0 +1,38 @@
+{
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "offline": "passed",
+  "upstream_tests": "not_applicable",
+  "automation": "passed",
+  "summary": "原 Spot 类和固定 URDF 在 PyBullet DIRECT 运行站姿 100 步，12 路仿真电机、末态 4 个接触，重复基座高度误差 0。",
+  "blockers": [],
+  "evidence": {
+    "analysis": [
+      "analysis/P129/SOURCE_MAP.md"
+    ],
+    "environment": [
+      "runs/W58/P129/20261230T073048Z-env.HJBBRO/exit-code.txt",
+      "runs/W58/P129/20261230T073048Z-env.HJBBRO/stdout.log",
+      "runs/W58/P129/20261230T073048Z-env.HJBBRO/argv.sh"
+    ],
+    "official": [
+      "runs/W58/P129/20261230T072833Z-official.XvWOrn/exit-code.txt",
+      "runs/W58/P129/20261230T072833Z-official.XvWOrn/stdout.log",
+      "runs/W58/P129/20261230T072833Z-official.XvWOrn/argv.sh"
+    ],
+    "offline": [
+      "runs/W58/P129/20261230T073048Z-offline.7l606B/exit-code.txt",
+      "runs/W58/P129/20261230T073048Z-offline.7l606B/stdout.log",
+      "runs/W58/P129/20261230T073048Z-offline.7l606B/argv.sh"
+    ],
+    "upstream_tests": [
+      "analysis/P129/EXPERIMENT.md"
+    ],
+    "automation": [
+      "runs/W58/P129/20261230T073003Z-contract.V6elJu/exit-code.txt",
+      "runs/W58/P129/20261230T073003Z-contract.V6elJu/stdout.log",
+      "runs/W58/P129/20261230T073003Z-contract.V6elJu/argv.sh"
+    ]
+  }
+}

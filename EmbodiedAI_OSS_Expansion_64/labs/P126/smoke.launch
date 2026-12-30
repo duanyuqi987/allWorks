@@ -1,0 +1,14 @@
+<launch>
+  <group ns="champ_acceptance">
+    <param name="robot_description" textfile="$(find champ_description)/urdf/champ.urdf" />
+    <rosparam command="load" ns="gait" file="$(find champ_config)/config/gait/gait.yaml" />
+    <rosparam command="load" ns="links_map" file="$(find champ_config)/config/links/links.yaml" />
+    <rosparam command="load" ns="joints_map" file="$(find champ_config)/config/joints/joints.yaml" />
+    <node pkg="champ_base" type="quadruped_controller_node" name="champ_controller" output="screen" required="true">
+      <param name="gazebo" value="false" />
+      <param name="publish_joint_states" value="true" />
+      <param name="publish_foot_contacts" value="true" />
+      <param name="publish_joint_control" value="false" />
+    </node>
+  </group>
+</launch>

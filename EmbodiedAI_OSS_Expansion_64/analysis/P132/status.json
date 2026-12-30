@@ -1,0 +1,53 @@
+{
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "automation": "passed",
+  "upstream_tests": "passed",
+  "analysis": "passed",
+  "summary": "固定 ROS MCP 3.1.2 通过 Humble 2.0.8 rosbridge 的隔离 stdio 验证，读取 4 个节点、1 个合成诊断话题和递增序号。拒绝 3 项越界调用。原单测 12 项通过，原集成测试逻辑在替代 Docker 的隔离启动 fixture 上通过 10 项。课程离线六项通过。",
+  "blockers": [
+    "验收使用合成诊断与本地 stdio。Docker 全量套件、HTTP 传输和真实设备均未验证。"
+  ],
+  "evidence": {
+    "analysis": [
+      "analysis/P132/SOURCE_MAP.md"
+    ],
+    "environment": [
+      "runs/W61/P132/20261230T072526Z-env.NW1gVr/exit-code.txt",
+      "runs/W61/P132/20261230T072526Z-env.NW1gVr/argv.sh",
+      "runs/W61/P132/20261230T072526Z-env.NW1gVr/stdout.log",
+      "runs/W61/P132/20261230T072526Z-env.NW1gVr/isolation.txt",
+      "runs/W61/P132/20261230T072526Z-env.NW1gVr/listeners.txt",
+      "runs/W61/P132/20261230T072605Z-env.PiYGNn/exit-code.txt",
+      "runs/W61/P132/20261230T072605Z-env.PiYGNn/argv.sh",
+      "runs/W61/P132/20261230T072605Z-env.PiYGNn/stdout.log"
+    ],
+    "offline": [
+      "runs/W61/P132/20261230T072549Z-offline.7Y2Ic4/exit-code.txt",
+      "runs/W61/P132/20261230T072549Z-offline.7Y2Ic4/argv.sh",
+      "runs/W61/P132/20261230T072549Z-offline.7Y2Ic4/stderr.log"
+    ],
+    "official": [
+      "runs/W61/P132/20261230T072527Z-official.ItwBle/exit-code.txt",
+      "runs/W61/P132/20261230T072527Z-official.ItwBle/argv.sh",
+      "runs/W61/P132/20261230T072527Z-official.ItwBle/mcp-result.json",
+      "runs/W61/P132/20261230T072527Z-official.ItwBle/requests.jsonl",
+      "runs/W61/P132/20261230T072527Z-official.ItwBle/ros-readiness.json"
+    ],
+    "automation": [
+      "runs/W61/P132/20261230T072549Z-contract.1uRf71/exit-code.txt",
+      "runs/W61/P132/20261230T072549Z-contract.1uRf71/argv.sh",
+      "runs/W61/P132/20261230T072549Z-contract.1uRf71/mcp-result.json",
+      "runs/W61/P132/20261230T072549Z-contract.1uRf71/requests.jsonl"
+    ],
+    "upstream_tests": [
+      "runs/W61/P132/20261230T072539Z-upstream-test.ytDI1o/exit-code.txt",
+      "runs/W61/P132/20261230T072539Z-upstream-test.ytDI1o/argv.sh",
+      "runs/W61/P132/20261230T072539Z-upstream-test.ytDI1o/stdout.log",
+      "runs/W61/P132/20261230T072539Z-upstream-test.c8S4O3/exit-code.txt",
+      "runs/W61/P132/20261230T072539Z-upstream-test.c8S4O3/argv.sh",
+      "runs/W61/P132/20261230T072539Z-upstream-test.c8S4O3/stdout.log"
+    ]
+  }
+}

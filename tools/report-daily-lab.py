@@ -114,7 +114,8 @@ def record_html(path, now, metrics, reason):
              f"增量项目已检出 {fetched} 个，{expanded} 个已满足当前实验的全部阶段。")
     titles = ["测试时间", "对象和场景", "命令", "版本和运行环境", "状态", "指标和判断", "日志和后续"]
     date = str(now.date())
-    receipts = list(tested_rows(date)) + list(expansion_rows(date))
+    previous = path.read_text() if path.exists() else ""
+    receipts = [row for row in (*tested_rows(date), *expansion_rows(date)) if row[2] not in previous]
     rows = "\n".join("<tr>" + "".join(f"<td>{value}</td>" for value in row) + "</tr>" for row in receipts)
     table = "<table><thead><tr>" + "".join(f"<th>{name}</th>" for name in titles) + "</tr></thead>"
     table += "<tbody>" + rows + "</tbody></table>"
@@ -122,7 +123,7 @@ def record_html(path, now, metrics, reason):
     section += f"<p>{escape(brief)} {escape(reason)}</p>"
     section += f"<p>{link('reports/status.md', '逐仓汇总')} · {link('docs/allworks-2026-12-issue-log.md', '问题台账')}</p>"
     section += table + "</section>\n"
-    document = (path.read_text() if path.exists() else
+    document = (previous if previous else
                 f'<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>{heading}</title>'
                 '<style>body{font:16px/1.6 sans-serif;margin:3rem auto;max-width:108rem;padding:0 1rem;color:#172335}'
                 'table{border-collapse:collapse;font-size:.91rem;width:100%}td,th{padding:.45rem;border:1px solid #cbd5e1;'

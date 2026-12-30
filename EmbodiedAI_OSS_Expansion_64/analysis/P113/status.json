@@ -1,0 +1,18 @@
+{
+  "environment": "blocked",
+  "analysis": "passed",
+  "official": "blocked",
+  "summary": "极限跑酷 的本机探针确认独立 Isaac Gym 尚未部署。README 所需的正式仿真与测试等待许可和兼容环境。",
+  "evidence": {
+    "environment": [
+      "runs/W53/P113/20261230T072427Z-env.opbhHz/exit-code.txt",
+      "runs/W53/P113/20261230T072427Z-env.opbhHz/stdout.log"
+    ],
+    "analysis": [
+      "analysis/P113/SOURCE_MAP.md"
+    ]
+  },
+  "blockers": [
+    "Isaac Gym 独立发行的许可与相应 Python、PhysX 版本需确认。"
+  ]
+}

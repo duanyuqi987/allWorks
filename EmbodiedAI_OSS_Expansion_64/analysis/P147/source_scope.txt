@@ -13,7 +13,9 @@ examples/README.md
 examples/hardware_specific_examples/B_G431B_ESC1/build_opt.h
 examples/hardware_specific_examples/SAMD_examples/README.md
 examples/hardware_specific_examples/Silabs/readme.md
+examples/motion_control/open_loop_motor_control/open_loop_velocity_example/open_loop_velocity_example.ino
 examples/osc_control_examples/README.md
+library.properties
 src/BLDCMotor.cpp
 src/BLDCMotor.h
 src/HybridStepperMotor.cpp
@@ -96,6 +98,10 @@ src/current_sense/hardware_specific/stm32/stm32h7/stm32h7_hal.cpp
 src/current_sense/hardware_specific/stm32/stm32h7/stm32h7_hal.h
 src/current_sense/hardware_specific/stm32/stm32h7/stm32h7_mcu.cpp
 src/current_sense/hardware_specific/stm32/stm32h7/stm32h7_utils.cpp
+src/current_sense/hardware_specific/stm32/stm32l4/stm32l4_hal.cpp
+src/current_sense/hardware_specific/stm32/stm32l4/stm32l4_hal.h
+src/current_sense/hardware_specific/stm32/stm32l4/stm32l4_mcu.cpp
+src/current_sense/hardware_specific/stm32/stm32l4/stm32l4_utils.cpp
 src/current_sense/hardware_specific/teensy/teensy4_mcu.cpp
 src/current_sense/hardware_specific/teensy/teensy4_mcu.h
 src/current_sense/hardware_specific/teensy/teensy_mcu.cpp

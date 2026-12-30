@@ -1,0 +1,63 @@
+{
+  "commit": "62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3",
+  "checkout": "passed",
+  "checkout_mode": "sparse",
+  "checked_out_files": 160,
+  "tracked_files": 1490,
+  "environment": "passed",
+  "analysis": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "固定源码 PickCube 随机动作在 CPU 跑完 50 步，课程状态恢复、离屏 RGB-D 和 19 项原版测试通过。独立 NumPy 1.26.4 环境的官方规划在第 74 步满足摆放条件，超过默认 50 步时限，HDF5 动作和状态已回读。",
+  "blockers": [],
+  "runtime_release": {
+    "name": "mani-skill",
+    "version": "3.0.1",
+    "release_commit": "a4a4f9272ad64b1564035874b605ceb687b63ed8",
+    "wheel_sha256": "685de2f03c300b1ede49881a1bf6306ad062082d39c8d3be8b8e85603f32e33a",
+    "physics": "SAPIEN 3.0.3 PhysX CPU",
+    "renderer": "Mesa llvmpipe LLVM 15.0.7",
+    "planning_numpy": "1.26.4"
+  },
+  "evidence": {
+    "analysis": [
+      "analysis/P107/SOURCE_MAP.md",
+      "runs/W51/P107/20261230T072241Z-build.rHyisM/source-blobs.json",
+      "runs/W51/P107/20261230T072301Z-build.ere9l3/assets-bounds.json"
+    ],
+    "environment": [
+      "runs/W51/P107/20261230T071753Z-env.ZUUY8l/exit-code.txt",
+      "runs/W51/P107/20261230T071753Z-env.ZUUY8l/assets.sha256",
+      "runs/W51/P107/20261230T072241Z-env.NcBe4B/exit-code.txt",
+      "runs/W51/P107/20261230T072241Z-env.NcBe4B/stdout.log",
+      "runs/W51/P107/20261230T072850Z-env.MnUyPX/exit-code.txt",
+      "runs/W51/P107/20261230T072850Z-env.MnUyPX/stdout.log"
+    ],
+    "offline": [
+      "runs/W51/P107/20261230T072627Z-offline.uqhO26/exit-code.txt",
+      "runs/W51/P107/20261230T072627Z-offline.uqhO26/argv.sh",
+      "runs/W51/P107/20261230T072627Z-offline.uqhO26/metrics.json"
+    ],
+    "official": [
+      "runs/W51/P107/20261230T072314Z-official.tNHlIL/exit-code.txt",
+      "runs/W51/P107/20261230T072314Z-official.tNHlIL/argv.sh",
+      "runs/W51/P107/20261230T072314Z-official.tNHlIL/stdout.log",
+      "runs/W51/P107/20261230T073052Z-official.w9TlCn/exit-code.txt",
+      "runs/W51/P107/20261230T073052Z-official.w9TlCn/metrics.json",
+      "runs/W51/P107/20261230T073052Z-official.w9TlCn/trajectory/pick-cube.h5"
+    ],
+    "upstream_tests": [
+      "runs/W51/P107/20261230T072520Z-upstream-test.dBNPL8/exit-code.txt",
+      "runs/W51/P107/20261230T072520Z-upstream-test.dBNPL8/argv.sh",
+      "runs/W51/P107/20261230T072520Z-upstream-test.dBNPL8/stdout.log"
+    ],
+    "automation": [
+      "runs/W51/P107/20261230T072520Z-contract.BQscDR/exit-code.txt",
+      "runs/W51/P107/20261230T072520Z-contract.BQscDR/metrics.json",
+      "runs/W51/P107/20261230T072520Z-contract.ZaMAGO/exit-code.txt",
+      "runs/W51/P107/20261230T072520Z-contract.ZaMAGO/stdout.log"
+    ]
+  }
+}

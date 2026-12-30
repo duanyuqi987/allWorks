@@ -1,0 +1,40 @@
+{
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "offline": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "本机 OpenSCAD 2021.01 的 MCP 实际生成 2×3×4 mm 模型及四视图。三角面 12、体积 24 mm³。原版上游测试 61 项全部通过。",
+  "blockers": [],
+  "evidence": {
+    "analysis": [
+      "analysis/P149/SOURCE_MAP.md"
+    ],
+    "environment": [
+      "runs/W63/P149/20261230T070804Z-build.bbc463/exit-code.txt",
+      "runs/W63/P149/20261230T070804Z-build.bbc463/argv.sh",
+      "runs/W63/P149/20261230T070804Z-build.bbc463/stdout.log"
+    ],
+    "official": [
+      "runs/W63/P149/20261230T071405Z-official.99URLv/exit-code.txt",
+      "runs/W63/P149/20261230T071405Z-official.99URLv/argv.sh",
+      "runs/W63/P149/20261230T071405Z-official.99URLv/stdout.log"
+    ],
+    "offline": [
+      "runs/W63/P149/20261230T071510Z-offline.onbO1E/exit-code.txt",
+      "runs/W63/P149/20261230T071510Z-offline.onbO1E/argv.sh",
+      "runs/W63/P149/20261230T071510Z-offline.onbO1E/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W63/P149/20261230T072348Z-upstream-test.nE6rbb/exit-code.txt",
+      "runs/W63/P149/20261230T072348Z-upstream-test.nE6rbb/argv.sh",
+      "runs/W63/P149/20261230T072348Z-upstream-test.nE6rbb/stdout.log"
+    ],
+    "automation": [
+      "runs/W63/P149/20261230T072608Z-contract.3nhcKl/exit-code.txt",
+      "runs/W63/P149/20261230T072608Z-contract.3nhcKl/argv.sh",
+      "runs/W63/P149/20261230T072608Z-contract.3nhcKl/stdout.log"
+    ]
+  }
+}

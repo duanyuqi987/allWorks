@@ -1,0 +1,46 @@
+{
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "automation": "passed",
+  "upstream_tests": "passed",
+  "analysis": "passed",
+  "summary": "固定 ROSA 1.0.11 通过 Humble CLI 查询虚拟传感器的节点、接口和发布者，读取 21.75 °C。原 ROSA 执行器通过本地脚本模型跑通三项只读调用，拒绝未注册的发布工具。上游测试 95 通过，1 跳过，2 未选，独立离线七项通过。",
+  "blockers": [
+    "模型调用使用确定性本地脚本。外部 OpenAI、Anthropic 或 Ollama 服务、原生 rclpy 实机链路均未纳入本次验收。"
+  ],
+  "evidence": {
+    "analysis": [
+      "analysis/P133/SOURCE_MAP.md"
+    ],
+    "environment": [
+      "runs/W61/P133/20261230T073407Z-env.gzEn22/exit-code.txt",
+      "runs/W61/P133/20261230T073407Z-env.gzEn22/argv.sh",
+      "runs/W61/P133/20261230T073407Z-env.gzEn22/stdout.log",
+      "runs/W61/P133/20261230T073407Z-env.gzEn22/ros-sample.yaml",
+      "runs/W61/P133/20261230T073407Z-env.gzEn22/isolation.txt"
+    ],
+    "offline": [
+      "runs/W61/P133/20261230T072908Z-offline.uTIdo6/exit-code.txt",
+      "runs/W61/P133/20261230T072908Z-offline.uTIdo6/argv.sh",
+      "runs/W61/P133/20261230T072908Z-offline.uTIdo6/stderr.log"
+    ],
+    "official": [
+      "runs/W61/P133/20261230T073407Z-official.2vfqFj/exit-code.txt",
+      "runs/W61/P133/20261230T073407Z-official.2vfqFj/argv.sh",
+      "runs/W61/P133/20261230T073407Z-official.2vfqFj/rosa-result.json",
+      "runs/W61/P133/20261230T073407Z-official.2vfqFj/stdout.log"
+    ],
+    "automation": [
+      "runs/W61/P133/20261230T073407Z-contract.pUUcWA/exit-code.txt",
+      "runs/W61/P133/20261230T073407Z-contract.pUUcWA/argv.sh",
+      "runs/W61/P133/20261230T073407Z-contract.pUUcWA/rosa-result.json",
+      "runs/W61/P133/20261230T073407Z-contract.pUUcWA/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W61/P133/20261230T073407Z-upstream-test.WCIyDw/exit-code.txt",
+      "runs/W61/P133/20261230T073407Z-upstream-test.WCIyDw/argv.sh",
+      "runs/W61/P133/20261230T073407Z-upstream-test.WCIyDw/stdout.log"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "week": "W58",
+  "project_id": "P126",
+  "commit": "7f7d91724dc9cae43d5c3868821f4f8b79877d1a",
+  "source_ref": "refs/heads/master",
+  "repo_path": "repos/P126",
+  "checkout_mode": "sparse",
+  "checked_out_files": 61,
+  "tracked_files": 137,
+  "mode": "cpu",
+  "runtime": {
+    "source_ros": "ROS 1 Catkin, README lists Kinetic and Melodic",
+    "verified_ros": "Ubuntu 22.04 Debian ROS 1 roscpp 1.15.14, Catkin 0.8.10",
+    "image_id": "sha256:ddc4b6907c9451bc943b45a8b5fcf616f6c0abb7aeccac2270ed3edad0c0dbe8",
+    "libchamp_commit": "5572f50532d197c840db2fd283b84f3e1fdb4648",
+    "yocs_velocity_smoother_commit": "5950b007ed5243e07a4710b22b5c11445cab0f9a",
+    "network": "Docker --network none, loopback ROS master"
+  },
+  "analysis": "passed",
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "upstream_tests": "not_applicable",
+  "automation": "passed",
+  "summary": "原版 CHAMP ROS 1 控制节点在隔离 Jammy 容器上使用官方 URDF 和配置，0.16 m/s 合成速度产生两种对角支撑相位及 12 路关节目标，停止后的关节残差为 0。4 个离线模型测试、4 个 libchamp 运动学与步态测试通过。默认源码的状态估计全量编译及 Gazebo、ROS 2 Humble 路线待独立验证。",
+  "limits": [
+    "固定 CHAMP 及 libchamp 源码未提供独立测试套件。原版节点运行与课程测试分别留证。",
+    "全量构建受状态估计模块与当前 GCC/Boost 的兼容错误影响。成功构建与运行范围为原版控制器及其依赖。",
+    "容器内仅观察 CPU 运动学和规划相位，关节执行器输出关闭。"
+  ],
+  "blockers": [],
+  "evidence": {
+    "environment": [
+      "runs/W58/P126/20261230T073106Z-env.wRqTlD/exit-code.txt",
+      "runs/W58/P126/20261230T073106Z-env.wRqTlD/stdout.log",
+      "runs/W58/P126/20261230T073105Z-build.0uQsQG/source-files.txt",
+      "runs/W58/P126/20261230T073106Z-build.TEdFtB/stdout.log"
+    ],
+    "analysis": [
+      "analysis/P126/SOURCE_MAP.md",
+      "analysis/P126/source_scope.txt",
+      "analysis/P126/LICENSE_REVIEW.md"
+    ],
+    "offline": [
+      "runs/W58/P126/20261230T073112Z-offline.QP0eO0/exit-code.txt",
+      "runs/W58/P126/20261230T073112Z-offline.QP0eO0/stderr.log"
+    ],
+    "official": [
+      "runs/W58/P126/20261230T073113Z-official.zOMg99/exit-code.txt",
+      "runs/W58/P126/20261230T073113Z-official.zOMg99/metrics.json",
+      "runs/W58/P126/20261230T073113Z-official.zOMg99/launch.log"
+    ],
+    "upstream_tests": [
+      "analysis/P126/source_tree.txt",
+      "analysis/P126/EXPERIMENT.md"
+    ],
+    "automation": [
+      "runs/W58/P126/20261230T073118Z-contract.27ReCk/exit-code.txt",
+      "runs/W58/P126/20261230T073118Z-contract.27ReCk/metrics.json",
+      "labs/P126/verify.sh"
+    ]
+  }
+}

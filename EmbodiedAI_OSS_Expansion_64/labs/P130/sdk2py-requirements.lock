@@ -1,0 +1,2 @@
+# Unitree Python SDK 1.0.1 声明的 CycloneDDS 版本，适用于 Linux x86_64 和 CPython 3.10。
+cyclonedds==0.10.2 --hash=sha256:1194b03377e7644c7fb7230dd19b85eb363699d179459bdc5486974ec8d0fc0e

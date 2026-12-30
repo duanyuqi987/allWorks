@@ -1,0 +1,40 @@
+{
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "offline": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "Crocoddyl v3.2.1 LQR 基准含 100 个节点和 5 次 FDDP 求解，上游选例 2 项通过。课程离散方程、终态与复跑一致性均通过。devel 有新的绑定接口待配套二进制。",
+  "blockers": [],
+  "evidence": {
+    "analysis": [
+      "analysis/P115/SOURCE_MAP.md"
+    ],
+    "environment": [
+      "runs/W54/P115/20261230T072048Z-env.uaah61/exit-code.txt",
+      "runs/W54/P115/20261230T072048Z-env.uaah61/stdout.log",
+      "runs/W54/P115/20261230T072048Z-env.uaah61/argv.sh"
+    ],
+    "official": [
+      "runs/W54/P115/20261230T072659Z-official.Zt4pFx/exit-code.txt",
+      "runs/W54/P115/20261230T072659Z-official.Zt4pFx/stdout.log",
+      "runs/W54/P115/20261230T072659Z-official.Zt4pFx/argv.sh"
+    ],
+    "offline": [
+      "runs/W54/P115/20261230T073003Z-offline.cRb7lm/exit-code.txt",
+      "runs/W54/P115/20261230T073003Z-offline.cRb7lm/stdout.log",
+      "runs/W54/P115/20261230T073003Z-offline.cRb7lm/argv.sh"
+    ],
+    "upstream_tests": [
+      "runs/W54/P115/20261230T073249Z-upstream-test.pADvnK/exit-code.txt",
+      "runs/W54/P115/20261230T073249Z-upstream-test.pADvnK/stdout.log",
+      "runs/W54/P115/20261230T073249Z-upstream-test.pADvnK/argv.sh"
+    ],
+    "automation": [
+      "runs/W54/P115/20261230T073003Z-contract.d8k0bo/exit-code.txt",
+      "runs/W54/P115/20261230T073003Z-contract.d8k0bo/stdout.log",
+      "runs/W54/P115/20261230T073003Z-contract.d8k0bo/argv.sh"
+    ]
+  }
+}

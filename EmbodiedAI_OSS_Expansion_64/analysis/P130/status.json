@@ -1,0 +1,66 @@
+{
+  "week": "W59",
+  "project_id": "P130",
+  "commit": "1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d",
+  "source_ref": "refs/heads/main",
+  "repo_path": "repos/P130",
+  "checkout_mode": "sparse",
+  "checked_out_files": 68,
+  "tracked_files": 718,
+  "mode": "cpu",
+  "runtime": {
+    "mujoco": "4.2.0",
+    "unitree_sdk_cpp_commit": "be1afa825809fab7b0f1ebd42db6c25a6e080cdb",
+    "unitree_sdk_python_commit": "814556d15970dd2ecf1c9984e845ca02ab07e206",
+    "cyclonedds_python": "0.10.2",
+    "network": "network namespace with loopback only",
+    "model_files_verified": 94
+  },
+  "analysis": "passed",
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "GO2 与 G1 两份默认官方场景各完成 100 个 CPU 物理步并分别核对 12/29 路执行器，4 个离线用例通过。原版 Go2Bridge/G1Bridge 在独立回环用真实 DDS 验证 0.125 N·m 虚拟命令及关节状态，最大回读绝对误差低于 1.3e-7。原版 Python 示例跨进程读取虚拟位置与 IMU，发送的 12 路命令均在同一回环由 Go2Bridge 接收。",
+  "limits": [
+    "本轮覆盖无头、CPU 与独立回环仿真。GUI、手柄、实体接口和持续运动策略待独立验证。",
+    "上游原版 Python 测试内含无限循环。成功观察双向交换后停止该客户端，原始停止码为 143，验收退出码为 0。"
+  ],
+  "blockers": [],
+  "evidence": {
+    "environment": [
+      "runs/W59/P130/20261230T072247Z-env.eEufgr/exit-code.txt",
+      "runs/W59/P130/20261230T072247Z-env.eEufgr/stdout.log",
+      "runs/W59/P130/20261230T072246Z-build.xwAF87/model-files.txt",
+      "runs/W59/P130/20261230T072248Z-build.xKLcpF/ldd.txt",
+      "runs/W59/P130/20261230T072305Z-build.kGgrog/stdout.log"
+    ],
+    "analysis": [
+      "analysis/P130/SOURCE_MAP.md",
+      "analysis/P130/source_scope.txt",
+      "analysis/P130/LICENSE_REVIEW.md"
+    ],
+    "offline": [
+      "runs/W59/P130/20261230T072247Z-offline.qTYQGy/exit-code.txt",
+      "runs/W59/P130/20261230T072247Z-offline.qTYQGy/stderr.log"
+    ],
+    "official": [
+      "runs/W59/P130/20261230T072247Z-official.iDm8Fk/exit-code.txt",
+      "runs/W59/P130/20261230T072247Z-official.iDm8Fk/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W59/P130/20261230T072306Z-upstream-test.Lf2Hpa/exit-code.txt",
+      "runs/W59/P130/20261230T072306Z-upstream-test.Lf2Hpa/stdout.log",
+      "runs/W59/P130/20261230T072306Z-upstream-test.Lf2Hpa/upstream-dds.json",
+      "runs/W59/P130/20261230T072306Z-upstream-test.Lf2Hpa/upstream-test-blob.txt",
+      "runs/W59/P130/20261230T072306Z-upstream-test.Lf2Hpa/original-example-stop-code.txt"
+    ],
+    "automation": [
+      "runs/W59/P130/20261230T072303Z-contract.22n4eE/exit-code.txt",
+      "runs/W59/P130/20261230T072303Z-contract.22n4eE/go2-dds.json",
+      "runs/W59/P130/20261230T072303Z-contract.22n4eE/g1-dds.json",
+      "labs/P130/verify.sh"
+    ]
+  }
+}
