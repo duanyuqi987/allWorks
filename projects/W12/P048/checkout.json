@@ -1,0 +1,14 @@
+{
+  "week": "W12",
+  "project": "P048",
+  "url": "https://github.com/nvidia-isaac/nvblox.git",
+  "course_path": "weeks/W12/P048_nvblox",
+  "status": "passed",
+  "ref": "refs/heads/public",
+  "commit": "5bd2d73da901ce0ba279c997a4c1f9f632b9309c",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/public\tHEAD\n5bd2d73da901ce0ba279c997a4c1f9f632b9309c\tHEAD",
+  "run": "runs/W12/P048/20261229T095438Z-fetch.cXqar7",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:54:57+08:00"
+}

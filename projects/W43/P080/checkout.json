@@ -1,0 +1,14 @@
+{
+  "week": "W43",
+  "project": "P080",
+  "url": "https://github.com/mobile-next/mobile-mcp.git",
+  "course_path": "weeks/W43/P080_mobile-mcp",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "20075509ce2717af1d8a2ea545511ec1fcd519dc",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n20075509ce2717af1d8a2ea545511ec1fcd519dc\tHEAD",
+  "run": "runs/W43/P080/20261229T102036Z-fetch.Gi6wrb",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:20:39+08:00"
+}

@@ -1,0 +1,42 @@
+{
+  "week": "W40",
+  "project": "P086",
+  "commit": "59dc45d1027ff33546093a6448b28a53d719544b",
+  "official_mode": "local_service",
+  "summary": "真实向量查询与载荷过滤，错误维数 HTTP 400，上游 REST 脚本通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W40/P086/checkout.json"
+    ],
+    "analysis": [
+      "projects/W40/P086/source.md"
+    ],
+    "environment": [
+      "runs/W40/P086/20261230T020841Z-env.y4tL5D/exit-code.txt",
+      "runs/W40/P086/20261230T020841Z-env.y4tL5D/argv.sh",
+      "runs/W40/P086/20261230T020841Z-env.y4tL5D/binaries.sha256"
+    ],
+    "official": [
+      "runs/W40/P086/20261230T023129Z-official.WnJQT7/exit-code.txt",
+      "runs/W40/P086/20261230T023129Z-official.WnJQT7/argv.sh",
+      "runs/W40/P086/20261230T023129Z-official.WnJQT7/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W40/P086/20261230T023133Z-upstream-test.HdSDj5/exit-code.txt",
+      "runs/W40/P086/20261230T023133Z-upstream-test.HdSDj5/argv.sh",
+      "runs/W40/P086/20261230T023133Z-upstream-test.HdSDj5/stdout.log"
+    ],
+    "automation": [
+      "runs/W40/P086/20261230T023159Z-contract.9SDIQp/exit-code.txt",
+      "runs/W40/P086/20261230T023159Z-contract.9SDIQp/argv.sh",
+      "runs/W40/P086/20261230T023159Z-contract.9SDIQp/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

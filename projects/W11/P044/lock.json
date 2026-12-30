@@ -1,0 +1,13 @@
+{
+  "week": "W11",
+  "project": "P044",
+  "commit": "6876159a11b4df116f30f667f8c9888617df0751",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "upstream": "https://github.com/facebookresearch/dinov3.git",
+  "source_ref": "refs/heads/main",
+  "environment": "envs/P044/6876159a11b4df116f30f667f8c9888617df0751",
+  "runtime": "Python 3.10.12，PyTorch 2.7.1+cpu，Ruff 0.12.8",
+  "environment_evidence": "runs/W11/P044/20261230T014144Z-env.f8atiW/pip-freeze.txt",
+  "pretrained_access_probe": "runs/W11/P044/20261230T013546Z-env.3Vtf9a/stdout.log",
+  "automation_configuration": "dinov3_vits16，CPU，随机初始化，种子 42"
+}

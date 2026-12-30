@@ -1,0 +1,35 @@
+{
+  "week": "W20",
+  "project": "P031",
+  "commit": "83485ee431d67abd90f3d7032e917df368bef05f",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "local_service",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 ReplayPolicy 回环服务通过，DROID 6 个动作块完全一致。上游 27 项和课程边界断言通过。N1.7 模型待授权与 CUDA。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W20/P031/checkout.json"
+    ],
+    "environment": [
+      "runs/W20/P031/20261230T021546Z-env.yUx3zQ/pip-freeze.txt"
+    ],
+    "analysis": [
+      "projects/W20/P031/source.md"
+    ],
+    "official": [
+      "runs/W20/P031/20261230T022847Z-official.2p6Sno/metrics.json",
+      "runs/W20/P031/20261230T022847Z-official.2p6Sno/exit-code.txt"
+    ],
+    "upstream_tests": [
+      "runs/W20/P031/20261230T022803Z-upstream-test.JHhkIs/stdout.log"
+    ],
+    "automation": [
+      "runs/W20/P031/20261230T022847Z-contract.Af1F3n/metrics.json"
+    ]
+  }
+}

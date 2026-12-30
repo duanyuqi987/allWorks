@@ -1,0 +1,14 @@
+{
+  "week": "W14",
+  "project": "P020",
+  "url": "https://github.com/leggedrobotics/legged_gym.git",
+  "course_path": "weeks/W14/P020_legged_gym",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "8fa29acc6fd1910c3d9659eef6310bdd301cde0a",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n8fa29acc6fd1910c3d9659eef6310bdd301cde0a\tHEAD",
+  "run": "runs/W14/P020/20261229T095833Z-fetch.JYOKNY",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:58:36+08:00"
+}

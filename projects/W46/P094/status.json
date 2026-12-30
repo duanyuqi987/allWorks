@@ -1,0 +1,44 @@
+{
+  "week": "W46",
+  "project": "P094",
+  "commit": "cd400c4d1364390b203de10fed508b63a067990b",
+  "official_mode": "local_service",
+  "summary": "发行镜像隔离启动通过，健康接口和 Reverb 均为 HTTP 200，PostgreSQL 记录 535 项迁移，无令牌版本请求返回 HTTP 401。两个上游文件共通过 26 项测试、34 条断言。",
+  "blockers": [
+    "官方首个应用的部署、代理访问与回滚待获授权的独立测试虚拟机。"
+  ],
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "blocked",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "evidence": {
+    "checkout": [
+      "projects/W46/P094/checkout.json"
+    ],
+    "analysis": [
+      "projects/W46/P094/source.md"
+    ],
+    "environment": [
+      "runs/W46/P094/20261230T055931Z-env.OtO8D1/exit-code.txt",
+      "runs/W46/P094/20261230T055931Z-env.OtO8D1/argv.sh",
+      "runs/W46/P094/20261230T055931Z-env.OtO8D1/stdout.log"
+    ],
+    "official": [
+      "runs/W46/P094/20261230T055912Z-official.N7XjzU/exit-code.txt",
+      "runs/W46/P094/20261230T055912Z-official.N7XjzU/argv.sh",
+      "runs/W46/P094/20261230T055912Z-official.N7XjzU/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W46/P094/20261230T060038Z-upstream-test.ZP3vSR/exit-code.txt",
+      "runs/W46/P094/20261230T060038Z-upstream-test.ZP3vSR/argv.sh",
+      "runs/W46/P094/20261230T060038Z-upstream-test.ZP3vSR/stdout.log"
+    ],
+    "automation": [
+      "runs/W46/P094/20261230T055930Z-contract.4nPxKw/exit-code.txt",
+      "runs/W46/P094/20261230T055930Z-contract.4nPxKw/argv.sh",
+      "runs/W46/P094/20261230T055930Z-contract.4nPxKw/metrics.json"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "week": "W39",
+  "project": "P072",
+  "commit": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "cpu",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 MarkItDown CLI 转换 PDF 和 DOCX，输出分别为 5195 和 4652 字符，分离上游 PDF/CSV 测试通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W39/P072/checkout.json"
+    ],
+    "environment": [
+      "runs/W39/P072/20261229T102149Z-env.2s59M1/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W39/P072/source.md"
+    ],
+    "official": [
+      "runs/W39/P072/20261229T102245Z-official.SHn0cV/exit-code.txt",
+      "runs/W39/P072/20261229T102245Z-official.SHn0cV/argv.sh",
+      "runs/W39/P072/20261229T102245Z-official.SHn0cV/stdout.log",
+      "runs/W39/P072/20261229T102245Z-official.SHn0cV/stderr.log",
+      "runs/W39/P072/20261229T102245Z-official.SHn0cV/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "runs/W39/P072/20261229T102330Z-upstream-test.LET2MA/exit-code.txt",
+      "runs/W39/P072/20261229T102330Z-upstream-test.LET2MA/argv.sh"
+    ],
+    "automation": [
+      "runs/W39/P072/20261229T102356Z-contract.H9ma2l/exit-code.txt",
+      "runs/W39/P072/20261229T102356Z-contract.H9ma2l/argv.sh"
+    ]
+  }
+}

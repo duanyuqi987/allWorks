@@ -1,0 +1,41 @@
+{
+  "week": "W33",
+  "project": "P058",
+  "commit": "30dbae43de808be99772ec9b5563dde1b3cec483",
+  "official_mode": "cpu",
+  "summary": "中文官方语音输出 22050 Hz 单声道，时长 4.296 s。上游音素类型测试 9 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W33/P058/checkout.json"
+    ],
+    "environment": [
+      "runs/W33/P058/20261229T102356Z-env.yHxbWM/exit-code.txt",
+      "runs/W33/P058/20261229T102356Z-env.yHxbWM/pip-freeze.txt"
+    ],
+    "analysis": [
+      "projects/W33/P058/source.md"
+    ],
+    "official": [
+      "runs/W33/P058/20261229T102400Z-official.Rur4qk/exit-code.txt",
+      "runs/W33/P058/20261229T102400Z-official.Rur4qk/argv.sh",
+      "runs/W33/P058/20261229T102400Z-official.Rur4qk/sample.wav"
+    ],
+    "upstream_tests": [
+      "runs/W33/P058/20261229T102622Z-upstream-test.XEBqMo/exit-code.txt",
+      "runs/W33/P058/20261229T102622Z-upstream-test.XEBqMo/argv.sh",
+      "runs/W33/P058/20261229T102622Z-upstream-test.XEBqMo/stdout.log"
+    ],
+    "automation": [
+      "runs/W33/P058/20261229T102622Z-contract.hb8h3z/exit-code.txt",
+      "runs/W33/P058/20261229T102622Z-contract.hb8h3z/argv.sh",
+      "runs/W33/P058/20261229T102622Z-contract.hb8h3z/stdout.log"
+    ]
+  },
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

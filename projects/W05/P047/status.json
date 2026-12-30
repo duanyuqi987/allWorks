@@ -1,0 +1,36 @@
+{
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "week": "W05",
+  "project": "P047",
+  "commit": "1e7b17438687a0b0c1e5a7187321ac7044afe275",
+  "official_mode": "cpu",
+  "blockers": [],
+  "summary": "官方 ICP 复跑 2 次，点到面 fitness 0.6209722，RMSE 0.006581453；上游测试 6 项，课程断言 3 项。",
+  "evidence": {
+    "checkout": [
+      "projects/W05/P047/checkout.json"
+    ],
+    "environment": [
+      "runs/W05/P047/20261229T095211Z-env.5mqTzI/pip-freeze.txt",
+      "runs/W05/P047/20261229T095211Z-env.5mqTzI/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W05/P047/source.md"
+    ],
+    "official": [
+      "runs/W05/P047/20261229T095310Z-official.Ye7S0r/stdout.log",
+      "runs/W05/P047/20261229T095310Z-official.Ye7S0r/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "runs/W05/P047/20261229T095315Z-upstream-test.u9NlwK/stdout.log"
+    ],
+    "automation": [
+      "runs/W05/P047/20261229T095317Z-contract.jS5lfh/stderr.log"
+    ]
+  }
+}

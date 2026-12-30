@@ -1,0 +1,22 @@
+{
+  "week": "W36",
+  "project": "P063",
+  "commit": "b36689b4ca0001ddd77228e2247d77a47800eed3",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "local_service",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "纯 CPU 官方 Realtime 服务完成合成英语的检测、识别、真实 LLM 回复和 Kokoro 合成，返回 24 kHz。上游七组 203 项通过，课程问答及无效条目拒绝通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": ["projects/W36/P063/checkout.json"],
+    "environment": ["runs/W36/P063/20261230T025407Z-env.YqGzFz/pip-freeze.txt"],
+    "analysis": ["projects/W36/P063/source.md"],
+    "official": ["runs/W36/P063/20261230T025233Z-official.KNmQR5/metrics.json", "runs/W36/P063/20261230T025233Z-official.KNmQR5/reply.wav"],
+    "upstream_tests": ["runs/W36/P063/20261230T025415Z-upstream-test.9sZ0F5/stdout.log"],
+    "automation": ["runs/W36/P063/20261230T025345Z-contract.oM5kN5/metrics.json", "runs/W36/P063/20261230T025345Z-contract.oM5kN5/exit-code.txt"]
+  }
+}

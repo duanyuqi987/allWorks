@@ -1,0 +1,42 @@
+{
+  "week": "W35",
+  "project": "P075",
+  "commit": "d4f413da12265c0e65b8df4a88284594afc8841f",
+  "official_mode": "local_service",
+  "summary": "本地回环 AgentSession 两轮回复可重复，上游会话边界测试 3 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W35/P075/checkout.json"
+    ],
+    "analysis": [
+      "projects/W35/P075/source.md"
+    ],
+    "environment": [
+      "runs/W35/P075/20261230T014529Z-env.cCzIWN/exit-code.txt",
+      "runs/W35/P075/20261230T014529Z-env.cCzIWN/argv.sh",
+      "runs/W35/P075/20261230T014529Z-env.cCzIWN/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W35/P075/20261230T014719Z-official.Gr5KUC/exit-code.txt",
+      "runs/W35/P075/20261230T014719Z-official.Gr5KUC/argv.sh",
+      "runs/W35/P075/20261230T014719Z-official.Gr5KUC/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W35/P075/20261230T014529Z-upstream-test.JYhJE8/exit-code.txt",
+      "runs/W35/P075/20261230T014529Z-upstream-test.JYhJE8/argv.sh",
+      "runs/W35/P075/20261230T014529Z-upstream-test.JYhJE8/stdout.log"
+    ],
+    "automation": [
+      "runs/W35/P075/20261230T014928Z-contract.txhWXU/exit-code.txt",
+      "runs/W35/P075/20261230T014928Z-contract.txhWXU/argv.sh",
+      "runs/W35/P075/20261230T014928Z-contract.txhWXU/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

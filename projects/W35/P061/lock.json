@@ -1,0 +1,12 @@
+{
+  "week": "W35",
+  "project": "P061",
+  "commit": "e6a55d2722a65870ef52a6c9f6ecfc0e90f38362",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "upstream": "https://github.com/kyutai-labs/moshi.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Python 3.10，PyTorch 2.7.1+cpu，Mimi 官方 safetensors",
+  "environment_evidence": "runs/W35/P061/20261230T014642Z-env.IeveYh/python.txt",
+  "checked_at": "2026-12-30T09:59:32+08:00"
+}

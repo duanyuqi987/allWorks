@@ -1,0 +1,14 @@
+{
+  "week": "W44",
+  "project": "P087",
+  "url": "https://github.com/e2b-dev/E2B.git",
+  "course_path": "weeks/W44/P087_e2b",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "3b5bddd7d9c47439c782a8e32d32eaf6b977c5d4",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n3b5bddd7d9c47439c782a8e32d32eaf6b977c5d4\tHEAD",
+  "run": "runs/W44/P087/20261229T102045Z-fetch.SqWdCx",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:20:48+08:00"
+}

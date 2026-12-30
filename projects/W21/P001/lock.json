@@ -1,0 +1,14 @@
+{
+  "week": "W21",
+  "project": "P001",
+  "commit": "24e09cf8a2cb710d6de7c30a10911fcdc08ff775",
+  "upstream": "https://github.com/PX4/PX4-Autopilot.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P001/24e09cf8a2cb710d6de7c30a10911fcdc08ff775",
+  "environment_evidence": [
+    "runs/W21/P001/20261230T013235Z-env.nCWyC1",
+    "runs/W21/P001/20261230T014428Z-build.ANYUCr"
+  ]
+}

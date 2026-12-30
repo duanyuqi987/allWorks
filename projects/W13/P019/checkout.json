@@ -1,0 +1,14 @@
+{
+  "week": "W13",
+  "project": "P019",
+  "url": "https://github.com/google-deepmind/mujoco_menagerie.git",
+  "course_path": "weeks/W13/P019_mujoco_menagerie",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n0b8773ab17a2472e819ac366cd9f73d4df352435\tHEAD",
+  "run": "runs/W13/P019/20261229T095459Z-fetch.MuEA41",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:58:09+08:00"
+}

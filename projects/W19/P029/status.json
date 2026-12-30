@@ -1,0 +1,35 @@
+{
+  "week": "W19",
+  "project": "P029",
+  "commit": "8088f6cfb42a8f307dc614735197796a86ce8490",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "simulator",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "H1 原始 PD MuJoCo 示例使用静止参考夹具，20 控制周期与 80 物理步通过。上游 19 项及课程 2 项通过。默认参考缺失，教师与学生策略待另验。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W19/P029/checkout.json"
+    ],
+    "environment": [
+      "runs/W19/P029/20261230T022810Z-env.h0fyT9/pip-freeze.txt"
+    ],
+    "analysis": [
+      "projects/W19/P029/source.md"
+    ],
+    "official": [
+      "runs/W19/P029/20261230T022820Z-official.vafZq7/metrics.json",
+      "runs/W19/P029/20261230T022820Z-official.vafZq7/exit-code.txt"
+    ],
+    "upstream_tests": [
+      "runs/W19/P029/20261230T022827Z-upstream-test.cLcfV1/stderr.log"
+    ],
+    "automation": [
+      "runs/W19/P029/20261230T022834Z-contract.45Qv3U/stderr.log"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "week": "W20",
+  "project": "P031",
+  "url": "https://github.com/NVIDIA/Isaac-GR00T.git",
+  "course_path": "weeks/W20/P031_isaac-gr00t",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "83485ee431d67abd90f3d7032e917df368bef05f",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n83485ee431d67abd90f3d7032e917df368bef05f\tHEAD",
+  "run": "runs/W20/P031/20261229T100259Z-fetch.nuD1mg",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:03:04+08:00"
+}

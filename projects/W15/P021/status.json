@@ -1,0 +1,37 @@
+{
+  "week": "W15",
+  "project": "P021",
+  "commit": "276801e46c5d433564f24658bac64f254b7d2d4b",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "simulator",
+  "upstream_tests": "not_applicable",
+  "automation": "passed",
+  "summary": "G1 官方 Sim2Sim 在 CPU 完成 1000 物理步与 100 次策略更新。独立轨迹字节一致，两项课程断言通过。上游该路径提供运行案例，没有独立测试套件。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W15/P021/checkout.json"
+    ],
+    "analysis": [
+      "projects/W15/P021/source.md"
+    ],
+    "environment": [
+      "runs/W15/P021/20261230T013406Z-env.Rc68Sd/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W15/P021/20261230T013449Z-official.BY2EdL/exit-code.txt",
+      "runs/W15/P021/20261230T013449Z-official.BY2EdL/metrics.json",
+      "runs/W15/P021/20261230T013515Z-official.BqbcQR/metrics.json"
+    ],
+    "upstream_tests": [
+      "projects/W15/P021/source.md"
+    ],
+    "automation": [
+      "runs/W15/P021/20261230T013529Z-contract.HEeaG6/exit-code.txt",
+      "runs/W15/P021/20261230T013529Z-contract.HEeaG6/stderr.log"
+    ]
+  }
+}

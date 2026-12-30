@@ -1,0 +1,14 @@
+{
+  "week": "W23",
+  "project": "P003",
+  "commit": "bd0a31fe2c9b3d4e1ee1aed291ba9da4394c2c13",
+  "upstream": "https://github.com/betaflight/betaflight.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P003/host-clang",
+  "environment_evidence": [
+    "runs/W23/P003/20261230T013614Z-env.hD82ZS",
+    "runs/W23/P003/20261230T014054Z-env.0uawvM"
+  ]
+}

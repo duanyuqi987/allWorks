@@ -1,0 +1,14 @@
+{
+  "week": "W19",
+  "project": "P029",
+  "url": "https://github.com/NVlabs/HOVER.git",
+  "course_path": "weeks/W19/P029_hover",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "8088f6cfb42a8f307dc614735197796a86ce8490",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n8088f6cfb42a8f307dc614735197796a86ce8490\tHEAD",
+  "run": "runs/W19/P029/20261229T100216Z-fetch.BMz7bM",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:02:23+08:00"
+}

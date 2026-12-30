@@ -1,0 +1,42 @@
+{
+  "week": "W43",
+  "project": "P080",
+  "commit": "20075509ce2717af1d8a2ea545511ec1fcd519dc",
+  "official_mode": "local_service",
+  "summary": "实际 MCP 设备枚举返回空设备数组，上游 3 项通过。验证设备发现入口。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W43/P080/checkout.json"
+    ],
+    "analysis": [
+      "projects/W43/P080/source.md"
+    ],
+    "environment": [
+      "runs/W43/P080/20261230T021117Z-env.w8XZeg/exit-code.txt",
+      "runs/W43/P080/20261230T021117Z-env.w8XZeg/argv.sh",
+      "runs/W43/P080/20261230T021117Z-env.w8XZeg/stdout.log"
+    ],
+    "official": [
+      "runs/W43/P080/20261230T023256Z-official.wxkZbo/exit-code.txt",
+      "runs/W43/P080/20261230T023256Z-official.wxkZbo/argv.sh",
+      "runs/W43/P080/20261230T023256Z-official.wxkZbo/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W43/P080/20261230T022736Z-upstream-test.27ngOD/exit-code.txt",
+      "runs/W43/P080/20261230T022736Z-upstream-test.27ngOD/argv.sh",
+      "runs/W43/P080/20261230T022736Z-upstream-test.27ngOD/stdout.log"
+    ],
+    "automation": [
+      "runs/W43/P080/20261230T022755Z-contract.IZJOUq/exit-code.txt",
+      "runs/W43/P080/20261230T022755Z-contract.IZJOUq/argv.sh",
+      "runs/W43/P080/20261230T022755Z-contract.IZJOUq/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

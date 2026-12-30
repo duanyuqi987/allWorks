@@ -1,0 +1,12 @@
+{
+  "week": "W44",
+  "project": "P089",
+  "commit": "15b41af8dd509410adedaa17012ab16168fdcf3a",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "upstream": "https://github.com/promptfoo/promptfoo.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Node.js 24.15.0 与固定 npm 锁，Echo provider",
+  "environment_evidence": "runs/W44/P089/20261230T025159Z-env.KjbfZ4/stdout.log",
+  "checked_at": "2026-12-30T10:58:52+08:00"
+}

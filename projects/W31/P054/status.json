@@ -1,0 +1,42 @@
+{
+  "week": "W31",
+  "project": "P054",
+  "commit": "4d40f91e0ddedf4bc7937aee5a2ca5862785a745",
+  "official_mode": "cpu",
+  "summary": "6.625 s 官方 WAV 18 词 WER 0%，8 kHz 对照 WER 9.09%，通过上游关闭时间戳测试。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W31/P054/checkout.json"
+    ],
+    "analysis": [
+      "projects/W31/P054/source.md"
+    ],
+    "environment": [
+      "runs/W31/P054/20261230T013458Z-env.La7pvN/exit-code.txt",
+      "runs/W31/P054/20261230T013458Z-env.La7pvN/argv.sh",
+      "runs/W31/P054/20261230T013458Z-env.La7pvN/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W31/P054/20261230T013838Z-official.SDtCJS/exit-code.txt",
+      "runs/W31/P054/20261230T013838Z-official.SDtCJS/argv.sh",
+      "runs/W31/P054/20261230T013838Z-official.SDtCJS/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W31/P054/20261230T013839Z-upstream-test.z4sP5z/exit-code.txt",
+      "runs/W31/P054/20261230T013839Z-upstream-test.z4sP5z/argv.sh",
+      "runs/W31/P054/20261230T013839Z-upstream-test.z4sP5z/stdout.log"
+    ],
+    "automation": [
+      "runs/W31/P054/20261230T014009Z-contract.IdqUcR/exit-code.txt",
+      "runs/W31/P054/20261230T014009Z-contract.IdqUcR/argv.sh",
+      "runs/W31/P054/20261230T014009Z-contract.IdqUcR/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

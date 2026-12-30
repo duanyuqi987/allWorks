@@ -1,0 +1,13 @@
+{
+  "week": "W14",
+  "project": "P020",
+  "commit": "8fa29acc6fd1910c3d9659eef6310bdd301cde0a",
+  "upstream": "https://github.com/leggedrobotics/legged_gym.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu_contract_only",
+  "environment": "envs/P020/cpu-contract",
+  "environment_evidence": "runs/W14/P020/20261230T013224Z-env.qixGEp/pip-freeze.txt",
+  "official_runtime": "Isaac Gym Preview 3 + Python 3.8 + RSL RL v1.0.2",
+  "source_license": "BSD-3-Clause"
+}

@@ -1,0 +1,42 @@
+{
+  "week": "W34",
+  "project": "P060",
+  "commit": "0f8a12e8a651062fdee9c33a894bdccd3a8513f1",
+  "official_mode": "cpu",
+  "summary": "实际编解码 44100 Hz、190464 个样本、码流 10×93，独立解码 PCM 一致，上游 12 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W34/P060/checkout.json"
+    ],
+    "analysis": [
+      "projects/W34/P060/source.md"
+    ],
+    "environment": [
+      "runs/W34/P060/20261230T022605Z-env.OXoHjw/exit-code.txt",
+      "runs/W34/P060/20261230T022605Z-env.OXoHjw/argv.sh",
+      "runs/W34/P060/20261230T022605Z-env.OXoHjw/python.txt"
+    ],
+    "official": [
+      "runs/W34/P060/20261230T023256Z-official.CoKfC5/exit-code.txt",
+      "runs/W34/P060/20261230T023256Z-official.CoKfC5/argv.sh",
+      "runs/W34/P060/20261230T023256Z-official.CoKfC5/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W34/P060/20261230T023355Z-upstream-test.ncNf07/exit-code.txt",
+      "runs/W34/P060/20261230T023355Z-upstream-test.ncNf07/argv.sh",
+      "runs/W34/P060/20261230T023355Z-upstream-test.ncNf07/stdout.log"
+    ],
+    "automation": [
+      "runs/W34/P060/20261230T023334Z-contract.QqN4tF/exit-code.txt",
+      "runs/W34/P060/20261230T023334Z-contract.QqN4tF/argv.sh",
+      "runs/W34/P060/20261230T023334Z-contract.QqN4tF/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

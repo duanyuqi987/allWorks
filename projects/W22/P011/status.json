@@ -1,0 +1,45 @@
+{
+  "week": "W22",
+  "project": "P011",
+  "commit": "f58565492ef8fe1e0080e1101d40f775919204d5",
+  "official_mode": "simulator",
+  "summary": "官方 MAVSDK 4.7.0 原生异步 API 在 0.927 s 找到 ArduCopter SITL，并获得姿态。无对端超时和 9 项上游测试通过。",
+  "blockers": [],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W22/P011/20261230T014011Z-env.rgFDo7/exit-code.txt",
+      "runs/W22/P011/20261230T014011Z-env.rgFDo7/argv.sh",
+      "runs/W22/P011/20261230T014011Z-env.rgFDo7/stdout.log",
+      "runs/W22/P011/20261230T014011Z-env.rgFDo7/stderr.log"
+    ],
+    "official": [
+      "runs/W22/P011/20261230T014721Z-official.UBZWfa/exit-code.txt",
+      "runs/W22/P011/20261230T014721Z-official.UBZWfa/argv.sh",
+      "runs/W22/P011/20261230T014721Z-official.UBZWfa/stdout.log",
+      "runs/W22/P011/20261230T014721Z-official.UBZWfa/stderr.log"
+    ],
+    "upstream_tests": [
+      "runs/W22/P011/20261230T014138Z-upstream-test.Np3Y3r/exit-code.txt",
+      "runs/W22/P011/20261230T014138Z-upstream-test.Np3Y3r/argv.sh",
+      "runs/W22/P011/20261230T014138Z-upstream-test.Np3Y3r/stdout.log"
+    ],
+    "automation": [
+      "runs/W22/P011/20261230T014723Z-contract.AeKbH5/exit-code.txt",
+      "runs/W22/P011/20261230T014723Z-contract.AeKbH5/argv.sh",
+      "runs/W22/P011/20261230T014723Z-contract.AeKbH5/stdout.log",
+      "runs/W22/P011/20261230T014723Z-contract.AeKbH5/stderr.log"
+    ],
+    "analysis": [
+      "projects/W22/P011/source.md"
+    ],
+    "checkout": [
+      "projects/W22/P011/checkout.json"
+    ]
+  }
+}

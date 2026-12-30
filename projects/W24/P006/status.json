@@ -1,0 +1,48 @@
+{
+  "week": "W24",
+  "project": "P006",
+  "commit": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+  "official_mode": "firmware_build",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "not_applicable",
+  "automation": "passed",
+  "summary": "ESP-IDF v5.5.1 离线构建上游 ESP32-P4 无无线诊断固件并校验 RISC-V ELF、镜像和分区。应用 266,480 字节，应用分区约余 75%。上游 PID 主机断言通过。板上运行及其余上游矩阵未验收。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W24/P006/checkout.json"
+    ],
+    "environment": [
+      "runs/W24/P006/20261230T030018Z-fetch.BFsdjL/idf-toolchain.sha256",
+      "runs/W24/P006/20261230T030210Z-env.bbX0FY/stdout.log",
+      "runs/W24/P006/20261230T030228Z-env.TosYRU/pip-freeze.txt",
+      "runs/W24/P006/20261230T055425Z-fetch.s5R6d1/idf-submodules.txt"
+    ],
+    "analysis": [
+      "projects/W24/P006/source.md"
+    ],
+    "official": [
+      "runs/W24/P006/20261230T055647Z-official.F5j7wH/exit-code.txt",
+      "runs/W24/P006/20261230T055647Z-official.F5j7wH/argv.sh",
+      "runs/W24/P006/20261230T055647Z-official.F5j7wH/stdout.log",
+      "runs/W24/P006/20261230T055647Z-official.F5j7wH/firmware.json",
+      "runs/W24/P006/20261230T060158Z-build.3ZrtlI/exit-code.txt",
+      "runs/W24/P006/20261230T060158Z-build.3ZrtlI/stdout.log",
+      "runs/W24/P006/20261230T055841Z-build.gqUvAn/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W24/P006/20261230T060158Z-upstream-test.SYVKyP/exit-code.txt",
+      "runs/W24/P006/20261230T060158Z-upstream-test.SYVKyP/ctest-list.json",
+      "runs/W24/P006/20261230T060158Z-upstream-test.SYVKyP/stdout.log"
+    ],
+    "automation": [
+      "runs/W24/P006/20261230T060158Z-contract.yZNef4/exit-code.txt",
+      "runs/W24/P006/20261230T060158Z-contract.yZNef4/argv.sh",
+      "runs/W24/P006/20261230T060158Z-contract.yZNef4/stdout.log",
+      "runs/W24/P006/20261230T060158Z-contract.yZNef4/stderr.log"
+    ]
+  }
+}

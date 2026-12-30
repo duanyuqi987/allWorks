@@ -1,0 +1,14 @@
+{
+  "week": "W20",
+  "project": "P032",
+  "url": "https://github.com/unitreerobotics/unitree_sdk2.git",
+  "course_path": "weeks/W20/P032_unitree_sdk2",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "be1afa825809fab7b0f1ebd42db6c25a6e080cdb",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nbe1afa825809fab7b0f1ebd42db6c25a6e080cdb\tHEAD",
+  "run": "runs/W20/P032/20261229T100307Z-fetch.tdMvNc",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:03:18+08:00"
+}

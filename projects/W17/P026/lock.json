@@ -1,0 +1,13 @@
+{
+  "week": "W17",
+  "project": "P026",
+  "commit": "846988d433ce1f341e85ac6fbd2cd51911bb3341",
+  "upstream": "https://github.com/ZhengyiLuo/PHC.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu_contract_only",
+  "environment": "envs/P026/cpu-contract",
+  "environment_evidence": "runs/W17/P026/20261230T015048Z-env.QYlP13/pip-freeze.txt",
+  "official_runtime": "Isaac Gym + Python 3.8 + RL Games 1.1.4 + SMPL",
+  "source_license": "BSD-3-Clause-Clear"
+}

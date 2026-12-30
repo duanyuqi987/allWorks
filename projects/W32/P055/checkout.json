@@ -1,0 +1,15 @@
+{
+  "week": "W32",
+  "project": "P055",
+  "url": "https://github.com/ollama/ollama.git",
+  "course_path": "weeks/W32/P055_ollama",
+  "status": "passed",
+  "ref": "refs/tags/v0.40.26",
+  "commit": "e26e8ad74e547a85e3c723c7410cee2ffe87cedf",
+  "selection": "与此项目发行包对应的稳定标签，初始源码快照已保留",
+  "remote_refs": "e26e8ad74e547a85e3c723c7410cee2ffe87cedf\trefs/tags/v0.40.26",
+  "run": "runs/W32/P055/20261230T013526Z-fetch.mMae4Y",
+  "previous_errors": [],
+  "checked_at": "2026-12-30T09:35:55+08:00",
+  "repo_path": "upstream/W32/P055-0.40.26"
+}

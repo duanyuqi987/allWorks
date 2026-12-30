@@ -1,0 +1,14 @@
+{
+  "week": "W17",
+  "project": "P026",
+  "url": "https://github.com/ZhengyiLuo/PHC.git",
+  "course_path": "weeks/W17/P026_phc",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "846988d433ce1f341e85ac6fbd2cd51911bb3341",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n846988d433ce1f341e85ac6fbd2cd51911bb3341\tHEAD",
+  "run": "runs/W17/P026/20261229T100141Z-fetch.GAOTcE",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:01:49+08:00"
+}

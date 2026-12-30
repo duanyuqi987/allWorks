@@ -1,0 +1,39 @@
+{
+  "week": "W10",
+  "project": "P040",
+  "commit": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "cpu",
+  "automation": "passed",
+  "upstream_tests": "not_applicable",
+  "summary": "VGGT 官方 kitchen 两图在 CPU 输出相机、正深度和点图。点图重投影误差 P95 8.879 px，深度反投影一致性 0.0000574 px。独立复跑的几何档案逐字节一致，两项非法输入断言通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W10/P040/checkout.json"
+    ],
+    "environment": [
+      "runs/W10/P040/20261230T013209Z-env.uGLEr7/exit-code.txt",
+      "runs/W10/P040/20261230T013209Z-env.uGLEr7/pip-freeze.txt"
+    ],
+    "analysis": [
+      "projects/W10/P040/source.md"
+    ],
+    "upstream_tests": [
+      "projects/W10/P040/source.md"
+    ],
+    "official": [
+      "runs/W10/P040/20261230T022721Z-official.bZUkyd/exit-code.txt",
+      "runs/W10/P040/20261230T022721Z-official.bZUkyd/metrics.json",
+      "runs/W10/P040/20261230T022721Z-official.bZUkyd/inputs.sha256"
+    ],
+    "automation": [
+      "runs/W10/P040/20261230T022907Z-contract.MzjAdd/exit-code.txt",
+      "runs/W10/P040/20261230T022907Z-contract.MzjAdd/metrics.json",
+      "runs/W10/P040/20261230T022907Z-contract.MzjAdd/stdout.log"
+    ]
+  }
+}

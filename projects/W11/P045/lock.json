@@ -1,0 +1,17 @@
+{
+  "week": "W11",
+  "project": "P045",
+  "commit": "4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4",
+  "upstream": "https://github.com/UZ-SLAMLab/ORB_SLAM3.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "environment": "envs/P045/4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4",
+  "runtime": "G++ / C++17，OpenCV 4.5.4，Eigen 3.4，Pangolin",
+  "environment_evidence": "runs/W11/P045/20261230T014144Z-build.V9GC5E",
+  "compiler_compatibility_diff": "runs/W11/P045/20261230T013900Z-build.uxQs1w/compiler-compat.diff",
+  "headless_diff": "runs/W11/P045/20261230T014144Z-build.V9GC5E/disable-viewer.diff",
+  "input_url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_xyz.tgz",
+  "dataset_sha256": "a0236d97b8c30cd93b653656d2b6c293ff7c982a4130ef2a1a8beecdb124ef98",
+  "official_input_hashes": "runs/W11/P045/20261230T014841Z-official.5WWmPH/inputs.sha256",
+  "dataset_download": "runs/W11/P045/20261230T014418Z-env.Yy5HfU/exit-code.txt"
+}

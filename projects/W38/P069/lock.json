@@ -1,0 +1,12 @@
+{
+  "week": "W38",
+  "project": "P069",
+  "commit": "7122963e4f05905a6c9581f8669830f362b4c5a6",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "upstream": "https://github.com/crewAIInc/crewAI.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Python 3.12，固定 CrewAI Flow 源码，SQLiteFlowPersistence",
+  "environment_evidence": "runs/W38/P069/20261230T024337Z-env.kD9Rxc/python.txt",
+  "checked_at": "2026-12-30T10:51:08+08:00"
+}

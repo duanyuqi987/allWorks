@@ -1,0 +1,13 @@
+{
+  "week": "W29",
+  "project": "P050",
+  "commit": "446da2ad95fc90d67a3b12e12ea3f5410b9b3ec4",
+  "upstream": "https://github.com/snakers4/silero-vad.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "environment": "envs/P050/446da2ad95fc90d67a3b12e12ea3f5410b9b3ec4",
+  "environment_evidence": "runs/W29/P050/20261229T101412Z-env.ykUwW7",
+  "dependency_manifest": "runs/W29/P050/20261229T101412Z-env.ykUwW7/pip-freeze.txt",
+  "inputs_sha256": "runs/W29/P050/20261229T101735Z-official.zQT8m4/inputs.sha256"
+}

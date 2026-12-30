@@ -1,0 +1,13 @@
+{
+  "week": "W30",
+  "project": "P051",
+  "commit": "86098128c0b4f24f0e2aa2994de830614b474227",
+  "upstream": "https://github.com/openai/whisper.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "environment": "envs/P051/86098128c0b4f24f0e2aa2994de830614b474227",
+  "environment_evidence": "runs/W30/P051/20261229T101412Z-env.bYX97r",
+  "dependency_manifest": "runs/W30/P051/20261229T101412Z-env.bYX97r/pip-freeze.txt",
+  "inputs_sha256": "runs/W30/P051/20261229T101648Z-official.SpMIDE/inputs.sha256"
+}

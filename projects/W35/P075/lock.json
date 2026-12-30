@@ -1,0 +1,12 @@
+{
+  "week": "W35",
+  "project": "P075",
+  "commit": "d4f413da12265c0e65b8df4a88284594afc8841f",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "upstream": "https://github.com/livekit/agents.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Python 3.12，源码安装 livekit-agents 及插件，Qwen3.5 CPU",
+  "environment_evidence": "runs/W35/P075/20261230T014529Z-env.cCzIWN/pip-freeze.txt",
+  "checked_at": "2026-12-30T09:50:50+08:00"
+}

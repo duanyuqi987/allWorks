@@ -1,0 +1,59 @@
+{
+  "week": "W28",
+  "project": "P014",
+  "commit": "41be219fe4ecc43bf0e0c2b42a523f8755ccc0bd",
+  "official_mode": "simulator",
+  "summary": "Jammy ROS 1 离屏仿真闭环通过，平面终点误差 0.030 m，默认高度低约 0.39 m。上游 7 项 GTest 经构建兼容后通过。课程验证了轨迹连续性和占据区无路径返回。点云节点关闭时仍报 Boost 互斥锁异常。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W28/P014/checkout.json"
+    ],
+    "analysis": [
+      "projects/W28/P014/source.md"
+    ],
+    "environment": [
+      "runs/W28/P014/20261230T060003Z-env.rS4ddm/exit-code.txt",
+      "runs/W28/P014/20261230T060003Z-env.rS4ddm/argv.sh",
+      "runs/W28/P014/20261230T060003Z-env.rS4ddm/stdout.log",
+      "runs/W28/P014/20261230T060003Z-env.rS4ddm/image.lock",
+      "runs/W28/P014/20261230T060003Z-env.rS4ddm/packages.sha256",
+      "runs/W28/P014/20261230T060450Z-build.is4Gnt/exit-code.txt",
+      "runs/W28/P014/20261230T060450Z-build.is4Gnt/stdout.log",
+      "runs/W28/P014/20261230T060450Z-build.is4Gnt/jammy-compat.patch"
+    ],
+    "official": [
+      "runs/W28/P014/20261230T060628Z-official.O6sRnR/exit-code.txt",
+      "runs/W28/P014/20261230T060628Z-official.O6sRnR/argv.sh",
+      "runs/W28/P014/20261230T060628Z-official.O6sRnR/stdout.log",
+      "runs/W28/P014/20261230T060628Z-official.O6sRnR/launch.log",
+      "runs/W28/P014/20261230T060628Z-official.O6sRnR/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "runs/W28/P014/20261230T060517Z-upstream-test.vbkCt2/exit-code.txt",
+      "runs/W28/P014/20261230T060517Z-upstream-test.vbkCt2/argv.sh",
+      "runs/W28/P014/20261230T060517Z-upstream-test.vbkCt2/stdout.log",
+      "runs/W28/P014/20261230T060517Z-upstream-test.vbkCt2/gtest-uav_utils-test.xml"
+    ],
+    "automation": [
+      "runs/W28/P014/20261230T060628Z-contract.ZDmecZ/exit-code.txt",
+      "runs/W28/P014/20261230T060628Z-contract.ZDmecZ/argv.sh",
+      "runs/W28/P014/20261230T060628Z-contract.ZDmecZ/stdout.log",
+      "runs/W28/P014/20261230T060003Z-contract.NJLw1W/exit-code.txt",
+      "runs/W28/P014/20261230T060003Z-contract.NJLw1W/argv.sh",
+      "runs/W28/P014/20261230T060003Z-contract.NJLw1W/stdout.log"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "limitations": [
+    "Ubuntu 20.04 Noetic 官方镜像下载超时，实测环境为 Jammy ROS 1 兼容容器。",
+    "默认控制器质量与仿真质量不一致，停稳高度比目标低约 0.39 m。",
+    "pcl_render_node 在收到关闭信号后返回 -6，容器已回收。",
+    "原 uav_utils 测试目标链接不存在的同名库，隔离副本更正 Catkin 链接声明后测试通过。"
+  ]
+}

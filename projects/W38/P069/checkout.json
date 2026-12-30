@@ -1,0 +1,14 @@
+{
+  "week": "W38",
+  "project": "P069",
+  "url": "https://github.com/crewAIInc/crewAI.git",
+  "course_path": "weeks/W38/P069_crewai",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "7122963e4f05905a6c9581f8669830f362b4c5a6",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n7122963e4f05905a6c9581f8669830f362b4c5a6\tHEAD",
+  "run": "runs/W38/P069/20261229T101553Z-fetch.uafRXi",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:16:31+08:00"
+}

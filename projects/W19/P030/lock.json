@@ -1,0 +1,15 @@
+{
+  "week": "W19",
+  "project": "P030",
+  "commit": "2d1b39bf761a8c4e9eac9b0594a34da493c41dfd",
+  "upstream": "https://github.com/amazon-far/holosoma.git",
+  "source_ref": "refs/heads/main",
+  "mode": "cpu",
+  "environment": "envs/P030/cpu-native",
+  "environment_evidence": "runs/W19/P030/20261230T021637Z-build.FqUBuT/cmake-cache.txt",
+  "official_runtime": "Ubuntu 22.04.5, CMake 4.5.1, GCC 12.3.0, ONNX Runtime 1.30.0 CPU",
+  "source_license": "Apache-2.0",
+  "build_tools": "envs/P030/build-tools",
+  "runtime_sha256": "runs/W19/P030/20261230T021622Z-env.6Px37g/runtime.sha256",
+  "inputs_sha256": "runs/W19/P030/20261230T022715Z-official.2mLscS/inputs.sha256"
+}

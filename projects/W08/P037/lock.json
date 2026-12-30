@@ -1,0 +1,14 @@
+{
+  "week": "W08",
+  "project": "P037",
+  "commit": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+  "upstream": "https://github.com/DepthAnything/Depth-Anything-V2.git",
+  "ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 LTS x86_64",
+  "python": "3.10.12",
+  "official_mode": "cpu",
+  "dependency_manifest": "runs/W08/P037/20261229T095904Z-env.ASOp1U/pip-freeze.txt",
+  "input_hashes": "runs/W08/P037/20261229T100133Z-official.cHowwm/inputs.sha256",
+  "environment": "envs/P037/a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+  "wheel_hashes": "runs/W08/P037/20261229T095904Z-env.ASOp1U/wheels.sha256"
+}

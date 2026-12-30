@@ -1,0 +1,14 @@
+{
+  "week": "W44",
+  "project": "P088",
+  "url": "https://github.com/NVIDIA/garak.git",
+  "course_path": "weeks/W44/P088_garak",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "c4f36935c6420af192cd3668bb9b785e8284653d",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nc4f36935c6420af192cd3668bb9b785e8284653d\tHEAD",
+  "run": "runs/W44/P088/20261229T102049Z-fetch.gGPggj",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:20:53+08:00"
+}

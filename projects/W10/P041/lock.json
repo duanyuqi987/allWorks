@@ -1,0 +1,16 @@
+{
+  "week": "W10",
+  "project": "P041",
+  "commit": "f5209afc300cec36239a7ac992263f36847bbba0",
+  "upstream": "https://github.com/naver/mast3r.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "environment": "envs/P041/f5209afc300cec36239a7ac992263f36847bbba0",
+  "runtime": "PyTorch 2.7.1+cpu，CroCo 和 DUSt3R 固定子模块",
+  "environment_evidence": "runs/W10/P041/20261230T013424Z-env.uUm3k8",
+  "submodule_manifest": "runs/W10/P041/20261230T013424Z-env.uUm3k8/submodules.txt",
+  "weights_ref": "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric@06e7259f34c3060f322df5cb0c7b9094f57e41fc",
+  "weights_sha256": "0a615eb05fa9db654050aa655945ee5696e7c6c1b7f93f1ee8c37249010f6feb",
+  "official_input_hashes": "runs/W10/P041/20261230T021057Z-official.F0gV55/inputs.sha256",
+  "weights_download": "runs/W10/P041/20261230T020955Z-env.I9lbnU/assets.sha256"
+}

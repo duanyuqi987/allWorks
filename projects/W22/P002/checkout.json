@@ -1,0 +1,14 @@
+{
+  "week": "W22",
+  "project": "P002",
+  "url": "https://github.com/ArduPilot/ardupilot.git",
+  "course_path": "weeks/W22/P002_ardupilot",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "c48f309951ac40de8e596585094d78eda64bd524",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\nc48f309951ac40de8e596585094d78eda64bd524\tHEAD",
+  "run": "runs/W22/P002/20261229T100457Z-fetch.BUB7tU",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:07:18+08:00"
+}

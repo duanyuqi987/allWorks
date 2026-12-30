@@ -1,0 +1,15 @@
+{
+  "week": "W28",
+  "project": "P015",
+  "url": "https://github.com/ZJU-FAST-Lab/ego-planner-swarm.git",
+  "course_path": "weeks/W28/P015_ego-planner-swarm",
+  "status": "passed",
+  "ref": "refs/heads/ros2_version",
+  "commit": "23a8d5a191711dd65633df689bd00f55d4dea8f9",
+  "selection": "README 指定 ROS 2 分支以匹配本机 ROS Humble，保留 ROS 1 快照",
+  "remote_refs": "23a8d5a191711dd65633df689bd00f55d4dea8f9\trefs/heads/ros2_version",
+  "run": "runs/W28/P015/20261230T015203Z-fetch.JfmnbO",
+  "previous_errors": [],
+  "checked_at": "2026-12-30T09:55:09+08:00",
+  "repo_path": "upstream/W28/P015-ros2"
+}

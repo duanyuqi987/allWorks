@@ -1,0 +1,14 @@
+{
+  "week": "W16",
+  "project": "P023",
+  "url": "https://github.com/carlosferrazza/humanoid-bench.git",
+  "course_path": "weeks/W16/P023_humanoid-bench",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "cb1189039151c8aadaaa987b442da54383c87fab",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\ncb1189039151c8aadaaa987b442da54383c87fab\tHEAD",
+  "run": "runs/W16/P023/20261229T095917Z-fetch.3d4eoj",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:00:17+08:00"
+}

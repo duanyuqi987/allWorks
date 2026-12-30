@@ -1,0 +1,43 @@
+{
+  "week": "W43",
+  "project": "P079",
+  "commit": "b4d85bcf2c5ac6435def69f0b1a7e4971d96d431",
+  "official_mode": "cpu",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "专用 Xvfb 上的原生 ComputerService 返回两张 640×480 PNG；不同背景摘要不同。真实 SDK 命令保留退出码 7，60 项上游测试和真实 Shell/Files RPC 自动化通过。完整官方容器和 VM 未验收。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W43/P079/checkout.json"
+    ],
+    "environment": [
+      "runs/W43/P079/20261230T025726Z-env.hlUeRi/exit-code.txt",
+      "runs/W43/P079/20261230T025726Z-env.hlUeRi/requirements.lock",
+      "runs/W43/P079/20261230T025617Z-env.mmeAR7/exit-code.txt",
+      "runs/W43/P079/20261230T025617Z-env.mmeAR7/stdout.log",
+      "runs/W43/P079/20261230T025212Z-env.TTW2bC/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W43/P079/source.md"
+    ],
+    "official": [
+      "runs/W43/P079/20261230T025749Z-official.O5ZGnj/exit-code.txt",
+      "runs/W43/P079/20261230T025749Z-official.O5ZGnj/result.json",
+      "runs/W43/P079/20261230T025749Z-official.O5ZGnj/desktop.png",
+      "runs/W43/P079/20261230T025749Z-official.O5ZGnj/desktop-control.png"
+    ],
+    "upstream_tests": [
+      "runs/W43/P079/20261230T025749Z-upstream-test.6eqSox/exit-code.txt",
+      "runs/W43/P079/20261230T025749Z-upstream-test.6eqSox/stdout.log"
+    ],
+    "automation": [
+      "runs/W43/P079/20261230T025749Z-contract.PzrZjv/exit-code.txt",
+      "runs/W43/P079/20261230T025749Z-contract.PzrZjv/result.json"
+    ]
+  }
+}

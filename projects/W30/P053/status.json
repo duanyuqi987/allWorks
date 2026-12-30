@@ -1,0 +1,39 @@
+{
+  "week": "W30",
+  "project": "P053",
+  "commit": "619594221564e7928c830db85773aa407a047dcc",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "cpu",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "CTranslate2 CPU int8 对同一 11 秒语音 WER 为 0%，该次实测 RTF 0.0244。上游模型索引测试通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W30/P053/checkout.json"
+    ],
+    "environment": [
+      "runs/W30/P053/20261229T101820Z-env.wNve18/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W30/P053/source.md"
+    ],
+    "official": [
+      "runs/W30/P053/20261229T102212Z-official.cumkG7/exit-code.txt",
+      "runs/W30/P053/20261229T102212Z-official.cumkG7/argv.sh",
+      "runs/W30/P053/20261229T102212Z-official.cumkG7/stdout.log",
+      "runs/W30/P053/20261229T102212Z-official.cumkG7/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "runs/W30/P053/20261229T102330Z-upstream-test.qoTEl9/exit-code.txt",
+      "runs/W30/P053/20261229T102330Z-upstream-test.qoTEl9/argv.sh"
+    ],
+    "automation": [
+      "runs/W30/P053/20261229T102330Z-contract.T1Ke4T/exit-code.txt",
+      "runs/W30/P053/20261229T102330Z-contract.T1Ke4T/argv.sh"
+    ]
+  }
+}

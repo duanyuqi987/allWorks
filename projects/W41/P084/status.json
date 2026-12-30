@@ -1,0 +1,42 @@
+{
+  "week": "W41",
+  "project": "P084",
+  "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
+  "official_mode": "local_service",
+  "summary": "双用户隔离、更新和删除通过，冷启动验证删除 0 条、保留 1 条。26 项上游测试通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W41/P084/checkout.json"
+    ],
+    "analysis": [
+      "projects/W41/P084/source.md"
+    ],
+    "environment": [
+      "runs/W41/P084/20261230T021012Z-env.apMFBn/exit-code.txt",
+      "runs/W41/P084/20261230T021012Z-env.apMFBn/argv.sh",
+      "runs/W41/P084/20261230T021012Z-env.apMFBn/python.txt"
+    ],
+    "official": [
+      "runs/W41/P084/20261230T060152Z-official.HGXFeD/exit-code.txt",
+      "runs/W41/P084/20261230T060152Z-official.HGXFeD/argv.sh",
+      "runs/W41/P084/20261230T060152Z-official.HGXFeD/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W41/P084/20261230T021504Z-upstream-test.iIbh8D/exit-code.txt",
+      "runs/W41/P084/20261230T021504Z-upstream-test.iIbh8D/argv.sh",
+      "runs/W41/P084/20261230T021504Z-upstream-test.iIbh8D/stdout.log"
+    ],
+    "automation": [
+      "runs/W41/P084/20261230T060221Z-contract.kO86pq/exit-code.txt",
+      "runs/W41/P084/20261230T060221Z-contract.kO86pq/argv.sh",
+      "runs/W41/P084/20261230T060221Z-contract.kO86pq/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

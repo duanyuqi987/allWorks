@@ -1,0 +1,15 @@
+{
+  "week": "W46",
+  "project": "P094",
+  "url": "https://github.com/coollabsio/coolify.git",
+  "course_path": "weeks/W46/P094_coolify",
+  "status": "passed",
+  "ref": "refs/tags/v4.7.13",
+  "commit": "cd400c4d1364390b203de10fed508b63a067990b",
+  "selection": "与此项目发行包对应的稳定标签，初始源码快照已保留",
+  "remote_refs": "cd400c4d1364390b203de10fed508b63a067990b\trefs/tags/v4.7.13",
+  "run": "runs/W46/P094/20261230T023728Z-fetch.60mXN2",
+  "previous_errors": [],
+  "checked_at": "2026-12-30T10:41:13+08:00",
+  "repo_path": "upstream/W46/P094-4.7.13"
+}

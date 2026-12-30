@@ -1,0 +1,11 @@
+{
+  "week": "W20",
+  "project": "P032",
+  "commit": "be1afa825809fab7b0f1ebd42db6c25a6e080cdb",
+  "upstream": "https://github.com/unitreerobotics/unitree_sdk2.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "environment": "envs/P032/be1afa825809fab7b0f1ebd42db6c25a6e080cdb",
+  "environment_evidence": "runs/W20/P032/20261229T100859Z-build.yrct5o"
+}

@@ -1,0 +1,14 @@
+{
+  "week": "W29",
+  "project": "P049",
+  "url": "https://github.com/dscripka/openWakeWord.git",
+  "course_path": "weeks/W29/P049_openwakeword",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "368c03716d1e92591906a84949bc477f3a834455",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n368c03716d1e92591906a84949bc477f3a834455\tHEAD",
+  "run": "runs/W29/P049/20261229T101301Z-fetch.YWRE9w",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:13:04+08:00"
+}

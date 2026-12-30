@@ -1,0 +1,42 @@
+{
+  "week": "W29",
+  "project": "P049",
+  "commit": "368c03716d1e92591906a84949bc477f3a834455",
+  "official_mode": "cpu",
+  "summary": "官方 Alexa WAV 唤醒峰值约 1.0，静音低于 0.000052，上游 2 项测试通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W29/P049/checkout.json"
+    ],
+    "analysis": [
+      "projects/W29/P049/source.md"
+    ],
+    "environment": [
+      "runs/W29/P049/20261230T013303Z-build.EgVAr3/exit-code.txt",
+      "runs/W29/P049/20261230T013303Z-build.EgVAr3/argv.sh",
+      "runs/W29/P049/20261230T013303Z-build.EgVAr3/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W29/P049/20261230T013526Z-official.GhnmtU/exit-code.txt",
+      "runs/W29/P049/20261230T013526Z-official.GhnmtU/argv.sh",
+      "runs/W29/P049/20261230T013526Z-official.GhnmtU/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W29/P049/20261230T013527Z-upstream-test.qN4zva/exit-code.txt",
+      "runs/W29/P049/20261230T013527Z-upstream-test.qN4zva/argv.sh",
+      "runs/W29/P049/20261230T013527Z-upstream-test.qN4zva/stdout.log"
+    ],
+    "automation": [
+      "runs/W29/P049/20261230T013529Z-contract.M6hZRi/exit-code.txt",
+      "runs/W29/P049/20261230T013529Z-contract.M6hZRi/argv.sh",
+      "runs/W29/P049/20261230T013529Z-contract.M6hZRi/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

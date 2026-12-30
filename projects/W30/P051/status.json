@@ -1,0 +1,39 @@
+{
+  "week": "W30",
+  "project": "P051",
+  "commit": "86098128c0b4f24f0e2aa2994de830614b474227",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "cpu",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 Whisper tiny.en 识别 11 秒公共演讲，22 个参考词 WER 为 0% ，上游 9 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W30/P051/checkout.json"
+    ],
+    "environment": [
+      "runs/W30/P051/20261229T101412Z-env.bYX97r/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W30/P051/source.md"
+    ],
+    "official": [
+      "runs/W30/P051/20261229T101648Z-official.SpMIDE/exit-code.txt",
+      "runs/W30/P051/20261229T101648Z-official.SpMIDE/argv.sh",
+      "runs/W30/P051/20261229T101648Z-official.SpMIDE/stdout.log",
+      "runs/W30/P051/20261229T101648Z-official.SpMIDE/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "runs/W30/P051/20261229T101648Z-upstream-test.M8fZcW/exit-code.txt",
+      "runs/W30/P051/20261229T101648Z-upstream-test.M8fZcW/argv.sh"
+    ],
+    "automation": [
+      "runs/W30/P051/20261229T101950Z-contract.zRiLug/exit-code.txt",
+      "runs/W30/P051/20261229T101950Z-contract.zRiLug/argv.sh"
+    ]
+  }
+}

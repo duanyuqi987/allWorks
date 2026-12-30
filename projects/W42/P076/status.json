@@ -1,0 +1,39 @@
+{
+  "week": "W42",
+  "project": "P076",
+  "commit": "fb2d8d0d31b2ad1203c291c9f304a53e833d360f",
+  "official_mode": "cpu",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "Browser Use 本地 README 入口在独立 Chromium 实跑，正例 idle→confirmed、负对照 idle→idle，5 项真实浏览器测试和 4 项启动边界测试通过。模型消息使用上游测试的固定回放。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W42/P076/checkout.json"
+    ],
+    "environment": [
+      "runs/W42/P076/20261230T023459Z-env.FLhxbm/exit-code.txt",
+      "runs/W42/P076/20261230T023459Z-env.FLhxbm/requirements.lock"
+    ],
+    "analysis": [
+      "projects/W42/P076/source.md"
+    ],
+    "official": [
+      "runs/W42/P076/20261230T023831Z-official.U3xSr3/exit-code.txt",
+      "runs/W42/P076/20261230T023831Z-official.U3xSr3/result.json"
+    ],
+    "upstream_tests": [
+      "runs/W42/P076/20261230T023831Z-upstream-test.0x70K4/exit-code.txt",
+      "runs/W42/P076/20261230T023831Z-upstream-test.0x70K4/stdout.log"
+    ],
+    "automation": [
+      "runs/W42/P076/20261230T024155Z-contract.6I7lSz/exit-code.txt",
+      "runs/W42/P076/20261230T024155Z-contract.6I7lSz/stdout.log",
+      "runs/W42/P076/20261230T023831Z-official.U3xSr3/result.json"
+    ]
+  }
+}

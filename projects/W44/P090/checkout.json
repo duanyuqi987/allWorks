@@ -1,0 +1,14 @@
+{
+  "week": "W44",
+  "project": "P090",
+  "url": "https://github.com/gitleaks/gitleaks.git",
+  "course_path": "weeks/W44/P090_gitleaks",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c\tHEAD",
+  "run": "runs/W44/P090/20261229T102136Z-fetch.q16K0e",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:21:38+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "week": "W39",
+  "project": "P073",
+  "url": "https://github.com/docling-project/docling.git",
+  "course_path": "weeks/W39/P073_docling",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "1576517131461757620d1acec062f25e3cf16d82",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n1576517131461757620d1acec062f25e3cf16d82\tHEAD",
+  "run": "runs/W39/P073/20261229T101710Z-fetch.9qPBBf",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:18:20+08:00"
+}

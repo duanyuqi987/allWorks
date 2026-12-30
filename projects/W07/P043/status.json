@@ -1,0 +1,36 @@
+{
+  "week": "W07",
+  "project": "P043",
+  "commit": "82e02e8029753ad4ef13cf06be7f4fc5facdda4d",
+  "official_mode": "cpu",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方苹果录像前 16 帧、36 个查询点，可见比例 0.8420。上游 2 项和课程 2 项断言通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W07/P043/checkout.json"
+    ],
+    "environment": [
+      "runs/W07/P043/20261229T095749Z-env.0etuDK/pip-freeze.txt",
+      "runs/W07/P043/20261229T095749Z-env.0etuDK/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W07/P043/source.md"
+    ],
+    "official": [
+      "runs/W07/P043/20261229T100130Z-official.sDyN1u/stdout.log",
+      "runs/W07/P043/20261229T100130Z-official.sDyN1u/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "runs/W07/P043/20261229T100135Z-upstream-test.7aGNmn/stderr.log"
+    ],
+    "automation": [
+      "runs/W07/P043/20261229T100136Z-contract.UoKHCp/stderr.log"
+    ]
+  }
+}

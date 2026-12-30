@@ -1,0 +1,15 @@
+{
+  "week": "W46",
+  "project": "P095",
+  "url": "https://github.com/louislam/uptime-kuma.git",
+  "course_path": "weeks/W46/P095_uptime-kuma",
+  "status": "passed",
+  "ref": "refs/tags/2.5.13",
+  "commit": "949f45d0deb5a2d16631e8b4cf1c3e0ac25a8b05",
+  "selection": "与此项目发行包对应的稳定标签，初始源码快照已保留",
+  "remote_refs": "949f45d0deb5a2d16631e8b4cf1c3e0ac25a8b05\trefs/tags/2.5.13",
+  "run": "runs/W46/P095/20261230T015634Z-fetch.ud5qzg",
+  "previous_errors": [],
+  "checked_at": "2026-12-30T09:56:43+08:00",
+  "repo_path": "upstream/W46/P095-2.5.13"
+}

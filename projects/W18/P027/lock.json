@@ -1,0 +1,16 @@
+{
+  "week": "W18",
+  "project": "P027",
+  "commit": "df5320cc47dd8cad97961bdfabfe402dd62ad999",
+  "upstream": "https://github.com/LeCAR-Lab/ASAP.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P027/sim2sim-cpu",
+  "environment_evidence": "runs/W18/P027/20261230T015740Z-env.ItL0uf/pip-freeze.txt",
+  "inputs_sha256": "runs/W18/P027/20261230T015841Z-official.Zi8ubl/inputs.sha256",
+  "sdk_commit": "runs/W18/P027/20261230T015740Z-env.ItL0uf/sdk-commit.txt",
+  "sdk_native_sha256": "runs/W18/P027/20261230T015740Z-env.ItL0uf/sdk-native.sha256",
+  "official_runtime": "ROS 2 Humble + Python 3.10 + MuJoCo 3.13.0 + ONNX Runtime 1.23.2 CPU",
+  "source_license": "MIT"
+}

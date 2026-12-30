@@ -1,0 +1,48 @@
+{
+  "week": "W28",
+  "project": "P015",
+  "commit": "23a8d5a191711dd65633df689bd00f55d4dea8f9",
+  "official_mode": "simulator",
+  "summary": "官方十机软件仿真实测 442 条共享样条，各车均移动。十机采样最小距离 0.792 m。上游静态检查仍有 313 项失败。",
+  "blockers": [
+    "ROS 2 分支上游 ament 的 flake8、lint_cmake、uncrustify 检查有 313 项失败。"
+  ],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "failed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W28/P015/20261230T015509Z-env.lPFdXD/exit-code.txt",
+      "runs/W28/P015/20261230T015509Z-env.lPFdXD/argv.sh",
+      "runs/W28/P015/20261230T015509Z-env.lPFdXD/stdout.log",
+      "runs/W28/P015/20261230T015509Z-env.lPFdXD/stderr.log"
+    ],
+    "official": [
+      "runs/W28/P015/20261230T020240Z-official.cDYoe2/exit-code.txt",
+      "runs/W28/P015/20261230T020240Z-official.cDYoe2/argv.sh",
+      "runs/W28/P015/20261230T020240Z-official.cDYoe2/stdout.log",
+      "runs/W28/P015/20261230T060243Z-official.a1SKS8/exit-code.txt",
+      "runs/W28/P015/20261230T060243Z-official.a1SKS8/argv.sh",
+      "runs/W28/P015/20261230T060243Z-official.a1SKS8/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W28/P015/20261230T020100Z-upstream-test.MWipi3/exit-code.txt",
+      "runs/W28/P015/20261230T020100Z-upstream-test.MWipi3/argv.sh",
+      "runs/W28/P015/20261230T020100Z-upstream-test.MWipi3/stdout.log"
+    ],
+    "automation": [
+      "runs/W28/P015/20261230T020242Z-contract.pbsLTp/exit-code.txt",
+      "runs/W28/P015/20261230T020242Z-contract.pbsLTp/argv.sh",
+      "runs/W28/P015/20261230T020242Z-contract.pbsLTp/stdout.log"
+    ],
+    "analysis": [
+      "projects/W28/P015/source.md"
+    ],
+    "checkout": [
+      "projects/W28/P015/checkout.json"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "week": "W15",
+  "project": "P021",
+  "url": "https://github.com/unitreerobotics/unitree_rl_gym.git",
+  "course_path": "weeks/W15/P021_unitree_rl_gym",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "276801e46c5d433564f24658bac64f254b7d2d4b",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n276801e46c5d433564f24658bac64f254b7d2d4b\tHEAD",
+  "run": "runs/W15/P021/20261229T095838Z-fetch.RmlI7O",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:59:02+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "week": "W06",
+  "project": "P036",
+  "commit": "856dde20aee659246248e20734ef9ba5214f5e44",
+  "upstream": "https://github.com/IDEA-Research/GroundingDINO.git",
+  "ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 LTS x86_64",
+  "python": "3.10.12",
+  "official_mode": "cpu",
+  "dependency_manifest": "runs/W06/P036/20261229T095237Z-env.JGK7bC/pip-freeze.txt",
+  "input_hashes": "runs/W06/P036/20261229T100003Z-official.r6ouFE/inputs.sha256",
+  "environment": "envs/P036/856dde20aee659246248e20734ef9ba5214f5e44",
+  "wheel_hashes": "runs/W06/P036/20261229T095237Z-env.JGK7bC/wheels.sha256"
+}

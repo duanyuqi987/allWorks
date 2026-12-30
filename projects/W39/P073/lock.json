@@ -1,0 +1,12 @@
+{
+  "week": "W39",
+  "project": "P073",
+  "commit": "1576517131461757620d1acec062f25e3cf16d82",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "upstream": "https://github.com/docling-project/docling.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Python 3.12，固定 docling-slim 源码，BeautifulSoup HTML 后端",
+  "environment_evidence": "runs/W39/P073/20261230T014408Z-env.MVHxff/python.txt",
+  "checked_at": "2026-12-30T09:50:50+08:00"
+}

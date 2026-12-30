@@ -1,0 +1,39 @@
+{
+  "week": "W12",
+  "project": "P046",
+  "commit": "d9af94e189bb6b66ace541aed1c9898f058a6cf1",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "cpu",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方立体数据库重放得到 37 个节点和 2 次全局回环；SQLite 完整性通过，上游 91 项通过、6 项 g2o 相关跳过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W12/P046/checkout.json"
+    ],
+    "environment": [
+      "runs/W12/P046/20261229T101711Z-build.vQVNO9/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W12/P046/source.md"
+    ],
+    "official": [
+      "runs/W12/P046/20261229T101555Z-official.bASY1A/exit-code.txt",
+      "runs/W12/P046/20261229T101555Z-official.bASY1A/argv.sh",
+      "runs/W12/P046/20261229T101555Z-official.bASY1A/stdout.log",
+      "runs/W12/P046/20261229T101555Z-official.bASY1A/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "runs/W12/P046/20261229T101859Z-upstream-test.HYKU8I/exit-code.txt",
+      "runs/W12/P046/20261229T101859Z-upstream-test.HYKU8I/argv.sh"
+    ],
+    "automation": [
+      "runs/W12/P046/20261229T101950Z-contract.Y7JpAP/exit-code.txt",
+      "runs/W12/P046/20261229T101950Z-contract.Y7JpAP/argv.sh"
+    ]
+  }
+}

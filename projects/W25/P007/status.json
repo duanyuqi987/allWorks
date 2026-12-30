@@ -1,0 +1,43 @@
+{
+  "week": "W25",
+  "project": "P007",
+  "commit": "4d7e86cbf0b5f872937e81d8bad69171263b1b16",
+  "official_mode": "cpu",
+  "summary": "ExpressLRS 原生目标构建完成，FIFO 8 项、全量 254 项、遥测断言 14 项通过。",
+  "blockers": [],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W25/P007/20261230T014529Z-env.h2BDop/exit-code.txt",
+      "runs/W25/P007/20261230T014529Z-env.h2BDop/argv.sh",
+      "runs/W25/P007/20261230T014529Z-env.h2BDop/stdout.log",
+      "runs/W25/P007/20261230T014529Z-env.h2BDop/stderr.log"
+    ],
+    "official": [
+      "runs/W25/P007/20261230T015509Z-official.mM2kCR/exit-code.txt",
+      "runs/W25/P007/20261230T015509Z-official.mM2kCR/argv.sh",
+      "runs/W25/P007/20261230T015509Z-official.mM2kCR/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W25/P007/20261230T015203Z-upstream-test.BvPQvV/exit-code.txt",
+      "runs/W25/P007/20261230T015203Z-upstream-test.BvPQvV/argv.sh",
+      "runs/W25/P007/20261230T015203Z-upstream-test.BvPQvV/stdout.log"
+    ],
+    "automation": [
+      "runs/W25/P007/20261230T015509Z-contract.FODORG/exit-code.txt",
+      "runs/W25/P007/20261230T015509Z-contract.FODORG/argv.sh",
+      "runs/W25/P007/20261230T015509Z-contract.FODORG/stdout.log"
+    ],
+    "analysis": [
+      "projects/W25/P007/source.md"
+    ],
+    "checkout": [
+      "projects/W25/P007/checkout.json"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "week": "W16",
+  "project": "P023",
+  "commit": "cb1189039151c8aadaaa987b442da54383c87fab",
+  "upstream": "https://github.com/carlosferrazza/humanoid-bench.git",
+  "source_ref": "refs/heads/main",
+  "mode": "simulator",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "environment": "envs/P023/cb1189039151c8aadaaa987b442da54383c87fab",
+  "environment_evidence": "runs/W16/P023/20261229T103729Z-env.8rQu3f/pip-freeze.txt",
+  "runtime": "Python 3.10，MuJoCo 3.1.6，Gymnasium 0.29.1，Mesa EGL",
+  "inputs_sha256": "runs/W16/P023/20261229T103937Z-official.d2f5MJ/inputs.sha256"
+}

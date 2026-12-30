@@ -1,0 +1,41 @@
+{
+  "week": "W44",
+  "project": "P090",
+  "commit": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+  "official_mode": "cpu",
+  "summary": "官方扫描入口检测到 1 条合成标记并完成脱敏，空对照 0 条。上游 2 组测试通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W44/P090/checkout.json"
+    ],
+    "environment": [
+      "runs/W44/P090/20261229T102622Z-build.nx3Wws/exit-code.txt",
+      "runs/W44/P090/20261229T102622Z-build.nx3Wws/binaries.sha256"
+    ],
+    "analysis": [
+      "projects/W44/P090/source.md"
+    ],
+    "official": [
+      "runs/W44/P090/20261229T102753Z-official.7jJYJa/exit-code.txt",
+      "runs/W44/P090/20261229T102753Z-official.7jJYJa/argv.sh",
+      "runs/W44/P090/20261229T102753Z-official.7jJYJa/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W44/P090/20261229T102817Z-upstream-test.ILejId/exit-code.txt",
+      "runs/W44/P090/20261229T102817Z-upstream-test.ILejId/argv.sh",
+      "runs/W44/P090/20261229T102817Z-upstream-test.ILejId/stdout.log"
+    ],
+    "automation": [
+      "runs/W44/P090/20261229T102753Z-contract.vwXUIs/exit-code.txt",
+      "runs/W44/P090/20261229T102753Z-contract.vwXUIs/argv.sh",
+      "runs/W44/P090/20261229T102753Z-contract.vwXUIs/stdout.log"
+    ]
+  },
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

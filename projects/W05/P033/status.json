@@ -1,0 +1,36 @@
+{
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "week": "W05",
+  "project": "P033",
+  "commit": "49486f61fb25722cbcf586b7f4320921d46fb38e",
+  "official_mode": "cpu",
+  "blockers": [],
+  "summary": "13 帧棋盘图，RMS 0.196235113 px；官方案例复跑 2 次，上游测试 3 项，课程断言 2 项。",
+  "evidence": {
+    "checkout": [
+      "projects/W05/P033/checkout.json"
+    ],
+    "environment": [
+      "runs/W05/P033/20261229T094715Z-env.bEp8Vn/pip-freeze.txt",
+      "runs/W05/P033/20261229T094715Z-env.bEp8Vn/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W05/P033/source.md"
+    ],
+    "official": [
+      "runs/W05/P033/20261229T095103Z-official.o0PtSI/stdout.log",
+      "runs/W05/P033/20261229T095103Z-official.o0PtSI/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "runs/W05/P033/20261229T095103Z-upstream-test.aO0CA2/stderr.log"
+    ],
+    "automation": [
+      "runs/W05/P033/20261229T095104Z-contract.TrCI6W/stderr.log"
+    ]
+  }
+}

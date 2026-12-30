@@ -1,0 +1,39 @@
+{
+  "week": "W37",
+  "project": "P067",
+  "commit": "571736d35db0f0611f2faf90bc0703f2eb632670",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "local_service",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 specify init 在独立临时样本目录生成 Codex 结构；上游测试 17 项、模板与技能文件断言通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W37/P067/checkout.json"
+    ],
+    "environment": [
+      "runs/W37/P067/20261229T101657Z-env.htLg7h/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W37/P067/source.md"
+    ],
+    "official": [
+      "runs/W37/P067/20261229T101820Z-official.kyYhIQ/exit-code.txt",
+      "runs/W37/P067/20261229T101820Z-official.kyYhIQ/argv.sh",
+      "runs/W37/P067/20261229T101820Z-official.kyYhIQ/stdout.log",
+      "runs/W37/P067/20261229T101820Z-official.kyYhIQ/stderr.log"
+    ],
+    "upstream_tests": [
+      "runs/W37/P067/20261229T101839Z-upstream-test.rHELgI/exit-code.txt",
+      "runs/W37/P067/20261229T101839Z-upstream-test.rHELgI/argv.sh"
+    ],
+    "automation": [
+      "runs/W37/P067/20261229T101859Z-contract.INZ1jC/exit-code.txt",
+      "runs/W37/P067/20261229T101859Z-contract.INZ1jC/argv.sh"
+    ]
+  }
+}

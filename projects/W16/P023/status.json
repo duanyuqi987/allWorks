@@ -1,0 +1,42 @@
+{
+  "week": "W16",
+  "project": "P023",
+  "commit": "cb1189039151c8aadaaa987b442da54383c87fab",
+  "official_mode": "simulator",
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 H1 随机动作案例在 MuJoCo 和 Mesa EGL 离屏跑 32 帧，动作维度 61。两次指标一致，时间上限按第 2 步截断。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W16/P023/checkout.json"
+    ],
+    "analysis": [
+      "projects/W16/P023/source.md"
+    ],
+    "environment": [
+      "runs/W16/P023/20261229T103729Z-env.8rQu3f/exit-code.txt",
+      "runs/W16/P023/20261229T103729Z-env.8rQu3f/argv.sh",
+      "runs/W16/P023/20261229T103729Z-env.8rQu3f/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W16/P023/20261229T103937Z-official.d2f5MJ/exit-code.txt",
+      "runs/W16/P023/20261229T103937Z-official.d2f5MJ/argv.sh",
+      "runs/W16/P023/20261229T103937Z-official.d2f5MJ/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W16/P023/20261229T103941Z-upstream-test.S9Gq0Y/exit-code.txt",
+      "runs/W16/P023/20261229T103941Z-upstream-test.S9Gq0Y/argv.sh",
+      "runs/W16/P023/20261229T103941Z-upstream-test.S9Gq0Y/stdout.log"
+    ],
+    "automation": [
+      "runs/W16/P023/20261229T103949Z-contract.72gDnQ/exit-code.txt",
+      "runs/W16/P023/20261229T103949Z-contract.72gDnQ/argv.sh",
+      "runs/W16/P023/20261229T103949Z-contract.72gDnQ/metrics.json"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "week": "W27",
+  "project": "P012",
+  "url": "https://github.com/learnsyslab/gym-pybullet-drones.git",
+  "course_path": "weeks/W27/P012_gym-pybullet-drones",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "d647e1b67d7504efd186896ecce9e99574dbd916",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nd647e1b67d7504efd186896ecce9e99574dbd916\tHEAD",
+  "run": "runs/W27/P012/20261229T101230Z-fetch.OvUDfx",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:12:32+08:00"
+}

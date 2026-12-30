@@ -1,0 +1,12 @@
+{
+  "week": "W35",
+  "project": "P062",
+  "commit": "7d96b511273d93a84ba1a1c762a89ea3a70477e1",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "upstream": "https://github.com/pipecat-ai/pipecat.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Python 3.12，源码安装，内存 PipelineWorker",
+  "environment_evidence": "runs/W35/P062/20261230T013805Z-env.h3v6zW/python.txt",
+  "checked_at": "2026-12-30T09:45:00+08:00"
+}

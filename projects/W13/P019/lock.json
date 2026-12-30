@@ -1,0 +1,14 @@
+{
+  "week": "W13",
+  "project": "P019",
+  "commit": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+  "upstream": "https://github.com/google-deepmind/mujoco_menagerie.git",
+  "ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 LTS x86_64",
+  "python": "3.10.12",
+  "official_mode": "simulator",
+  "dependency_manifest": "runs/W13/P019/20261229T095915Z-env.ixuKn7/pip-freeze.txt",
+  "input_hashes": "runs/W13/P019/20261229T100142Z-official.JPrG4b/inputs.sha256",
+  "environment": "envs/P019/0b8773ab17a2472e819ac366cd9f73d4df352435",
+  "wheel_hashes": "runs/W13/P019/20261229T095915Z-env.ixuKn7/wheels.sha256"
+}

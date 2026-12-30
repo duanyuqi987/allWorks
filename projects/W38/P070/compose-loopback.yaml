@@ -1,0 +1,82 @@
+name: allworks-p070
+services:
+  api:
+    image: ${P070_API_IMAGE:?}
+    command: ["node", "dist/src/harness.js", "--start-docker"]
+    environment:
+      ENV: local
+      HOST: 0.0.0.0
+      PORT: 3002
+      WORKER_PORT: 3005
+      REDIS_URL: redis://redis:6379
+      REDIS_RATE_LIMIT_URL: redis://redis:6379
+      NUQ_RABBITMQ_URL: amqp://rabbitmq:5672
+      POSTGRES_HOST: nuq-postgres
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: course
+      POSTGRES_DB: postgres
+      PLAYWRIGHT_MICROSERVICE_URL: ""
+      USE_DB_AUTHENTICATION: "false"
+      ALLOW_LOCAL_WEBHOOKS: "true"
+      NUM_WORKERS_PER_QUEUE: 1
+      HARNESS_STARTUP_TIMEOUT_MS: 90000
+    networks: [backend]
+    depends_on:
+      redis:
+        condition: service_started
+      rabbitmq:
+        condition: service_healthy
+      nuq-postgres:
+        condition: service_healthy
+
+  redis:
+    image: ${P070_REDIS_IMAGE:?}
+    networks: [backend]
+
+  rabbitmq:
+    image: ${P070_RABBIT_IMAGE:?}
+    environment:
+      RABBITMQ_SERVER_ADDITIONAL_ERL_ARGS: "+S 2:2"
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "check_running"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks: [backend]
+
+  nuq-postgres:
+    image: ${P070_PG_IMAGE:?}
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: course
+      POSTGRES_DB: postgres
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "postgres"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+    networks: [backend]
+
+  fixture:
+    image: ${P070_API_IMAGE:?}
+    command:
+      - node
+      - -e
+      - |
+        const {createServer} = require("node:http");
+        const {readFileSync} = require("node:fs");
+        const page = readFileSync("/fixture/index.html");
+        createServer((request, response) => {
+          if (request.url !== "/index.html") {
+            response.writeHead(404).end();
+            return;
+          }
+          response.writeHead(200, {"content-type": "text/html; charset=utf-8"}).end(page);
+        }).listen(8080, "0.0.0.0");
+    volumes:
+      - ${P070_FIXTURE_DIR:?}:/fixture:ro
+    networks: [backend]
+
+networks:
+  backend:
+    internal: true

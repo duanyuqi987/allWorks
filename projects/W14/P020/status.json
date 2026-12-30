@@ -1,0 +1,37 @@
+{
+  "week": "W14",
+  "project": "P020",
+  "commit": "8fa29acc6fd1910c3d9659eef6310bdd301cde0a",
+  "checkout": "passed",
+  "environment": "blocked",
+  "analysis": "passed",
+  "official": "blocked",
+  "official_mode": null,
+  "upstream_tests": "blocked",
+  "automation": "passed",
+  "summary": "CPU 下证实上游奖励三项断言通过。官方 ANYmal CPU 训练及零动作测试均止于 Isaac Gym 导入。",
+  "blockers": [
+    "锁定仓库指向 Isaac Gym Preview 3，NVIDIA 已停止公开提供该版。Preview 4 涉及独立许可及接口兼容性验证。"
+  ],
+  "evidence": {
+    "checkout": [
+      "projects/W14/P020/checkout.json"
+    ],
+    "analysis": [
+      "projects/W14/P020/source.md"
+    ],
+    "environment": [
+      "runs/W14/P020/20261230T013224Z-env.qixGEp/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W14/P020/20261230T013258Z-official.wM3LZf/stderr.log"
+    ],
+    "upstream_tests": [
+      "runs/W14/P020/20261230T013258Z-upstream-test.kWPUEd/stderr.log"
+    ],
+    "automation": [
+      "runs/W14/P020/20261230T013259Z-contract.mmucwL/exit-code.txt",
+      "runs/W14/P020/20261230T013259Z-contract.mmucwL/stderr.log"
+    ]
+  }
+}

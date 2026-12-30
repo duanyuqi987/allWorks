@@ -1,0 +1,13 @@
+{
+  "week": "W38",
+  "project": "P068",
+  "commit": "c4e2fbddae79fc6aa7a13b61095af98494dbb090",
+  "source_ref": "refs/heads/main",
+  "upstream": "https://github.com/stanfordnlp/dspy.git",
+  "runtime": "dspy 3.5.1，Python 3.12.13",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "environment_evidence": "runs/W38/P068/20261229T103617Z-env.PceyEE/pip-freeze.txt",
+  "environment": "envs/P068/c4e2fbddae79fc6aa7a13b61095af98494dbb090",
+  "inputs_sha256": "runs/W38/P068/20261229T103803Z-official.IKYjX7/inputs.sha256"
+}

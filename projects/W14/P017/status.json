@@ -1,0 +1,29 @@
+{
+  "week": "W14",
+  "project": "P017",
+  "commit": "9ac1da9d12192428ccf6f27a22f057e5aa812655",
+  "official_mode": null,
+  "checkout": "passed",
+  "environment": "pending",
+  "analysis": "passed",
+  "official": "blocked",
+  "automation": "pending",
+  "upstream_tests": "pending",
+  "blockers": [
+    "W14 指定的 GPU 并行训练及 CUDA Cartpole 确定性对照待驱动可用。Newton CPU 单测仍待部署。",
+    "识别到 RTX 5080（PCI 10de:2c02）。活动内核 6.8.0-149-generic 未绑定 NVIDIA 模块，nvidia-smi 退出 9。NoNewPrivs=1 阻止本会话提权，驱动尚未安装。"
+  ],
+  "evidence": {
+    "checkout": [
+      "projects/W14/P017/checkout.json"
+    ],
+    "official": [
+      "projects/W14/P017/reproduction.md",
+      "reports/nvidia-driver-20261230.md",
+      "reports/gpu-prerequisites.md"
+    ],
+    "analysis": [
+      "projects/W14/P017/source.md"
+    ]
+  }
+}

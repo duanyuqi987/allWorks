@@ -1,0 +1,36 @@
+{
+  "week": "W18",
+  "project": "P027",
+  "commit": "df5320cc47dd8cad97961bdfabfe402dd62ad999",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "simulator",
+  "upstream_tests": "not_applicable",
+  "automation": "passed",
+  "summary": "官方步态 ONNX 通过本机 DDS 独立域控制原 MuJoCo 场景，两次各 400 物理步及 100 轮指令往返。无首帧停止输出和 10 轮本地对照通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W18/P027/checkout.json"
+    ],
+    "analysis": [
+      "projects/W18/P027/source.md"
+    ],
+    "environment": [
+      "runs/W18/P027/20261230T015740Z-env.ItL0uf/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W18/P027/20261230T015841Z-official.Zi8ubl/metrics.json",
+      "runs/W18/P027/20261230T015844Z-official.xkzNNp/metrics.json"
+    ],
+    "upstream_tests": [
+      "projects/W18/P027/source.md"
+    ],
+    "automation": [
+      "runs/W18/P027/20261230T015847Z-contract.rXu0AQ/metrics.json",
+      "runs/W18/P027/20261230T015847Z-contract.rXu0AQ/stdout.log"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "week": "W38",
+  "project": "P069",
+  "commit": "7122963e4f05905a6c9581f8669830f362b4c5a6",
+  "official_mode": "cpu",
+  "summary": "流程两步与 SQLite 持久化通过，状态恢复 3→6、独立状态保持 3，上游 27 通过、4 跳过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W38/P069/checkout.json"
+    ],
+    "analysis": [
+      "projects/W38/P069/source.md"
+    ],
+    "environment": [
+      "runs/W38/P069/20261230T024337Z-env.kD9Rxc/exit-code.txt",
+      "runs/W38/P069/20261230T024337Z-env.kD9Rxc/argv.sh",
+      "runs/W38/P069/20261230T024337Z-env.kD9Rxc/python.txt"
+    ],
+    "official": [
+      "runs/W38/P069/20261230T024637Z-official.O6VPfn/exit-code.txt",
+      "runs/W38/P069/20261230T024637Z-official.O6VPfn/argv.sh",
+      "runs/W38/P069/20261230T024637Z-official.O6VPfn/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W38/P069/20261230T024817Z-upstream-test.8CKocK/exit-code.txt",
+      "runs/W38/P069/20261230T024817Z-upstream-test.8CKocK/argv.sh",
+      "runs/W38/P069/20261230T024817Z-upstream-test.8CKocK/stdout.log"
+    ],
+    "automation": [
+      "runs/W38/P069/20261230T024645Z-contract.ufb8AA/exit-code.txt",
+      "runs/W38/P069/20261230T024645Z-contract.ufb8AA/argv.sh",
+      "runs/W38/P069/20261230T024645Z-contract.ufb8AA/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

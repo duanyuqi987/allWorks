@@ -1,0 +1,12 @@
+{
+  "week": "W41",
+  "project": "P083",
+  "commit": "847de5bcbb5371ed49cb460c3308b83f1a28ba8a",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "upstream": "https://github.com/topoteretes/cognee.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Ubuntu 22.04，Python 3.12，Enola 0.5.11 与 Ladybug 0.22.0 JSON 扩展",
+  "environment_evidence": "runs/W41/P083/20261230T025627Z-env.Cnr82a/pip-freeze.txt",
+  "checked_at": "2026-12-30T11:02:09+08:00"
+}

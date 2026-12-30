@@ -1,0 +1,34 @@
+{
+  "week": "W27",
+  "project": "P016",
+  "commit": "50bba456156f6f438bea212c643b02e162442fa7",
+  "official_mode": null,
+  "summary": "已核验官方公开文档，agilib 与 agiros 源文件待上游授权。",
+  "blockers": [
+    "UZH 上游许可要求明确授予核心源码访问。公开 Git checkout 缺 agilib 与 agiros。"
+  ],
+  "environment": "blocked",
+  "official": "blocked",
+  "analysis": "blocked",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W27/P016/20261230T015042Z-env.aFk4vK/exit-code.txt",
+      "runs/W27/P016/20261230T015042Z-env.aFk4vK/argv.sh",
+      "runs/W27/P016/20261230T015042Z-env.aFk4vK/stdout.log",
+      "runs/W27/P016/20261230T015042Z-env.aFk4vK/stderr.log"
+    ],
+    "official": [
+      "runs/W27/P016/20261230T015042Z-env.aFk4vK/exit-code.txt",
+      "runs/W27/P016/20261230T015042Z-env.aFk4vK/argv.sh",
+      "runs/W27/P016/20261230T015042Z-env.aFk4vK/stdout.log",
+      "runs/W27/P016/20261230T015042Z-env.aFk4vK/stderr.log"
+    ],
+    "analysis": [
+      "projects/W27/P016/source.md"
+    ],
+    "checkout": [
+      "projects/W27/P016/checkout.json"
+    ]
+  }
+}

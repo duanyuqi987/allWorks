@@ -1,0 +1,40 @@
+{
+  "week": "W11",
+  "project": "P044",
+  "commit": "6876159a11b4df116f30f667f8c9888617df0751",
+  "official_mode": null,
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "blocked",
+  "upstream_tests": "failed",
+  "automation": "passed",
+  "summary": "CPU ViT-S/16 随机初始化对照通过，224×224 输出每图 196 个补丁，单通道被拒绝。Ruff 整库 4 处既有问题，限定检查通过。",
+  "blockers": [
+    "Meta 官方预训练 ViT-S/16 权重匿名请求 HTTP 401，需要已获授权的原版 PyTorch 权重。"
+  ],
+  "evidence": {
+    "checkout": [
+      "projects/W11/P044/checkout.json"
+    ],
+    "environment": [
+      "runs/W11/P044/20261230T014144Z-env.f8atiW/pip-freeze.txt",
+      "runs/W11/P044/20261230T014144Z-env.f8atiW/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W11/P044/source.md"
+    ],
+    "official": [
+      "runs/W11/P044/20261230T013546Z-env.3Vtf9a/stdout.log",
+      "runs/W11/P044/20261230T013546Z-env.3Vtf9a/exit-code.txt"
+    ],
+    "upstream_tests": [
+      "runs/W11/P044/20261230T014007Z-upstream-test.H8C7zO/stdout.log",
+      "runs/W11/P044/20261230T014350Z-upstream-test.JgsDif/stdout.log"
+    ],
+    "automation": [
+      "runs/W11/P044/20261230T014446Z-contract.KI9qxW/metrics.json",
+      "runs/W11/P044/20261230T014446Z-contract.KI9qxW/exit-code.txt"
+    ]
+  }
+}

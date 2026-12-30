@@ -1,0 +1,14 @@
+{
+  "week": "W38",
+  "project": "P068",
+  "url": "https://github.com/stanfordnlp/dspy.git",
+  "course_path": "weeks/W38/P068_dspy",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "c4e2fbddae79fc6aa7a13b61095af98494dbb090",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nc4e2fbddae79fc6aa7a13b61095af98494dbb090\tHEAD",
+  "run": "runs/W38/P068/20261229T101531Z-fetch.oeuiQk",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:15:51+08:00"
+}

@@ -1,0 +1,13 @@
+{
+  "week": "W08",
+  "project": "P038",
+  "commit": "9e65e4dbe9568d23c546fcec53302b10445e109e",
+  "upstream": "https://github.com/apple-aiml-research/ml-depth-pro.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "environment": "envs/P038/9e65e4dbe9568d23c546fcec53302b10445e109e",
+  "environment_evidence": "runs/W08/P038/20261229T100339Z-env.FWtVzS",
+  "dependency_manifest": "runs/W08/P038/20261229T100339Z-env.FWtVzS/pip-freeze.txt",
+  "inputs_sha256": "runs/W08/P038/20261229T101446Z-official.c5ogdI/inputs.sha256"
+}

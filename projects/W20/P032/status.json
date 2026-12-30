@@ -1,0 +1,38 @@
+{
+  "week": "W20",
+  "project": "P032",
+  "commit": "be1afa825809fab7b0f1ebd42db6c25a6e080cdb",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "local_service",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "Unitree HelloWorld 在两次回环复跑中各收 5 条消息，无发布者时为零；上游 JSON 编解码样例通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W20/P032/checkout.json"
+    ],
+    "environment": [
+      "runs/W20/P032/20261229T100859Z-build.yrct5o/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W20/P032/source.md"
+    ],
+    "official": [
+      "runs/W20/P032/20261229T101145Z-official.TiQjF0/exit-code.txt",
+      "runs/W20/P032/20261229T101145Z-official.TiQjF0/argv.sh",
+      "runs/W20/P032/20261229T101145Z-official.TiQjF0/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W20/P032/20261229T101324Z-upstream-test.1JV23r/exit-code.txt",
+      "runs/W20/P032/20261229T101324Z-upstream-test.1JV23r/argv.sh"
+    ],
+    "automation": [
+      "runs/W20/P032/20261229T101154Z-contract.hnYEp5/exit-code.txt",
+      "runs/W20/P032/20261229T101154Z-contract.hnYEp5/argv.sh"
+    ]
+  }
+}

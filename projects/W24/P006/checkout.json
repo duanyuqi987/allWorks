@@ -1,0 +1,14 @@
+{
+  "week": "W24",
+  "project": "P006",
+  "url": "https://github.com/espressif/esp-drone.git",
+  "course_path": "weeks/W24/P006_esp-drone",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n9d5a4f85199ea056f40472b2248e10dcb6988b5c\tHEAD",
+  "run": "runs/W24/P006/20261229T100900Z-fetch.sIbzH8",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:09:22+08:00"
+}

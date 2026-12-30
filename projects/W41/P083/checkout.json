@@ -1,0 +1,14 @@
+{
+  "week": "W41",
+  "project": "P083",
+  "url": "https://github.com/topoteretes/cognee.git",
+  "course_path": "weeks/W41/P083_cognee",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "847de5bcbb5371ed49cb460c3308b83f1a28ba8a",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n847de5bcbb5371ed49cb460c3308b83f1a28ba8a\tHEAD",
+  "run": "runs/W41/P083/20261229T101927Z-fetch.KswfCD",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:19:38+08:00"
+}

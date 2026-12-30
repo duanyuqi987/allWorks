@@ -1,0 +1,36 @@
+{
+  "week": "W08",
+  "project": "P037",
+  "commit": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+  "official_mode": "cpu",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "not_applicable",
+  "automation": "passed",
+  "summary": "官方 Small 图像双跑，浮点图为 1362×2048，相对深度范围约 0 到 10.128245，课程断言 2 项。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W08/P037/checkout.json"
+    ],
+    "environment": [
+      "runs/W08/P037/20261229T095904Z-env.ASOp1U/pip-freeze.txt",
+      "runs/W08/P037/20261229T095904Z-env.ASOp1U/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W08/P037/source.md"
+    ],
+    "official": [
+      "runs/W08/P037/20261229T100133Z-official.cHowwm/stdout.log",
+      "runs/W08/P037/20261229T100133Z-official.cHowwm/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "projects/W08/P037/source.md"
+    ],
+    "automation": [
+      "runs/W08/P037/20261229T100137Z-contract.TZBKox/stderr.log"
+    ]
+  }
+}

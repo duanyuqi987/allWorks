@@ -1,0 +1,14 @@
+{
+  "week": "W23",
+  "project": "P004",
+  "commit": "2f0d231b12543fce8f1af7d49cadb72b33b456f0",
+  "upstream": "https://github.com/iNavFlight/inav.git",
+  "source_ref": "refs/heads/maintenance-10.x",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P004/2f0d231b12543fce8f1af7d49cadb72b33b456f0",
+  "environment_evidence": [
+    "runs/W23/P004/20261230T014054Z-env.Zqn5hh",
+    "runs/W23/P004/20261230T014054Z-build.py1EUD"
+  ]
+}

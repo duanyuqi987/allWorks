@@ -1,0 +1,61 @@
+{
+  "week": "W24",
+  "project": "P006",
+  "commit": "9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+  "upstream": "https://github.com/espressif/esp-drone.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "firmware_build",
+  "runtime": "ESP-IDF v5.5.1 / ESP32-P4 / RISC-V GCC 14.2.0 / Python 3.10.12",
+  "environment": "envs/P006/9d5a4f85199ea056f40472b2248e10dcb6988b5c",
+  "idf": {
+    "upstream": "https://github.com/espressif/esp-idf.git",
+    "ref": "refs/tags/v5.5.1",
+    "commit": "fcae32885b0296b32044cb99ecbdc50d98dddb83",
+    "path": "cache/P006/esp-idf-v5.5.1",
+    "submodule_count": 25,
+    "submodule_manifest": "runs/W24/P006/20261230T055425Z-fetch.s5R6d1/idf-submodules.txt"
+  },
+  "toolchain": {
+    "compiler": "riscv32-esp-elf esp-14.2.0_20241119",
+    "ninja": "1.12.1",
+    "esp_rom_elfs": "20241011",
+    "cmake": "4.5.1",
+    "python": "3.10.12",
+    "esptool": "4.14.0",
+    "archives_sha256": "runs/W24/P006/20261230T030018Z-fetch.BFsdjL/idf-toolchain.sha256",
+    "python_dependencies": "runs/W24/P006/20261230T030228Z-env.TosYRU/pip-freeze.txt"
+  },
+  "build": {
+    "command": [
+      "idf.py",
+      "-B",
+      "build-esp32p4",
+      "-D",
+      "IDF_TARGET=esp32p4",
+      "build"
+    ],
+    "target": "esp32p4",
+    "settings": [
+      "CONFIG_IDF_TARGET=\"esp32p4\"",
+      "CONFIG_PARTITION_TABLE_OFFSET=0x10000",
+      "CONFIG_TARGET_PORTABLE_SAFE=y",
+      "CONFIG_TRANSPORT_NONE=y"
+    ],
+    "timeout_seconds": 720,
+    "cpu_affinity": "0-5",
+    "network_namespace": "isolated",
+    "directory": "envs/P006/9d5a4f85199ea056f40472b2248e10dcb6988b5c/source-host/build-esp32p4",
+    "artifacts_sha256": "runs/W24/P006/20261230T055647Z-official.F5j7wH/firmware.json",
+    "component_lock": "envs/P006/9d5a4f85199ea056f40472b2248e10dcb6988b5c/source-host/dependencies.lock",
+    "component_lock_sha256": "0edc76e5e9a3fbd023084785bf53d9e25d80d8097bc7ff851a371f6742bd8bac",
+    "sdkconfig_sha256": "958e5fc1a808515ca3c548b90ad604a3127724039daa8cc83602a39da8cc6b80"
+  },
+  "environment_evidence": [
+    "runs/W24/P006/20261230T030018Z-fetch.BFsdjL",
+    "runs/W24/P006/20261230T030210Z-env.bbX0FY",
+    "runs/W24/P006/20261230T030228Z-env.TosYRU",
+    "runs/W24/P006/20261230T055425Z-fetch.s5R6d1"
+  ],
+  "checked_at": "2026-12-30T14:03:42+08:00"
+}

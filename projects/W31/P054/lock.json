@@ -1,0 +1,13 @@
+{
+  "week": "W31",
+  "project": "P054",
+  "commit": "4d40f91e0ddedf4bc7937aee5a2ca5862785a745",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "upstream": "https://github.com/k2-fsa/sherpa-onnx.git",
+  "source_ref": "refs/tags/v2.0.4",
+  "runtime": "Python 3.10，sherpa-onnx 2.0.4 官方 wheel，Whisper tiny.en INT8",
+  "environment_evidence": "runs/W31/P054/20261230T013458Z-env.La7pvN/pip-freeze.txt",
+  "checked_at": "2026-12-30T09:42:33+08:00",
+  "repo_path": "upstream/W31/P054-2.0.4"
+}

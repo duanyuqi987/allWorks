@@ -1,0 +1,13 @@
+{
+  "week": "W28",
+  "project": "P015",
+  "commit": "23a8d5a191711dd65633df689bd00f55d4dea8f9",
+  "upstream": "https://github.com/ZJU-FAST-Lab/ego-planner-swarm.git",
+  "source_ref": "refs/heads/ros2_version",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P015/23a8d5a191711dd65633df689bd00f55d4dea8f9",
+  "environment_evidence": [
+    "runs/W28/P015/20261230T015509Z-env.lPFdXD"
+  ]
+}

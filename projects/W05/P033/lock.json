@@ -1,0 +1,15 @@
+{
+  "week": "W05",
+  "project": "P033",
+  "commit": "49486f61fb25722cbcf586b7f4320921d46fb38e",
+  "upstream": "https://github.com/opencv/opencv.git",
+  "ref": "refs/tags/4.12.0",
+  "host": "Ubuntu 22.04.5 LTS x86_64",
+  "python": "3.10.12",
+  "official_mode": "cpu",
+  "dependency_manifest": "runs/W05/P033/20261229T094715Z-env.bEp8Vn/pip-freeze.txt",
+  "wheel_hashes": "runs/W05/P033/20261229T094715Z-env.bEp8Vn/wheels.sha256",
+  "input_hashes": "runs/W05/P033/20261229T095103Z-official.o0PtSI/inputs.sha256",
+  "environment": "envs/P033/49486f61fb25722cbcf586b7f4320921d46fb38e",
+  "wheel_build_source": "https://github.com/opencv/opencv-python/tree/fa742a47d3993e45502dff54d96af6a4efb65153"
+}

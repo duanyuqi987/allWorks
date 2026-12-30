@@ -1,0 +1,42 @@
+{
+  "week": "W44",
+  "project": "P087",
+  "commit": "3b5bddd7d9c47439c782a8e32d32eaf6b977c5d4",
+  "official_mode": "local_service",
+  "checkout": "passed",
+  "analysis": "passed",
+  "official": "blocked",
+  "summary": "固定 Python SDK 已部署。上游 173 项通过，本地创建和删除协议通过。真实沙箱待可用编排服务。",
+  "blockers": [
+    "官方 Sandbox.create 后执行代码需要授权的 E2B API 或本机真实编排服务。"
+  ],
+  "evidence": {
+    "checkout": [
+      "projects/W44/P087/checkout.json"
+    ],
+    "analysis": [
+      "projects/W44/P087/source.md"
+    ],
+    "official": [
+      "projects/W44/P087/reproduction.md"
+    ],
+    "environment": [
+      "runs/W44/P087/20261230T021312Z-env.29b5T8/exit-code.txt",
+      "runs/W44/P087/20261230T021312Z-env.29b5T8/argv.sh",
+      "runs/W44/P087/20261230T021312Z-env.29b5T8/pip-freeze.txt"
+    ],
+    "upstream_tests": [
+      "runs/W44/P087/20261230T024205Z-upstream-test.W63wrw/exit-code.txt",
+      "runs/W44/P087/20261230T024205Z-upstream-test.W63wrw/argv.sh",
+      "runs/W44/P087/20261230T024205Z-upstream-test.W63wrw/stdout.log"
+    ],
+    "automation": [
+      "runs/W44/P087/20261230T024637Z-contract.KQlIBT/exit-code.txt",
+      "runs/W44/P087/20261230T024637Z-contract.KQlIBT/argv.sh",
+      "runs/W44/P087/20261230T024637Z-contract.KQlIBT/metrics.json"
+    ]
+  },
+  "environment": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

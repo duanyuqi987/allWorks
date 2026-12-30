@@ -1,0 +1,46 @@
+{
+  "week": "W22",
+  "project": "P002",
+  "commit": "c48f309951ac40de8e596585094d78eda64bd524",
+  "official_mode": "simulator",
+  "summary": "ArduCopter SITL 正常和禁用模拟 GPS 边界均通过，每次取得 12 条前进的姿态时间戳。上游 AP_Math 30 项通过。",
+  "blockers": [],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W22/P002/20261230T013859Z-env.HnQcsW/exit-code.txt",
+      "runs/W22/P002/20261230T013859Z-env.HnQcsW/argv.sh",
+      "runs/W22/P002/20261230T013859Z-env.HnQcsW/stdout.log",
+      "runs/W22/P002/20261230T013859Z-env.HnQcsW/stderr.log",
+      "runs/W22/P002/20261230T013909Z-build.zq8MvJ/exit-code.txt",
+      "runs/W22/P002/20261230T013909Z-build.zq8MvJ/argv.sh",
+      "runs/W22/P002/20261230T013909Z-build.zq8MvJ/stdout.log"
+    ],
+    "official": [
+      "runs/W22/P002/20261230T014330Z-official.Y8Ol6j/exit-code.txt",
+      "runs/W22/P002/20261230T014330Z-official.Y8Ol6j/argv.sh",
+      "runs/W22/P002/20261230T014330Z-official.Y8Ol6j/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W22/P002/20261230T014330Z-upstream-test.aHctMj/exit-code.txt",
+      "runs/W22/P002/20261230T014330Z-upstream-test.aHctMj/argv.sh",
+      "runs/W22/P002/20261230T014330Z-upstream-test.aHctMj/stdout.log"
+    ],
+    "automation": [
+      "runs/W22/P002/20261230T014529Z-contract.d8rsYD/exit-code.txt",
+      "runs/W22/P002/20261230T014529Z-contract.d8rsYD/argv.sh",
+      "runs/W22/P002/20261230T014529Z-contract.d8rsYD/stdout.log"
+    ],
+    "analysis": [
+      "projects/W22/P002/source.md"
+    ],
+    "checkout": [
+      "projects/W22/P002/checkout.json"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "week": "W45",
+  "project": "P092",
+  "commit": "27a8c6b8ba594e23f2664f08d59dc4c5255c8c5b",
+  "official_mode": "local_service",
+  "summary": "本地工作流验证直接成功、临时异常重试和不可重试失败。上游 Go 重试策略通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W45/P092/checkout.json"
+    ],
+    "analysis": [
+      "projects/W45/P092/source.md"
+    ],
+    "environment": [
+      "runs/W45/P092/20261230T020127Z-env.7HSOFM/exit-code.txt",
+      "runs/W45/P092/20261230T020127Z-env.7HSOFM/argv.sh",
+      "runs/W45/P092/20261230T020127Z-env.7HSOFM/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W45/P092/20261230T021012Z-official.QqmI4w/exit-code.txt",
+      "runs/W45/P092/20261230T021012Z-official.QqmI4w/argv.sh",
+      "runs/W45/P092/20261230T021012Z-official.QqmI4w/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W45/P092/20261230T023129Z-upstream-test.EuVgF2/exit-code.txt",
+      "runs/W45/P092/20261230T023129Z-upstream-test.EuVgF2/argv.sh",
+      "runs/W45/P092/20261230T023129Z-upstream-test.EuVgF2/stdout.log"
+    ],
+    "automation": [
+      "runs/W45/P092/20261230T020843Z-contract.yU2NPD/exit-code.txt",
+      "runs/W45/P092/20261230T020843Z-contract.yU2NPD/argv.sh",
+      "runs/W45/P092/20261230T020843Z-contract.yU2NPD/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

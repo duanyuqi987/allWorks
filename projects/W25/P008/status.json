@@ -1,0 +1,44 @@
+{
+  "week": "W25",
+  "project": "P008",
+  "commit": "587ed375ee973de7762e27d95d9a28c72f8e4060",
+  "official_mode": "simulator",
+  "summary": "EdgeTX SDL 软件窗口启动，原生 256 项测试通过，非法宽度被拒。",
+  "blockers": [],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W25/P008/20261230T015552Z-env.PJmLLc/exit-code.txt",
+      "runs/W25/P008/20261230T015552Z-env.PJmLLc/argv.sh",
+      "runs/W25/P008/20261230T015552Z-env.PJmLLc/stdout.log",
+      "runs/W25/P008/20261230T015552Z-env.PJmLLc/stderr.log"
+    ],
+    "official": [
+      "runs/W25/P008/20261230T015844Z-official.5fm49j/exit-code.txt",
+      "runs/W25/P008/20261230T015844Z-official.5fm49j/argv.sh",
+      "runs/W25/P008/20261230T015844Z-official.5fm49j/stdout.log",
+      "runs/W25/P008/20261230T015844Z-official.5fm49j/stderr.log"
+    ],
+    "upstream_tests": [
+      "runs/W25/P008/20261230T015844Z-upstream-test.W3iBAG/exit-code.txt",
+      "runs/W25/P008/20261230T015844Z-upstream-test.W3iBAG/argv.sh",
+      "runs/W25/P008/20261230T015844Z-upstream-test.W3iBAG/stdout.log"
+    ],
+    "automation": [
+      "runs/W25/P008/20261230T015944Z-contract.iD5E6j/exit-code.txt",
+      "runs/W25/P008/20261230T015944Z-contract.iD5E6j/argv.sh",
+      "runs/W25/P008/20261230T015944Z-contract.iD5E6j/stdout.log"
+    ],
+    "analysis": [
+      "projects/W25/P008/source.md"
+    ],
+    "checkout": [
+      "projects/W25/P008/checkout.json"
+    ]
+  }
+}

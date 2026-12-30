@@ -1,0 +1,15 @@
+{
+  "week": "W21",
+  "project": "P010",
+  "url": "https://github.com/mavlink/qgroundcontrol.git",
+  "course_path": "weeks/W21/P010_qgroundcontrol",
+  "status": "passed",
+  "ref": "refs/tags/v5.0.8",
+  "commit": "e0816c957602789200ae5ba0af45217f0f2f1db4",
+  "selection": "Ubuntu 22.04 官方 AppImage 对应发行标签，保留初始上游快照",
+  "remote_refs": "b05e82c3e41157396c9d90e91500161f066987cd\trefs/tags/v5.0.8\ne0816c957602789200ae5ba0af45217f0f2f1db4\trefs/tags/v5.0.8^{}",
+  "run": "runs/W21/P010/20261230T013349Z-fetch.5xw93g",
+  "previous_errors": [],
+  "checked_at": "2026-12-30T09:36:14+08:00",
+  "repo_path": "upstream/W21/P010-v5.0.8"
+}

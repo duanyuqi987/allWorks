@@ -1,0 +1,42 @@
+{
+  "week": "W21",
+  "project": "P010",
+  "commit": "e0816c957602789200ae5ba0af45217f0f2f1db4",
+  "official_mode": "simulator",
+  "summary": "QGC v5.0.8 官方启动自检和回环发现实际 ArduCopter 通过，断链工具栏显示 Comms Lost。",
+  "blockers": [],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W21/P010/20261230T014138Z-env.vDlWKA/exit-code.txt",
+      "runs/W21/P010/20261230T014138Z-env.vDlWKA/argv.sh",
+      "runs/W21/P010/20261230T014138Z-env.vDlWKA/stdout.log"
+    ],
+    "official": [
+      "runs/W21/P010/20261230T021016Z-official.dCyHzW/exit-code.txt",
+      "runs/W21/P010/20261230T021016Z-official.dCyHzW/argv.sh",
+      "runs/W21/P010/20261230T021016Z-official.dCyHzW/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W21/P010/20261230T020100Z-upstream-test.OxOdVC/exit-code.txt",
+      "runs/W21/P010/20261230T020100Z-upstream-test.OxOdVC/argv.sh",
+      "runs/W21/P010/20261230T020100Z-upstream-test.OxOdVC/stderr.log"
+    ],
+    "automation": [
+      "runs/W21/P010/20261230T021303Z-contract.pNktDf/exit-code.txt",
+      "runs/W21/P010/20261230T021303Z-contract.pNktDf/argv.sh",
+      "runs/W21/P010/20261230T021303Z-contract.pNktDf/stdout.log"
+    ],
+    "analysis": [
+      "projects/W21/P010/source.md"
+    ],
+    "checkout": [
+      "projects/W21/P010/checkout.json"
+    ]
+  }
+}

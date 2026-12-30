@@ -1,0 +1,13 @@
+{
+  "week": "W46",
+  "project": "P095",
+  "commit": "949f45d0deb5a2d16631e8b4cf1c3e0ac25a8b05",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "upstream": "https://github.com/louislam/uptime-kuma.git",
+  "source_ref": "refs/tags/2.5.13",
+  "runtime": "Node.js 24，Uptime Kuma 2.5.13 固定源码，SQLite",
+  "environment_evidence": "runs/W46/P095/20261230T015643Z-env.rVdk07/stdout.log",
+  "checked_at": "2026-12-30T10:32:03+08:00",
+  "repo_path": "upstream/W46/P095-2.5.13"
+}

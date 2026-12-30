@@ -1,0 +1,13 @@
+{
+  "week": "W22",
+  "project": "P011",
+  "commit": "f58565492ef8fe1e0080e1101d40f775919204d5",
+  "upstream": "https://github.com/mavlink/MAVSDK.git",
+  "source_ref": "refs/tags/v4.7.0",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P011/f58565492ef8fe1e0080e1101d40f775919204d5",
+  "environment_evidence": [
+    "runs/W22/P011/20261230T014011Z-env.rgFDo7"
+  ]
+}

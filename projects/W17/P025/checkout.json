@@ -1,0 +1,14 @@
+{
+  "week": "W17",
+  "project": "P025",
+  "url": "https://github.com/YanjieZe/GMR.git",
+  "course_path": "weeks/W17/P025_gmr",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n25f56db79ac411258b377b6d4ccba0c8ff3372ac\tHEAD",
+  "run": "runs/W17/P025/20261229T100024Z-fetch.6oKyut",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:01:40+08:00"
+}

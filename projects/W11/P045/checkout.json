@@ -1,0 +1,14 @@
+{
+  "week": "W11",
+  "project": "P045",
+  "url": "https://github.com/UZ-SLAMLab/ORB_SLAM3.git",
+  "course_path": "weeks/W11/P045_orb_slam3",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4\tHEAD",
+  "run": "runs/W11/P045/20261229T095233Z-fetch.hjBAF7",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:53:59+08:00"
+}

@@ -1,0 +1,22 @@
+{
+  "week": "W36",
+  "project": "P064",
+  "commit": "2679150eefca398121e6d8685977dd139aee73b0",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "simulator",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 MuJoCo 模拟器启动，SDK 读取 7 个头关节，conversation app 的 UI 和本地 WebSocket 协议通过。上游 862 项通过，课程 RPC 负例通过。未接入语音模型或硬件。",
+  "blockers": [],
+  "evidence": {
+    "checkout": ["projects/W36/P064/checkout.json"],
+    "environment": ["runs/W36/P064/20261230T023425Z-env.7VpzQx/pip-freeze.txt"],
+    "analysis": ["projects/W36/P064/source.md"],
+    "official": ["runs/W36/P064/20261230T023711Z-official.1mCWzl/metrics.json", "runs/W36/P064/20261230T023711Z-official.1mCWzl/exit-code.txt"],
+    "upstream_tests": ["runs/W36/P064/20261230T023903Z-upstream-test.9WMajd/stdout.log"],
+    "automation": ["runs/W36/P064/20261230T023711Z-contract.9MNOEO/metrics.json"]
+  }
+}

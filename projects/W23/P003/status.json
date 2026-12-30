@@ -1,0 +1,47 @@
+{
+  "week": "W23",
+  "project": "P003",
+  "commit": "bd0a31fe2c9b3d4e1ee1aed291ba9da4394c2c13",
+  "official_mode": "simulator",
+  "summary": "原版 SITL 的 baseline 与断开合成 RC 数据的 rx_disable 通过。上游 make test 退出 0，GoogleTest 汇总 2608 项通过。",
+  "blockers": [],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W23/P003/20261230T013614Z-env.hD82ZS/exit-code.txt",
+      "runs/W23/P003/20261230T013614Z-env.hD82ZS/argv.sh",
+      "runs/W23/P003/20261230T013614Z-env.hD82ZS/stdout.log",
+      "runs/W23/P003/20261230T013614Z-env.hD82ZS/stderr.log",
+      "runs/W23/P003/20261230T014054Z-env.0uawvM/exit-code.txt",
+      "runs/W23/P003/20261230T014054Z-env.0uawvM/argv.sh",
+      "runs/W23/P003/20261230T014054Z-env.0uawvM/stdout.log"
+    ],
+    "official": [
+      "runs/W23/P003/20261230T013708Z-official.tKwzHz/exit-code.txt",
+      "runs/W23/P003/20261230T013708Z-official.tKwzHz/argv.sh",
+      "runs/W23/P003/20261230T013708Z-official.tKwzHz/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W23/P003/20261230T014330Z-upstream-test.RmiznR/exit-code.txt",
+      "runs/W23/P003/20261230T014330Z-upstream-test.RmiznR/argv.sh",
+      "runs/W23/P003/20261230T014330Z-upstream-test.RmiznR/stdout.log",
+      "runs/W23/P003/20261230T014330Z-upstream-test.RmiznR/stderr.log"
+    ],
+    "automation": [
+      "runs/W23/P003/20261230T013859Z-contract.XisDV3/exit-code.txt",
+      "runs/W23/P003/20261230T013859Z-contract.XisDV3/argv.sh",
+      "runs/W23/P003/20261230T013859Z-contract.XisDV3/stdout.log"
+    ],
+    "analysis": [
+      "projects/W23/P003/source.md"
+    ],
+    "checkout": [
+      "projects/W23/P003/checkout.json"
+    ]
+  }
+}

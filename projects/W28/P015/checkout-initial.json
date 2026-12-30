@@ -1,0 +1,14 @@
+{
+  "week": "W28",
+  "project": "P015",
+  "url": "https://github.com/ZJU-FAST-Lab/ego-planner-swarm.git",
+  "course_path": "weeks/W28/P015_ego-planner-swarm",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "92fe9f7227b2da819133eb8e0e8c7fc000f6ae20",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n92fe9f7227b2da819133eb8e0e8c7fc000f6ae20\tHEAD",
+  "run": "runs/W28/P015/20261229T101252Z-fetch.tbffSs",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:13:00+08:00"
+}

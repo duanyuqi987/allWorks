@@ -1,0 +1,20 @@
+{
+  "week": "W33",
+  "project": "P058",
+  "commit": "30dbae43de808be99772ec9b5563dde1b3cec483",
+  "upstream": "https://github.com/OHF-Voice/piper1-gpl.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "environment_evidence": "runs/W33/P058/20261229T102356Z-env.yHxbWM/pip-freeze.txt",
+  "official_evidence": "runs/W33/P058/20261229T102400Z-official.Rur4qk/sample.wav",
+  "environment": "envs/P058/30dbae43de808be99772ec9b5563dde1b3cec483",
+  "wheel": "piper-tts[zh]==1.9.3",
+  "wheel_source_commit": "1b1c60ceee4f1c861f1159aaae03d05050c2999c",
+  "verified_matching_paths": [
+    "src",
+    "libpiper",
+    "setup.py"
+  ],
+  "inputs_sha256": "runs/W33/P058/20261229T102400Z-official.Rur4qk/inputs.sha256"
+}

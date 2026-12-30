@@ -1,0 +1,14 @@
+{
+  "week": "W07",
+  "project": "P043",
+  "commit": "82e02e8029753ad4ef13cf06be7f4fc5facdda4d",
+  "upstream": "https://github.com/facebookresearch/co-tracker.git",
+  "ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 LTS x86_64",
+  "python": "3.10.12",
+  "official_mode": "cpu",
+  "dependency_manifest": "runs/W07/P043/20261229T095749Z-env.0etuDK/pip-freeze.txt",
+  "input_hashes": "runs/W07/P043/20261229T100130Z-official.sDyN1u/inputs.sha256",
+  "environment": "envs/P043/82e02e8029753ad4ef13cf06be7f4fc5facdda4d",
+  "wheel_hashes": "runs/W07/P043/20261229T095749Z-env.0etuDK/wheels.sha256"
+}

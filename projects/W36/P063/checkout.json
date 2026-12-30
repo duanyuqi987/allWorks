@@ -1,0 +1,14 @@
+{
+  "week": "W36",
+  "project": "P063",
+  "url": "https://github.com/huggingface/speech-to-speech.git",
+  "course_path": "weeks/W36/P063_speech-to-speech",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "b36689b4ca0001ddd77228e2247d77a47800eed3",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nb36689b4ca0001ddd77228e2247d77a47800eed3\tHEAD",
+  "run": "runs/W36/P063/20261229T101442Z-fetch.U5CJ2l",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:14:47+08:00"
+}

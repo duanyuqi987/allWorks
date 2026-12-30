@@ -1,0 +1,14 @@
+{
+  "week": "W31",
+  "project": "P054",
+  "url": "https://github.com/k2-fsa/sherpa-onnx.git",
+  "course_path": "weeks/W31/P054_sherpa-onnx",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "e65f0b32cc1eed64e95413475c8da8b56c3521ab",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\ne65f0b32cc1eed64e95413475c8da8b56c3521ab\tHEAD",
+  "run": "runs/W31/P054/20261229T101334Z-fetch.WSOSGG",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:13:40+08:00"
+}

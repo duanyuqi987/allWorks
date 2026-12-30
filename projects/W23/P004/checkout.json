@@ -1,0 +1,14 @@
+{
+  "week": "W23",
+  "project": "P004",
+  "url": "https://github.com/iNavFlight/inav.git",
+  "course_path": "weeks/W23/P004_inav",
+  "status": "passed",
+  "ref": "refs/heads/maintenance-10.x",
+  "commit": "2f0d231b12543fce8f1af7d49cadb72b33b456f0",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/maintenance-10.x\tHEAD\n2f0d231b12543fce8f1af7d49cadb72b33b456f0\tHEAD",
+  "run": "runs/W23/P004/20261229T100800Z-fetch.PLJaPE",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:08:42+08:00"
+}

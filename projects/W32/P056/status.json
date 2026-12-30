@@ -1,0 +1,40 @@
+{
+  "week": "W32",
+  "project": "P056",
+  "commit": "b20d25c0039729d5377509de1e1cd3fb6fe7e910",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "cpu",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "当前 llama.cpp 在 CPU 运行官方 Qwen3.5-0.8B Q4_0，输出 workcell-ready.。采样及语法解析上游测试 2 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W32/P056/checkout.json"
+    ],
+    "environment": [
+      "runs/W32/P056/20261229T101537Z-build.ULH3y0/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W32/P056/source.md"
+    ],
+    "official": [
+      "runs/W32/P056/20261229T102212Z-official.IUsNm2/exit-code.txt",
+      "runs/W32/P056/20261229T102212Z-official.IUsNm2/argv.sh",
+      "runs/W32/P056/20261229T102212Z-official.IUsNm2/stdout.log",
+      "runs/W32/P056/20261229T102212Z-official.IUsNm2/stderr.log",
+      "runs/W32/P056/20261229T102212Z-official.IUsNm2/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "runs/W32/P056/20261229T102212Z-upstream-test.vxiYkU/exit-code.txt",
+      "runs/W32/P056/20261229T102212Z-upstream-test.vxiYkU/argv.sh"
+    ],
+    "automation": [
+      "runs/W32/P056/20261229T102245Z-contract.GuR5UJ/exit-code.txt",
+      "runs/W32/P056/20261229T102245Z-contract.GuR5UJ/argv.sh"
+    ]
+  }
+}

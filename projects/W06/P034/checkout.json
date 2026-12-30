@@ -1,0 +1,14 @@
+{
+  "week": "W06",
+  "project": "P034",
+  "url": "https://github.com/facebookresearch/sam3.git",
+  "course_path": "weeks/W06/P034_sam3",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "8a0d491a3db545df8ef4a72893a01dbb5de8a33d",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n8a0d491a3db545df8ef4a72893a01dbb5de8a33d\tHEAD",
+  "run": "runs/W06/P034/20261229T095107Z-fetch.3KUB10",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:51:14+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "week": "W16",
+  "project": "P024",
+  "commit": "663605c5e1ac1a2cf1b6c05e331ac262e41718fb",
+  "source_ref": "refs/heads/master",
+  "upstream": "https://github.com/robfiras/loco-mujoco.git",
+  "environment": "envs/P024/663605c5e1ac1a2cf1b6c05e331ac262e41718fb",
+  "environment_evidence": "runs/W16/P024/20261230T020524Z-env.oI6ciS/pip-freeze.txt",
+  "official_runtime": "Ubuntu 22.04.5, Python 3.12.13, MuJoCo 4.2.0, JAX 0.10.1 CPU",
+  "source_license": "MIT",
+  "model_ref": "1aeea8b21cb160ff9f24d9ee8198661c9591f245",
+  "dataset_ref": "75479db3e07a86a4477982ca8a706b8a45828974",
+  "dataset_license": "CC-BY-NC-ND-4.0",
+  "inputs_sha256": "runs/W16/P024/20261230T014319Z-fetch.im3EHh/inputs.sha256",
+  "wheels": "runs/W16/P024/20261230T020300Z-fetch.pdHGQc/wheels.json"
+}

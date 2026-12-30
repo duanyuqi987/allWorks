@@ -1,0 +1,14 @@
+{
+  "week": "W07",
+  "project": "P043",
+  "url": "https://github.com/facebookresearch/co-tracker.git",
+  "course_path": "weeks/W07/P043_co-tracker",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "82e02e8029753ad4ef13cf06be7f4fc5facdda4d",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n82e02e8029753ad4ef13cf06be7f4fc5facdda4d\tHEAD",
+  "run": "runs/W07/P043/20261229T095142Z-fetch.oyUHXF",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:51:48+08:00"
+}

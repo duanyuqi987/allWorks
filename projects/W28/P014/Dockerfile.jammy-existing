@@ -1,0 +1,16 @@
+FROM osrf/ros@sha256:46efd5ebec72c5da478027890ac534cbcb0c2cf93482559e0f35a9fc3c05d47a
+ARG P014_UBUNTU_MIRROR=https://mirrors.aliyun.com/ubuntu
+RUN --mount=type=secret,id=allworks_apt_ca,mode=0444 \
+    mkdir -p /tmp/empty-apt-sources \
+    && sed -i "s|http://archive.ubuntu.com/ubuntu|${P014_UBUNTU_MIRROR}|g; s|http://security.ubuntu.com/ubuntu|${P014_UBUNTU_MIRROR}|g" /etc/apt/sources.list \
+    && apt-get -o Dir::Etc::SourceParts=/tmp/empty-apt-sources -o Acquire::https::CaInfo=/run/secrets/allworks_apt_ca \
+       -o Acquire::Retries=2 -o Acquire::https::Timeout=22 update \
+    && DEBIAN_FRONTEND=noninteractive apt-get -o Dir::Etc::SourceParts=/tmp/empty-apt-sources \
+       -o Acquire::https::CaInfo=/run/secrets/allworks_apt_ca -o Acquire::Retries=2 -o Acquire::https::Timeout=22 \
+       install -y --no-install-recommends python3-catkin-pkg-modules- ros-core-dev libnlopt-cxx-dev \
+       libpcl-ros-dev libcv-bridge-dev libimage-transport-dev libtf-dev libtf2-eigen-dev \
+       libroslib-dev librviz-dev libdynamic-reconfigure-config-init-mutex-dev \
+    && ln -s /usr/include/nlopt.hpp /usr/local/include/nlopt.hpp \
+    && ln -s /usr/lib/x86_64-linux-gnu/libnlopt.so /usr/local/lib/libnlopt.so \
+    && apt-get clean
+ENTRYPOINT []

@@ -1,0 +1,13 @@
+{
+  "week": "W07",
+  "project": "P035",
+  "commit": "b7a9c29f196edff0eb54dbe14588d7ae5e3dde28",
+  "upstream": "https://github.com/IDEA-Research/Grounded-SAM-2.git",
+  "ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 LTS x86_64",
+  "python": "3.10.12",
+  "official_mode": "cpu",
+  "dependency_manifest": "runs/W07/P035/20261229T100156Z-env.MqJZa4/pip-freeze.txt",
+  "input_hashes": "runs/W07/P035/20261229T100610Z-official.NNbKkl/inputs.sha256",
+  "environment": "envs/P035/b7a9c29f196edff0eb54dbe14588d7ae5e3dde28"
+}

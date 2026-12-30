@@ -1,0 +1,57 @@
+{
+  "week": "W45",
+  "project": "P093",
+  "commit": "33ff850594f22d5bb0303c45cc9a5be500c6e039",
+  "official_mode": "local_service",
+  "summary": "真实 Redis Worker 执行四个合成任务，故障项二次才成功，队列清空。固定源码构建 Core 和 SDK，SDK 4134 项通过、Core CPU 1592 项通过。",
+  "blockers": [
+    "完整 Web 与 Supervisor 部署尚待复测。ClickHouse 和 Web 官方镜像的首轮下载超时，官方 Supervisor 需要宿主 Docker Socket Proxy。",
+    "Core 全量中有两个需内部 run-ops 数据库和 Collector 容器的文件未执行成功。"
+  ],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W45/P093/20261230T024126Z-build.ZdriJT/exit-code.txt",
+      "runs/W45/P093/20261230T024126Z-build.ZdriJT/argv.sh",
+      "runs/W45/P093/20261230T024126Z-build.ZdriJT/stdout.log",
+      "runs/W45/P093/20261230T024126Z-build.ZdriJT/stderr.log",
+      "runs/W45/P093/20261230T024625Z-env.zF66NJ/exit-code.txt",
+      "runs/W45/P093/20261230T024625Z-env.zF66NJ/argv.sh",
+      "runs/W45/P093/20261230T024625Z-env.zF66NJ/stdout.log",
+      "runs/W45/P093/20261230T024621Z-env.yZEJda/exit-code.txt",
+      "runs/W45/P093/20261230T024621Z-env.yZEJda/argv.sh",
+      "runs/W45/P093/20261230T024621Z-env.yZEJda/stdout.log"
+    ],
+    "official": [
+      "runs/W45/P093/20261230T024040Z-official.5qg9rr/exit-code.txt",
+      "runs/W45/P093/20261230T024040Z-official.5qg9rr/argv.sh",
+      "runs/W45/P093/20261230T024040Z-official.5qg9rr/stdout.log",
+      "runs/W45/P093/20261230T024040Z-official.5qg9rr/stderr.log"
+    ],
+    "upstream_tests": [
+      "runs/W45/P093/20261230T024340Z-upstream-test.0PFibl/exit-code.txt",
+      "runs/W45/P093/20261230T024340Z-upstream-test.0PFibl/argv.sh",
+      "runs/W45/P093/20261230T024340Z-upstream-test.0PFibl/stdout.log",
+      "runs/W45/P093/20261230T024551Z-upstream-test.HjMMZv/exit-code.txt",
+      "runs/W45/P093/20261230T024551Z-upstream-test.HjMMZv/argv.sh",
+      "runs/W45/P093/20261230T024551Z-upstream-test.HjMMZv/stdout.log",
+      "runs/W45/P093/20261230T024551Z-upstream-test.HjMMZv/stderr.log"
+    ],
+    "automation": [
+      "runs/W45/P093/20261230T024340Z-contract.F3H94B/exit-code.txt",
+      "runs/W45/P093/20261230T024340Z-contract.F3H94B/argv.sh",
+      "runs/W45/P093/20261230T024340Z-contract.F3H94B/stdout.log"
+    ],
+    "analysis": [
+      "projects/W45/P093/source.md"
+    ],
+    "checkout": [
+      "projects/W45/P093/checkout.json"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "week": "W41",
+  "project": "P084",
+  "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "upstream": "https://github.com/mem0ai/mem0.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "固定 Mem0 源码，Qdrant 本地向量库，OpenAI 兼容十维嵌入夹具",
+  "environment_evidence": "runs/W41/P084/20261230T021012Z-env.apMFBn/python.txt",
+  "checked_at": "2026-12-30T14:15:05+08:00"
+}

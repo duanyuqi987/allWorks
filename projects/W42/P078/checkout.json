@@ -1,0 +1,14 @@
+{
+  "week": "W42",
+  "project": "P078",
+  "url": "https://github.com/browserbase/stagehand.git",
+  "course_path": "weeks/W42/P078_stagehand",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "5ef2e6f9e0c6c75802906b54dc4941282f53a3ef",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n5ef2e6f9e0c6c75802906b54dc4941282f53a3ef\tHEAD",
+  "run": "runs/W42/P078/20261229T101955Z-fetch.SMENCo",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:20:03+08:00"
+}

@@ -1,0 +1,12 @@
+{
+  "week": "W44",
+  "project": "P088",
+  "commit": "c4f36935c6420af192cd3668bb9b785e8284653d",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "upstream": "https://github.com/NVIDIA/garak.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Python 3.12，PyTorch 2.13.0 CPU，garak 平台内置夹具",
+  "environment_evidence": "runs/W44/P088/20261230T024440Z-env.xUdrnT/python.txt",
+  "checked_at": "2026-12-30T10:58:52+08:00"
+}

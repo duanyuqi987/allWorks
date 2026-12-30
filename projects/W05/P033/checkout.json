@@ -1,0 +1,14 @@
+{
+  "week": "W05",
+  "project": "P033",
+  "url": "https://github.com/opencv/opencv.git",
+  "course_path": "weeks/W05/P033_opencv",
+  "status": "passed",
+  "ref": "refs/tags/4.12.0",
+  "commit": "49486f61fb25722cbcf586b7f4320921d46fb38e",
+  "selection": "课程指定发行版",
+  "remote_refs": "cbee6841638edb6fbc8110df7cd52bb8e3d66211\trefs/tags/4.12.0\n49486f61fb25722cbcf586b7f4320921d46fb38e\trefs/tags/4.12.0^{}",
+  "run": "runs/W05/P033/20261229T095104Z-fetch.GVojOc",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:51:04+08:00"
+}

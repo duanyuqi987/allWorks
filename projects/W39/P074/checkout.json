@@ -1,0 +1,14 @@
+{
+  "week": "W39",
+  "project": "P074",
+  "url": "https://github.com/PaddlePaddle/PaddleOCR.git",
+  "course_path": "weeks/W39/P074_paddleocr",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "5cf92330404ea5860077b488557bdce2268e980e",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n5cf92330404ea5860077b488557bdce2268e980e\tHEAD",
+  "run": "runs/W39/P074/20261229T101823Z-fetch.wzYgN2",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:19:00+08:00"
+}

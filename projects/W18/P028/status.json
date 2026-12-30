@@ -1,0 +1,36 @@
+{
+  "week": "W18",
+  "project": "P028",
+  "commit": "750f1fa052641f0fde43669d50cb4e407dabe6c8",
+  "checkout": "passed",
+  "environment": "blocked",
+  "analysis": "passed",
+  "official": "blocked",
+  "official_mode": null,
+  "upstream_tests": "not_applicable",
+  "automation": "passed",
+  "summary": "官方 H1 学生回放缺 Isaac Gym。原版 RSL-RL 的观察、动作和 GAE 边界 CPU 断言 2 项通过。",
+  "blockers": [
+    "官方 H1 遥操作回放缺少 Isaac Gym Preview 4；获取许可、兼容环境和相应学生策略后复验。"
+  ],
+  "evidence": {
+    "checkout": [
+      "projects/W18/P028/checkout.json"
+    ],
+    "analysis": [
+      "projects/W18/P028/source.md"
+    ],
+    "environment": [
+      "runs/W18/P028/20261230T015908Z-env.92W3Lp/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W18/P028/20261230T015922Z-official.0IrINy/stderr.log"
+    ],
+    "upstream_tests": [
+      "projects/W18/P028/source.md"
+    ],
+    "automation": [
+      "runs/W18/P028/20261230T015922Z-contract.Rn6wtg/stderr.log"
+    ]
+  }
+}

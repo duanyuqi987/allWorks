@@ -1,0 +1,16 @@
+{
+  "week": "W17",
+  "project": "P025",
+  "commit": "25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+  "upstream": "https://github.com/YanjieZe/GMR.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "environment": "envs/P025/25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+  "environment_evidence": "runs/W17/P025/20261230T014747Z-env.LsIcdD/pip-freeze.txt",
+  "assets_origin": "runs/W17/P025/20261230T014814Z-fetch.bBK2iR/input.json",
+  "inputs_sha256": "runs/W17/P025/20261230T014917Z-official.22wlm3/inputs.sha256",
+  "official_runtime": "Python 3.10 + PyTorch 2.3.1+cpu + Mink 1.3.0 + MuJoCo 3.13.0",
+  "source_license": "MIT",
+  "bvh_license": "CC-BY-NC-ND-4.0"
+}

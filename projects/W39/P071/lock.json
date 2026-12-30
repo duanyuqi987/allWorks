@@ -1,0 +1,12 @@
+{
+  "week": "W39",
+  "project": "P071",
+  "commit": "ae5bf8403c68688cd2893b5890d32d4dda7cfb19",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "upstream": "https://github.com/unclecode/crawl4ai.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Python 3.12，Playwright/Patchright 1.66.1，Chromium Headless Shell 1260",
+  "environment_evidence": "runs/W39/P071/20261230T024337Z-env.1mCQ3S/python.txt",
+  "checked_at": "2026-12-30T10:51:08+08:00"
+}

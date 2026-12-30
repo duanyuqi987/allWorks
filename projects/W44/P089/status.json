@@ -1,0 +1,42 @@
+{
+  "week": "W44",
+  "project": "P089",
+  "commit": "15b41af8dd509410adedaa17012ab16168fdcf3a",
+  "official_mode": "cpu",
+  "summary": "官方 Echo 准确通过 contains 测试，课程 1 通过、1 预期失败，CLI 100，原始断言和 CSV 测试通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W44/P089/checkout.json"
+    ],
+    "analysis": [
+      "projects/W44/P089/source.md"
+    ],
+    "environment": [
+      "runs/W44/P089/20261230T025159Z-env.KjbfZ4/exit-code.txt",
+      "runs/W44/P089/20261230T025159Z-env.KjbfZ4/argv.sh",
+      "runs/W44/P089/20261230T025159Z-env.KjbfZ4/stdout.log"
+    ],
+    "official": [
+      "runs/W44/P089/20261230T025703Z-official.jn08Zh/exit-code.txt",
+      "runs/W44/P089/20261230T025703Z-official.jn08Zh/argv.sh",
+      "runs/W44/P089/20261230T025703Z-official.jn08Zh/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W44/P089/20261230T025713Z-upstream-test.Faizcz/exit-code.txt",
+      "runs/W44/P089/20261230T025713Z-upstream-test.Faizcz/argv.sh",
+      "runs/W44/P089/20261230T025713Z-upstream-test.Faizcz/stdout.log"
+    ],
+    "automation": [
+      "runs/W44/P089/20261230T025707Z-contract.9EqPuM/exit-code.txt",
+      "runs/W44/P089/20261230T025707Z-contract.9EqPuM/argv.sh",
+      "runs/W44/P089/20261230T025707Z-contract.9EqPuM/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

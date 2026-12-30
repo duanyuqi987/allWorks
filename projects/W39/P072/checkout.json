@@ -1,0 +1,14 @@
+{
+  "week": "W39",
+  "project": "P072",
+  "url": "https://github.com/microsoft/markitdown.git",
+  "course_path": "weeks/W39/P072_markitdown",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n3ad018d01cdd2227f8e0942c18b199df547503b5\tHEAD",
+  "run": "runs/W39/P072/20261229T101701Z-fetch.EWobEF",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:17:09+08:00"
+}

@@ -1,0 +1,15 @@
+{
+  "week": "W40",
+  "project": "P085",
+  "url": "https://github.com/chroma-core/chroma.git",
+  "course_path": "weeks/W40/P085_chroma",
+  "status": "passed",
+  "ref": "refs/tags/1.5.9",
+  "commit": "11f3c7435e71024aa0a2b53710a28d3289d922d1",
+  "selection": "使用可安装的上游稳定发行版，保留原始默认分支快照",
+  "remote_refs": "11f3c7435e71024aa0a2b53710a28d3289d922d1\trefs/tags/1.5.9",
+  "run": "runs/W40/P085/20261229T103103Z-fetch.v2MJwO",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:34:27+08:00",
+  "repo_path": "upstream/W40/P085-1.5.9"
+}

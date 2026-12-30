@@ -1,0 +1,14 @@
+{
+  "week": "W13",
+  "project": "P018",
+  "url": "https://github.com/google-deepmind/mujoco_playground.git",
+  "course_path": "weeks/W13/P018_mujoco_playground",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "c2ff1f113b711af15cf85e6fcec1de00c304a6e4",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nc2ff1f113b711af15cf85e6fcec1de00c304a6e4\tHEAD",
+  "run": "runs/W13/P018/20261229T095811Z-fetch.RBR4fo",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:58:18+08:00"
+}

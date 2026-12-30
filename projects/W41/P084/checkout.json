@@ -1,0 +1,14 @@
+{
+  "week": "W41",
+  "project": "P084",
+  "url": "https://github.com/mem0ai/mem0.git",
+  "course_path": "weeks/W41/P084_mem0",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n01e71093f862b7a76d83384433f7be3a955da06e\tHEAD",
+  "run": "runs/W41/P084/20261229T101940Z-fetch.rvogEe",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:19:45+08:00"
+}

@@ -1,0 +1,13 @@
+{
+  "week": "W27",
+  "project": "P016",
+  "commit": "50bba456156f6f438bea212c643b02e162442fa7",
+  "upstream": "https://github.com/uzh-rpg/agilicious.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": null,
+  "environment": "envs/P016/50bba456156f6f438bea212c643b02e162442fa7",
+  "environment_evidence": [
+    "runs/W27/P016/20261230T015042Z-env.aFk4vK"
+  ]
+}

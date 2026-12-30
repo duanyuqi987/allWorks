@@ -1,0 +1,14 @@
+{
+  "week": "W42",
+  "project": "P077",
+  "url": "https://github.com/microsoft/playwright-mcp.git",
+  "course_path": "weeks/W42/P077_playwright-mcp",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "75f4181ec2bb2517c8483f28540f4d7805a589e8",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n75f4181ec2bb2517c8483f28540f4d7805a589e8\tHEAD",
+  "run": "runs/W42/P077/20261229T101952Z-fetch.5kYkah",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:19:54+08:00"
+}

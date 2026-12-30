@@ -1,0 +1,15 @@
+{
+  "week": "W40",
+  "project": "P085",
+  "commit": "11f3c7435e71024aa0a2b53710a28d3289d922d1",
+  "upstream": "https://github.com/chroma-core/chroma.git",
+  "source_ref": "refs/tags/1.5.9",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "environment_evidence": "runs/W40/P085/20261229T103559Z-env.RXSG2p/pip-freeze.txt",
+  "official_evidence": "runs/W40/P085/20261229T103600Z-official.Rqo6Si/metrics.json",
+  "environment": "envs/P085/1.5.9",
+  "runtime": "chromadb==1.5.9",
+  "repo_path": "upstream/W40/P085-1.5.9",
+  "initial_snapshot": "projects/W40/P085/checkout-initial.json"
+}

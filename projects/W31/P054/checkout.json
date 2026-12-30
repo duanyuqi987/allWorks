@@ -1,0 +1,15 @@
+{
+  "week": "W31",
+  "project": "P054",
+  "url": "https://github.com/k2-fsa/sherpa-onnx.git",
+  "course_path": "weeks/W31/P054_sherpa-onnx",
+  "status": "passed",
+  "ref": "refs/tags/v2.0.4",
+  "commit": "4d40f91e0ddedf4bc7937aee5a2ca5862785a745",
+  "selection": "与此项目发行包对应的稳定标签，初始源码快照已保留",
+  "remote_refs": "4d40f91e0ddedf4bc7937aee5a2ca5862785a745\trefs/tags/v2.0.4",
+  "run": "runs/W31/P054/20261230T013326Z-fetch.7jafPA",
+  "previous_errors": [],
+  "checked_at": "2026-12-30T09:34:58+08:00",
+  "repo_path": "upstream/W31/P054-2.0.4"
+}

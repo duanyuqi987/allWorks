@@ -1,0 +1,40 @@
+{
+  "week": "W31",
+  "project": "P052",
+  "commit": "c331e9ca30b539cb5104150cabd654b6d6cd011c",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "cpu",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "whisper.cpp 官方 JFK 样例输出两段，22 个参考词 WER 为 0%，末段时间 10.76 秒。上游 3 项测试通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W31/P052/checkout.json"
+    ],
+    "environment": [
+      "runs/W31/P052/20261229T101446Z-build.S7hIQJ/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W31/P052/source.md"
+    ],
+    "official": [
+      "runs/W31/P052/20261229T101649Z-official.y2Ld2y/exit-code.txt",
+      "runs/W31/P052/20261229T101649Z-official.y2Ld2y/argv.sh",
+      "runs/W31/P052/20261229T101649Z-official.y2Ld2y/stdout.log",
+      "runs/W31/P052/20261229T101649Z-official.y2Ld2y/stderr.log",
+      "runs/W31/P052/20261229T101649Z-official.y2Ld2y/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "runs/W31/P052/20261229T101839Z-upstream-test.1o83wd/exit-code.txt",
+      "runs/W31/P052/20261229T101839Z-upstream-test.1o83wd/argv.sh"
+    ],
+    "automation": [
+      "runs/W31/P052/20261229T101950Z-contract.uJtZcl/exit-code.txt",
+      "runs/W31/P052/20261229T101950Z-contract.uJtZcl/argv.sh"
+    ]
+  }
+}

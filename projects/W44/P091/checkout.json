@@ -1,0 +1,14 @@
+{
+  "week": "W44",
+  "project": "P091",
+  "url": "https://github.com/openai/openai-guardrails-python.git",
+  "course_path": "weeks/W44/P091_openai-guardrails-python",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "a8220bc4af7439f55cf77a271ad4b1151f0374c3",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\na8220bc4af7439f55cf77a271ad4b1151f0374c3\tHEAD",
+  "run": "runs/W44/P091/20261229T102139Z-fetch.hdVbA0",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:21:41+08:00"
+}

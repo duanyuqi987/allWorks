@@ -1,0 +1,16 @@
+{
+  "week": "W39",
+  "project": "P074",
+  "commit": "5cf92330404ea5860077b488557bdce2268e980e",
+  "upstream": "https://github.com/PaddlePaddle/PaddleOCR.git",
+  "source_ref": "refs/heads/main",
+  "release_tag": "v3.8.0",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "environment": "envs/P074/5cf92330404ea5860077b488557bdce2268e980e",
+  "mode": "cpu",
+  "runtime": "Python 3.10.12，PaddlePaddle 3.3.1，PaddleOCR 3.8.0，PaddleX 3.8.0",
+  "dependency_manifest": "runs/W39/P074/20261230T022610Z-env.witv99/pip-freeze.txt",
+  "wheel_checksums": "runs/W39/P074/20261230T022610Z-env.witv99/wheels.sha256",
+  "inputs_sha256": "runs/W39/P074/20261230T022624Z-official.z3EV44/inputs.sha256",
+  "resolved_versions": "runs/W39/P074/20261230T022853Z-env.7Omftc/stdout.log"
+}

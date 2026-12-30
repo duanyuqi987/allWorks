@@ -1,0 +1,43 @@
+{
+  "week": "W24",
+  "project": "P005",
+  "commit": "b8654829626bff67e492cd948ae27aa0303d5660",
+  "official_mode": "simulator",
+  "summary": "Crazyflie 官方主机绑定完成两秒 1 m 的四旋翼轨迹求值，重复请求被拒绝。绑定原版 23 项测试通过。",
+  "blockers": [],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W24/P005/20261230T014932Z-env.5JIuVV/exit-code.txt",
+      "runs/W24/P005/20261230T014932Z-env.5JIuVV/argv.sh",
+      "runs/W24/P005/20261230T014932Z-env.5JIuVV/stdout.log",
+      "runs/W24/P005/20261230T014932Z-env.5JIuVV/stderr.log"
+    ],
+    "official": [
+      "runs/W24/P005/20261230T015244Z-official.dZSOK8/exit-code.txt",
+      "runs/W24/P005/20261230T015244Z-official.dZSOK8/argv.sh",
+      "runs/W24/P005/20261230T015244Z-official.dZSOK8/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W24/P005/20261230T015042Z-upstream-test.FS4DNS/exit-code.txt",
+      "runs/W24/P005/20261230T015042Z-upstream-test.FS4DNS/argv.sh",
+      "runs/W24/P005/20261230T015042Z-upstream-test.FS4DNS/stdout.log"
+    ],
+    "automation": [
+      "runs/W24/P005/20261230T015244Z-contract.9p5fnF/exit-code.txt",
+      "runs/W24/P005/20261230T015244Z-contract.9p5fnF/argv.sh",
+      "runs/W24/P005/20261230T015244Z-contract.9p5fnF/stdout.log"
+    ],
+    "analysis": [
+      "projects/W24/P005/source.md"
+    ],
+    "checkout": [
+      "projects/W24/P005/checkout.json"
+    ]
+  }
+}

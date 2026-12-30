@@ -1,0 +1,13 @@
+{
+  "week": "W26",
+  "project": "P013",
+  "commit": "1ca93f6f77e4e8a39b2b241c1fe2764da4d7dd41",
+  "upstream": "https://github.com/microsoft/AirSim.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P013/1ca93f6f77e4e8a39b2b241c1fe2764da4d7dd41",
+  "environment_evidence": [
+    "runs/W26/P013/20261230T015042Z-env.lkUpJ7"
+  ]
+}

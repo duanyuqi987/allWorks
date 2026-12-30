@@ -1,0 +1,15 @@
+{
+  "week": "W20",
+  "project": "P031",
+  "commit": "83485ee431d67abd90f3d7032e917df368bef05f",
+  "upstream": "https://github.com/NVIDIA/Isaac-GR00T.git",
+  "source_ref": "refs/heads/main",
+  "mode": "local_service",
+  "environment": "envs/P031/replay-cpu",
+  "environment_evidence": "runs/W20/P031/20261230T021546Z-env.yUx3zQ/pip-freeze.txt",
+  "official_runtime": "Ubuntu 22.04.5, Python 3.12.13, NumPy 2.6.0, PyArrow 27.0.0, FFmpeg 8.1.2 CPU",
+  "source_license": "Apache-2.0",
+  "inputs_sha256": "runs/W20/P031/20261230T021548Z-fetch.jEKWse/inputs.sha256",
+  "model_access_check": "runs/W20/P031/20261230T021438Z-offline.jLZqlC/stdout.log",
+  "droid_conversion_license": "Apache-2.0"
+}

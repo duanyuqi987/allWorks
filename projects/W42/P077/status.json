@@ -1,0 +1,42 @@
+{
+  "week": "W42",
+  "project": "P077",
+  "commit": "75f4181ec2bb2517c8483f28540f4d7805a589e8",
+  "official_mode": "local_service",
+  "summary": "真实 MCP 浏览器访问本地页面和 404 页面，返回快照内容合格。上游 2 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W42/P077/checkout.json"
+    ],
+    "analysis": [
+      "projects/W42/P077/source.md"
+    ],
+    "environment": [
+      "runs/W42/P077/20261230T021117Z-env.w7kKL0/exit-code.txt",
+      "runs/W42/P077/20261230T021117Z-env.w7kKL0/argv.sh",
+      "runs/W42/P077/20261230T021117Z-env.w7kKL0/stdout.log"
+    ],
+    "official": [
+      "runs/W42/P077/20261230T024205Z-official.oCO3Ry/exit-code.txt",
+      "runs/W42/P077/20261230T024205Z-official.oCO3Ry/argv.sh",
+      "runs/W42/P077/20261230T024205Z-official.oCO3Ry/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W42/P077/20261230T024206Z-upstream-test.Len0pY/exit-code.txt",
+      "runs/W42/P077/20261230T024206Z-upstream-test.Len0pY/argv.sh",
+      "runs/W42/P077/20261230T024206Z-upstream-test.Len0pY/stdout.log"
+    ],
+    "automation": [
+      "runs/W42/P077/20261230T024206Z-contract.nstGAV/exit-code.txt",
+      "runs/W42/P077/20261230T024206Z-contract.nstGAV/argv.sh",
+      "runs/W42/P077/20261230T024206Z-contract.nstGAV/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

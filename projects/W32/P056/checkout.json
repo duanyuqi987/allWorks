@@ -1,0 +1,14 @@
+{
+  "week": "W32",
+  "project": "P056",
+  "url": "https://github.com/ggml-org/llama.cpp.git",
+  "course_path": "weeks/W32/P056_llama_cpp",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "b20d25c0039729d5377509de1e1cd3fb6fe7e910",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\nb20d25c0039729d5377509de1e1cd3fb6fe7e910\tHEAD",
+  "run": "runs/W32/P056/20261229T101350Z-fetch.fd8yhA",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:14:00+08:00"
+}

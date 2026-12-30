@@ -1,0 +1,12 @@
+{
+  "week": "W44",
+  "project": "P091",
+  "commit": "a8220bc4af7439f55cf77a271ad4b1151f0374c3",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "upstream": "https://github.com/openai/openai-guardrails-python.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Python 3.10，固定 OpenAI Guardrails SDK，纯本地关键字检查",
+  "environment_evidence": "runs/W44/P091/20261230T020101Z-env.3a05fm/python.txt",
+  "checked_at": "2026-12-30T10:32:03+08:00"
+}

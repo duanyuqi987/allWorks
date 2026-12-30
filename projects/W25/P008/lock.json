@@ -1,0 +1,13 @@
+{
+  "week": "W25",
+  "project": "P008",
+  "commit": "587ed375ee973de7762e27d95d9a28c72f8e4060",
+  "upstream": "https://github.com/EdgeTX/edgetx.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P008/587ed375ee973de7762e27d95d9a28c72f8e4060",
+  "environment_evidence": [
+    "runs/W25/P008/20261230T015552Z-env.PJmLLc"
+  ]
+}

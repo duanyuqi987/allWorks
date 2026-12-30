@@ -1,0 +1,42 @@
+{
+  "week": "W39",
+  "project": "P071",
+  "commit": "ae5bf8403c68688cd2893b5890d32d4dda7cfb19",
+  "official_mode": "local_service",
+  "summary": "真浏览器从本地 JavaScript 页面提取 1 条结构化记录，缺页 HTTP 404，11 项上游通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W39/P071/checkout.json"
+    ],
+    "analysis": [
+      "projects/W39/P071/source.md"
+    ],
+    "environment": [
+      "runs/W39/P071/20261230T024337Z-env.1mCQ3S/exit-code.txt",
+      "runs/W39/P071/20261230T024337Z-env.1mCQ3S/argv.sh",
+      "runs/W39/P071/20261230T024337Z-env.1mCQ3S/python.txt"
+    ],
+    "official": [
+      "runs/W39/P071/20261230T024900Z-official.w9rIVd/exit-code.txt",
+      "runs/W39/P071/20261230T024900Z-official.w9rIVd/argv.sh",
+      "runs/W39/P071/20261230T024900Z-official.w9rIVd/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W39/P071/20261230T024648Z-upstream-test.8JGlZ4/exit-code.txt",
+      "runs/W39/P071/20261230T024648Z-upstream-test.8JGlZ4/argv.sh",
+      "runs/W39/P071/20261230T024648Z-upstream-test.8JGlZ4/stdout.log"
+    ],
+    "automation": [
+      "runs/W39/P071/20261230T024903Z-contract.yMco7P/exit-code.txt",
+      "runs/W39/P071/20261230T024903Z-contract.yMco7P/argv.sh",
+      "runs/W39/P071/20261230T024903Z-contract.yMco7P/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

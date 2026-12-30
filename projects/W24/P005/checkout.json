@@ -1,0 +1,14 @@
+{
+  "week": "W24",
+  "project": "P005",
+  "url": "https://github.com/bitcraze/crazyflie-firmware.git",
+  "course_path": "weeks/W24/P005_crazyflie-firmware",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "b8654829626bff67e492cd948ae27aa0303d5660",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\nb8654829626bff67e492cd948ae27aa0303d5660\tHEAD",
+  "run": "runs/W24/P005/20261229T100844Z-fetch.1qlQsn",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:08:59+08:00"
+}

@@ -1,0 +1,29 @@
+{
+  "week": "W12",
+  "project": "P048",
+  "commit": "5bd2d73da901ce0ba279c997a4c1f9f632b9309c",
+  "official_mode": null,
+  "checkout": "passed",
+  "environment": "pending",
+  "analysis": "passed",
+  "official": "blocked",
+  "automation": "pending",
+  "upstream_tests": "pending",
+  "blockers": [
+    "官方构建要求 CUDA Toolkit。此工作站暂无可用 CUDA 运行态。",
+    "识别到 RTX 5080（PCI 10de:2c02）。活动内核 6.8.0-149-generic 未绑定 NVIDIA 模块，nvidia-smi 退出 9。NoNewPrivs=1 阻止本会话提权，驱动尚未安装。"
+  ],
+  "evidence": {
+    "checkout": [
+      "projects/W12/P048/checkout.json"
+    ],
+    "official": [
+      "projects/W12/P048/reproduction.md",
+      "reports/nvidia-driver-20261230.md",
+      "reports/gpu-prerequisites.md"
+    ],
+    "analysis": [
+      "projects/W12/P048/source.md"
+    ]
+  }
+}

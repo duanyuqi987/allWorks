@@ -1,0 +1,14 @@
+{
+  "week": "W45",
+  "project": "P093",
+  "url": "https://github.com/triggerdotdev/trigger.dev.git",
+  "course_path": "weeks/W45/P093_trigger_dev",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "33ff850594f22d5bb0303c45cc9a5be500c6e039",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n33ff850594f22d5bb0303c45cc9a5be500c6e039\tHEAD",
+  "run": "runs/W45/P093/20261229T102150Z-fetch.ySIwTn",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:22:22+08:00"
+}

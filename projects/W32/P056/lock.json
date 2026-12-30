@@ -1,0 +1,12 @@
+{
+  "week": "W32",
+  "project": "P056",
+  "commit": "b20d25c0039729d5377509de1e1cd3fb6fe7e910",
+  "upstream": "https://github.com/ggml-org/llama.cpp.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "environment": "envs/P056/b20d25c0039729d5377509de1e1cd3fb6fe7e910",
+  "environment_evidence": "runs/W32/P056/20261229T101537Z-build.ULH3y0",
+  "inputs_sha256": "runs/W32/P056/20261229T102212Z-official.IUsNm2/inputs.sha256"
+}

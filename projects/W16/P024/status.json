@@ -1,0 +1,22 @@
+{
+  "week": "W16",
+  "project": "P024",
+  "commit": "663605c5e1ac1a2cf1b6c05e331ac262e41718fb",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "simulator",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 UnitreeH1 squat 轨迹在 CPU 回放 64 帧，19 个驱动关节，两次结果字节一致。上游 9 项及课程 2 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": ["projects/W16/P024/checkout.json"],
+    "environment": ["runs/W16/P024/20261230T020524Z-env.oI6ciS/pip-freeze.txt"],
+    "analysis": ["projects/W16/P024/source.md"],
+    "official": ["runs/W16/P024/20261230T020925Z-official.4GXMaW/metrics.json", "runs/W16/P024/20261230T020933Z-official.aGdC1B/metrics.json"],
+    "upstream_tests": ["runs/W16/P024/20261230T020715Z-upstream-test.zkIRsE/stdout.log"],
+    "automation": ["runs/W16/P024/20261230T020942Z-contract.B65oDP/stderr.log"]
+  }
+}

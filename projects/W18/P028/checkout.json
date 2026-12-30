@@ -1,0 +1,14 @@
+{
+  "week": "W18",
+  "project": "P028",
+  "url": "https://github.com/LeCAR-Lab/human2humanoid.git",
+  "course_path": "weeks/W18/P028_human2humanoid",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "750f1fa052641f0fde43669d50cb4e407dabe6c8",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n750f1fa052641f0fde43669d50cb4e407dabe6c8\tHEAD",
+  "run": "runs/W18/P028/20261229T100201Z-fetch.3g29SY",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:02:15+08:00"
+}

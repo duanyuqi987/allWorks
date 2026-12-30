@@ -1,0 +1,14 @@
+{
+  "week": "W23",
+  "project": "P003",
+  "url": "https://github.com/betaflight/betaflight.git",
+  "course_path": "weeks/W23/P003_betaflight",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "bd0a31fe2c9b3d4e1ee1aed291ba9da4394c2c13",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\nbd0a31fe2c9b3d4e1ee1aed291ba9da4394c2c13\tHEAD",
+  "run": "runs/W23/P003/20261229T100747Z-fetch.guhaa1",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:07:57+08:00"
+}

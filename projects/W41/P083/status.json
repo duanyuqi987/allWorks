@@ -1,0 +1,42 @@
+{
+  "week": "W41",
+  "project": "P083",
+  "commit": "847de5bcbb5371ed49cb460c3308b83f1a28ba8a",
+  "official_mode": "cpu",
+  "summary": "官方代码图检索两个真实符号，独立 Mermaid 架构图导出通过，上游 24 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W41/P083/checkout.json"
+    ],
+    "analysis": [
+      "projects/W41/P083/source.md"
+    ],
+    "environment": [
+      "runs/W41/P083/20261230T025627Z-env.Cnr82a/exit-code.txt",
+      "runs/W41/P083/20261230T025627Z-env.Cnr82a/argv.sh",
+      "runs/W41/P083/20261230T025627Z-env.Cnr82a/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W41/P083/20261230T025628Z-official.4nEHDR/exit-code.txt",
+      "runs/W41/P083/20261230T025628Z-official.4nEHDR/argv.sh",
+      "runs/W41/P083/20261230T025628Z-official.4nEHDR/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W41/P083/20261230T025441Z-upstream-test.6UKHdr/exit-code.txt",
+      "runs/W41/P083/20261230T025441Z-upstream-test.6UKHdr/argv.sh",
+      "runs/W41/P083/20261230T025441Z-upstream-test.6UKHdr/stdout.log"
+    ],
+    "automation": [
+      "runs/W41/P083/20261230T025817Z-contract.tPBHKk/exit-code.txt",
+      "runs/W41/P083/20261230T025817Z-contract.tPBHKk/argv.sh",
+      "runs/W41/P083/20261230T025817Z-contract.tPBHKk/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

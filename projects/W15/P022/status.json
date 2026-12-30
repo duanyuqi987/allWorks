@@ -1,0 +1,36 @@
+{
+  "week": "W15",
+  "project": "P022",
+  "commit": "ae46e201c85a2b17e7f2cea59a441dae7ea88a8f",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "simulator",
+  "upstream_tests": "not_applicable",
+  "automation": "passed",
+  "summary": "官方发布的 XBot-L 模型在 CPU 平地完成 2000 物理步与 200 策略更新。重跑轨迹字节相等。课程断言 2 项，上游该路径使用运行案例验证。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W15/P022/checkout.json"
+    ],
+    "analysis": [
+      "projects/W15/P022/source.md"
+    ],
+    "environment": [
+      "runs/W15/P022/20261230T013817Z-env.V8Lzco/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W15/P022/20261230T013929Z-official.I0afoA/metrics.json",
+      "runs/W15/P022/20261230T013931Z-official.vPvBIG/metrics.json"
+    ],
+    "upstream_tests": [
+      "projects/W15/P022/source.md"
+    ],
+    "automation": [
+      "runs/W15/P022/20261230T013933Z-contract.N8bCae/exit-code.txt",
+      "runs/W15/P022/20261230T013933Z-contract.N8bCae/stderr.log"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "week": "W43",
+  "project": "P081",
+  "commit": "8cdb812846e0f60b09424dcf9f2ce4cc9c12d99f",
+  "official_mode": "local_service",
+  "summary": "官方只读 issues 工具清单校验通过，原始缓存与缓冲 Go 测试通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W43/P081/checkout.json"
+    ],
+    "analysis": [
+      "projects/W43/P081/source.md"
+    ],
+    "environment": [
+      "runs/W43/P081/20261230T021445Z-env.rN1E2A/exit-code.txt",
+      "runs/W43/P081/20261230T021445Z-env.rN1E2A/argv.sh",
+      "runs/W43/P081/20261230T021445Z-env.rN1E2A/binaries.sha256"
+    ],
+    "official": [
+      "runs/W43/P081/20261230T022721Z-official.0t08Ib/exit-code.txt",
+      "runs/W43/P081/20261230T022721Z-official.0t08Ib/argv.sh",
+      "runs/W43/P081/20261230T022721Z-official.0t08Ib/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W43/P081/20261230T023109Z-upstream-test.xqDbsA/exit-code.txt",
+      "runs/W43/P081/20261230T023109Z-upstream-test.xqDbsA/argv.sh",
+      "runs/W43/P081/20261230T023109Z-upstream-test.xqDbsA/stdout.log"
+    ],
+    "automation": [
+      "runs/W43/P081/20261230T023256Z-contract.9sEJA3/exit-code.txt",
+      "runs/W43/P081/20261230T023256Z-contract.9sEJA3/argv.sh",
+      "runs/W43/P081/20261230T023256Z-contract.9sEJA3/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

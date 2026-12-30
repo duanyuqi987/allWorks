@@ -1,0 +1,14 @@
+{
+  "week": "W37",
+  "project": "P066",
+  "url": "https://github.com/langchain-ai/langgraph.git",
+  "course_path": "weeks/W37/P066_langgraph",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "5069018864d5f07dd862dce5deceed63de5523da",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n5069018864d5f07dd862dce5deceed63de5523da\tHEAD",
+  "run": "runs/W37/P066/20261229T101518Z-fetch.Dfg06L",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:15:23+08:00"
+}

@@ -1,0 +1,13 @@
+{
+  "week": "W44",
+  "project": "P090",
+  "commit": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+  "upstream": "https://github.com/gitleaks/gitleaks.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "environment_evidence": "runs/W44/P090/20261229T102622Z-build.nx3Wws/binaries.sha256",
+  "official_evidence": "runs/W44/P090/20261229T102753Z-official.7jJYJa/stdout.log",
+  "go": "1.24.11",
+  "toolchain_and_binary_sha256": "runs/W44/P090/20261229T102622Z-build.nx3Wws/binaries.sha256"
+}

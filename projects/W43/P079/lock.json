@@ -1,0 +1,24 @@
+{
+  "week": "W43",
+  "project": "P079",
+  "commit": "b4d85bcf2c5ac6435def69f0b1a7e4971d96d431",
+  "upstream": "https://github.com/trycua/cua.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "environment": "envs/P079/release-0.36.11",
+  "mode": "cpu",
+  "runtime": "Python 3.12.13, cua and cua-cli 0.36.11, cua-sandbox 0.11.18 from checkout, cua-spacesd 0.27.10, Xvfb 2:21.1.4-2ubuntu1.7~22.04.16",
+  "dependency_manifest": "runs/W43/P079/20261230T025726Z-env.hlUeRi/requirements.lock",
+  "sdk_release_commit": "865b7e393661365998737dfa4cc25f6c10bf1d64",
+  "spacesd_release_commit": "fe6b2426e7cccb86ac676335634e139d94c4dd39",
+  "asset_download_log": "runs/W43/P079/20261230T024813Z-fetch.MOSUbe/stdout.log",
+  "sha256": {
+    "assets/P079/desktop.txt": "7d130acaa161115f178f2e1c9e89a35479d20109a88e69eb5b67f72a4daf6eb2",
+    "assets/P079/cua-0.36.11-py3-none-manylinux_2_31_x86_64.whl": "56649dcf66531be398d2f271fcfb5d16a005ecd5817590d3697bb934c63a1b51",
+    "assets/P079/cua_cli-0.36.11-py3-none-any.whl": "30e812d9496383ce7083fffaa0dad265a9e586658a4f4fcfc3f7dcc626109632",
+    "assets/P079/cua-cli-0.36.11-linux-x64.tar.gz": "2764593df86ae51b3a01a28cea6c8dad8dff153063bc7d74524f06218e44b372",
+    "assets/P079/spacesd-0.27.10-linux/release.tar.gz": "a97a85af5e2b4a7c6369acef6ab5a2e920093457b52adfdeecef6a0041b6320a",
+    "assets/P079/spacesd-0.27.10-linux/cua-spacesd": "7dd7b95df861544e4bac46e41138c799e3f9034204643651231304415fe800fc",
+    "cache/P079/debs/xvfb_21.1.4-2ubuntu1.7~22.04.16_amd64.deb": "f857020815dd091b4331cc45b37550a92480178c2931c76b486af2202e4271ec"
+  }
+}

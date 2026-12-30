@@ -1,0 +1,16 @@
+{
+  "week": "W42",
+  "project": "P076",
+  "commit": "fb2d8d0d31b2ad1203c291c9f304a53e833d360f",
+  "upstream": "https://github.com/browser-use/browser-use.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "environment": "envs/P076/venv",
+  "mode": "cpu",
+  "runtime": "Python 3.12.13, uv 0.9.28, browser-use 1.0.12, browser-harness 0.1.16, Chromium Headless Shell 161.0.8219.4",
+  "dependency_manifest": "runs/W42/P076/20261230T023459Z-env.FLhxbm/requirements.lock",
+  "inputs": {
+    "assets/P076/fixture.html": "e68091049a006d4c7066cb5dc445dc1038edb1cd1eaf592518d6479a883fff6c",
+    "cache/playwright/chromium_headless_shell-1260/chrome-headless-shell-linux64/chrome-headless-shell": "f97d08df3502f909fdcaec1d608ae12b3e0e9b461aa9414e6335a43aa1c764ad"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "week": "W08",
+  "project": "P038",
+  "commit": "9e65e4dbe9568d23c546fcec53302b10445e109e",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "cpu",
+  "upstream_tests": "not_applicable",
+  "automation": "passed",
+  "summary": "两次执行官方 Depth Pro，2268×3024 米制深度范围 0.609136 至 3.076764 m，测试 2 项。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W08/P038/checkout.json"
+    ],
+    "environment": [
+      "runs/W08/P038/20261229T100339Z-env.FWtVzS/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W08/P038/source.md"
+    ],
+    "official": [
+      "runs/W08/P038/20261229T101446Z-official.c5ogdI/exit-code.txt",
+      "runs/W08/P038/20261229T101446Z-official.c5ogdI/argv.sh",
+      "runs/W08/P038/20261229T101446Z-official.c5ogdI/stderr.log",
+      "runs/W08/P038/20261229T101446Z-official.c5ogdI/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "projects/W08/P038/source.md"
+    ],
+    "automation": [
+      "runs/W08/P038/20261229T101545Z-contract.LHkZhe/exit-code.txt",
+      "runs/W08/P038/20261229T101545Z-contract.LHkZhe/argv.sh"
+    ]
+  }
+}

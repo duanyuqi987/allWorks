@@ -1,0 +1,38 @@
+{
+  "week": "W37",
+  "project": "P065",
+  "commit": "dd0cc4e44a210ef5e286f5f2c62f54ac909bc502",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "local_service",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 ScriptedModel 驱动真实 Runner 与工具，合法参数有回执，缺少字段不得执行工具。上游对应单测通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W37/P065/checkout.json"
+    ],
+    "environment": [
+      "runs/W37/P065/20261229T102356Z-env.w9APIy/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W37/P065/source.md"
+    ],
+    "official": [
+      "runs/W37/P065/20261229T102149Z-official.l2MGcg/exit-code.txt",
+      "runs/W37/P065/20261229T102149Z-official.l2MGcg/argv.sh",
+      "runs/W37/P065/20261229T102149Z-official.l2MGcg/stderr.log"
+    ],
+    "upstream_tests": [
+      "runs/W37/P065/20261229T102358Z-upstream-test.NBEivU/exit-code.txt",
+      "runs/W37/P065/20261229T102358Z-upstream-test.NBEivU/argv.sh"
+    ],
+    "automation": [
+      "runs/W37/P065/20261229T102150Z-contract.m0Ldxw/exit-code.txt",
+      "runs/W37/P065/20261229T102150Z-contract.m0Ldxw/argv.sh"
+    ]
+  }
+}

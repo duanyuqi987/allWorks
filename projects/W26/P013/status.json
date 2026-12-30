@@ -1,0 +1,52 @@
+{
+  "week": "W26",
+  "project": "P013",
+  "commit": "1ca93f6f77e4e8a39b2b241c1fe2764da4d7dd41",
+  "official_mode": "simulator",
+  "summary": "AirLib 通过原生步进、暂停与 2 个原版独立用例。日期格式与 LA 时区补跑验证 3 个天体断言，原套件仍失败。",
+  "blockers": [
+    "原版天体夹具的英文月份与默认格式不符。校正日期并固定 LA 时区后天体夹具通过，完整入口随后在 SimpleFlight 车辆配置中出现 SIGSEGV。"
+  ],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "failed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W26/P013/20261230T015042Z-env.lkUpJ7/exit-code.txt",
+      "runs/W26/P013/20261230T015042Z-env.lkUpJ7/argv.sh",
+      "runs/W26/P013/20261230T015042Z-env.lkUpJ7/stdout.log",
+      "runs/W26/P013/20261230T015042Z-env.lkUpJ7/stderr.log"
+    ],
+    "official": [
+      "runs/W26/P013/20261230T021016Z-official.sCiuaJ/exit-code.txt",
+      "runs/W26/P013/20261230T021016Z-official.sCiuaJ/argv.sh",
+      "runs/W26/P013/20261230T021016Z-official.sCiuaJ/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W26/P013/20261230T025034Z-upstream-test.4kVdAz/exit-code.txt",
+      "runs/W26/P013/20261230T025034Z-upstream-test.4kVdAz/argv.sh",
+      "runs/W26/P013/20261230T025034Z-upstream-test.4kVdAz/stderr.log",
+      "runs/W26/P013/20261230T025034Z-upstream-test.CM666v/exit-code.txt",
+      "runs/W26/P013/20261230T025034Z-upstream-test.CM666v/argv.sh",
+      "runs/W26/P013/20261230T025034Z-upstream-test.CM666v/stdout.log",
+      "runs/W26/P013/20261230T025034Z-upstream-test.CM666v/stderr.log"
+    ],
+    "automation": [
+      "runs/W26/P013/20261230T021023Z-contract.Nenxnx/exit-code.txt",
+      "runs/W26/P013/20261230T021023Z-contract.Nenxnx/argv.sh",
+      "runs/W26/P013/20261230T021023Z-contract.Nenxnx/stdout.log",
+      "runs/W26/P013/20261230T024851Z-upstream-test.aZ23rU/exit-code.txt",
+      "runs/W26/P013/20261230T024851Z-upstream-test.aZ23rU/argv.sh",
+      "runs/W26/P013/20261230T024851Z-upstream-test.aZ23rU/stdout.log"
+    ],
+    "analysis": [
+      "projects/W26/P013/source.md"
+    ],
+    "checkout": [
+      "projects/W26/P013/checkout.json"
+    ]
+  }
+}

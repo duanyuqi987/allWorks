@@ -1,0 +1,14 @@
+{
+  "week": "W42",
+  "project": "P076",
+  "url": "https://github.com/browser-use/browser-use.git",
+  "course_path": "weeks/W42/P076_browser-use",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "fb2d8d0d31b2ad1203c291c9f304a53e833d360f",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nfb2d8d0d31b2ad1203c291c9f304a53e833d360f\tHEAD",
+  "run": "runs/W42/P076/20261229T101947Z-fetch.AQ0hiT",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:19:49+08:00"
+}

@@ -1,0 +1,12 @@
+{
+  "week": "W37",
+  "project": "P066",
+  "commit": "5069018864d5f07dd862dce5deceed63de5523da",
+  "upstream": "https://github.com/langchain-ai/langgraph.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "environment": "envs/P066/5069018864d5f07dd862dce5deceed63de5523da",
+  "environment_evidence": "runs/W37/P066/20261229T101651Z-env.yaxzDy",
+  "dependency_manifest": "runs/W37/P066/20261229T101651Z-env.yaxzDy/pip-freeze.txt"
+}

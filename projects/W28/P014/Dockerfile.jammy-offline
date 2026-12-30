@@ -1,0 +1,20 @@
+FROM osrf/ros@sha256:46efd5ebec72c5da478027890ac534cbcb0c2cf93482559e0f35a9fc3c05d47a AS pruned
+RUN --mount=type=bind,from=p014_apt,target=/apt \
+    DEBIAN_FRONTEND=noninteractive apt-get --no-download \
+       -o Dir::State::Lists=/apt/lists -o Dir::Etc::SourceList=/apt/ubuntu.list -o Dir::Etc::SourceParts=- \
+       remove -y python3-catkin-pkg-modules python3-rosdistro-modules python3-rospkg-modules
+
+FROM pruned AS ros1
+RUN --mount=type=bind,from=p014_apt,target=/apt \
+    mkdir -p /var/cache/apt/archives \
+    && cp /apt/debs/*.deb /var/cache/apt/archives/ \
+    && DEBIAN_FRONTEND=noninteractive apt-get --no-download \
+       -o Dir::State::Lists=/apt/lists -o Dir::Etc::SourceList=/apt/ubuntu.list -o Dir::Etc::SourceParts=- \
+       install -y --no-install-recommends ros-core-dev libnlopt-cxx-dev \
+       libpcl-ros-dev libcv-bridge-dev libimage-transport-dev libtf-dev libtf2-eigen-dev \
+       libroslib-dev librviz-dev libdynamic-reconfigure-config-init-mutex-dev \
+       libnodeletlib-tools python3-geometry-msgs python3-nav-msgs python3-sensor-msgs \
+    && ln -s /usr/include/nlopt.hpp /usr/local/include/nlopt.hpp \
+    && ln -s /usr/lib/x86_64-linux-gnu/libnlopt.so /usr/local/lib/libnlopt.so \
+    && apt-get clean
+ENTRYPOINT []

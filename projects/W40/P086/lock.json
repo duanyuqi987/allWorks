@@ -1,0 +1,12 @@
+{
+  "week": "W40",
+  "project": "P086",
+  "commit": "59dc45d1027ff33546093a6448b28a53d719544b",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "upstream": "https://github.com/qdrant/qdrant.git",
+  "source_ref": "refs/heads/master",
+  "runtime": "官方 Qdrant 1.21.0 amd64 二进制，REST 回环网络",
+  "environment_evidence": "runs/W40/P086/20261230T020841Z-env.y4tL5D/binaries.sha256",
+  "checked_at": "2026-12-30T10:35:25+08:00"
+}

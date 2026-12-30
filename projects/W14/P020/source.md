@@ -1,0 +1,7 @@
+# P020 Legged Gym 源码分析
+
+调用链为 `train` → `TaskRegistry.make_env` → `LeggedRobot.step` → 仿真、观测及奖励 → PPO Runner。CPU 选择同时作用于仿真和学习。训练仍通过 Isaac Gym 构造 PhysX 仿真环境。[训练入口](https://github.com/leggedrobotics/legged_gym/blob/8fa29acc6fd1910c3d9659eef6310bdd301cde0a/legged_gym/scripts/train.py#L35) · [任务工厂](https://github.com/leggedrobotics/legged_gym/blob/8fa29acc6fd1910c3d9659eef6310bdd301cde0a/legged_gym/utils/task_registry.py#L65)
+
+- 平地 ANYmal C 注册时使用 `AnymalCFlatCfg`，观测维数为 48。地形是平面，关闭测高观测。[注册](https://github.com/leggedrobotics/legged_gym/blob/8fa29acc6fd1910c3d9659eef6310bdd301cde0a/legged_gym/envs/__init__.py#L48) · [平地配置](https://github.com/leggedrobotics/legged_gym/blob/8fa29acc6fd1910c3d9659eef6310bdd301cde0a/legged_gym/envs/anymal_c/flat/anymal_c_flat_config.py#L33)
+- `step` 将剪裁后的动作保持多个物理子步。平面速度跟踪奖励取实际速度与目标速度差的平方和，再套用指数衰减。速度以 m/s 表示，扭矩和动作变化分别以关节维为轴平方求和。[子步](https://github.com/leggedrobotics/legged_gym/blob/8fa29acc6fd1910c3d9659eef6310bdd301cde0a/legged_gym/envs/base/legged_robot.py#L79) · [奖励](https://github.com/leggedrobotics/legged_gym/blob/8fa29acc6fd1910c3d9659eef6310bdd301cde0a/legged_gym/envs/base/legged_robot.py#L833) · [速度项](https://github.com/leggedrobotics/legged_gym/blob/8fa29acc6fd1910c3d9659eef6310bdd301cde0a/legged_gym/envs/base/legged_robot.py#L872)
+- 上游 `test_env` 最多构造 10 组仿真，依次发送零动作直至完成多回合。课程补充测试直接从锁定文件载入四个独立奖励函数，输入合成张量以检查奖励分项及时间截断。[上游测试](https://github.com/leggedrobotics/legged_gym/blob/8fa29acc6fd1910c3d9659eef6310bdd301cde0a/legged_gym/tests/test_env.py#L42)

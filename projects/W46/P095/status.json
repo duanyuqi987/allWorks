@@ -1,0 +1,42 @@
+{
+  "week": "W46",
+  "project": "P095",
+  "commit": "949f45d0deb5a2d16631e8b4cf1c3e0ac25a8b05",
+  "official_mode": "local_service",
+  "summary": "真实本机实例验证 Push 心跳 HTTP 200、未知令牌 HTTP 404。上游条件测试 20 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W46/P095/checkout.json"
+    ],
+    "analysis": [
+      "projects/W46/P095/source.md"
+    ],
+    "environment": [
+      "runs/W46/P095/20261230T015643Z-env.rVdk07/exit-code.txt",
+      "runs/W46/P095/20261230T015643Z-env.rVdk07/argv.sh",
+      "runs/W46/P095/20261230T015643Z-env.rVdk07/stdout.log"
+    ],
+    "official": [
+      "runs/W46/P095/20261230T021312Z-official.8nGVmL/exit-code.txt",
+      "runs/W46/P095/20261230T021312Z-official.8nGVmL/argv.sh",
+      "runs/W46/P095/20261230T021312Z-official.8nGVmL/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W46/P095/20261230T021320Z-upstream-test.ipzRDL/exit-code.txt",
+      "runs/W46/P095/20261230T021320Z-upstream-test.ipzRDL/argv.sh",
+      "runs/W46/P095/20261230T021320Z-upstream-test.ipzRDL/stdout.log"
+    ],
+    "automation": [
+      "runs/W46/P095/20261230T021320Z-contract.IXlq5U/exit-code.txt",
+      "runs/W46/P095/20261230T021320Z-contract.IXlq5U/argv.sh",
+      "runs/W46/P095/20261230T021320Z-contract.IXlq5U/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

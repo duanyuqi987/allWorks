@@ -1,0 +1,14 @@
+{
+  "week": "W39",
+  "project": "P071",
+  "url": "https://github.com/unclecode/crawl4ai.git",
+  "course_path": "weeks/W39/P071_crawl4ai",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "ae5bf8403c68688cd2893b5890d32d4dda7cfb19",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nae5bf8403c68688cd2893b5890d32d4dda7cfb19\tHEAD",
+  "run": "runs/W39/P071/20261229T101647Z-fetch.fd0hXr",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:17:00+08:00"
+}

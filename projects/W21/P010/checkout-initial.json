@@ -1,0 +1,14 @@
+{
+  "week": "W21",
+  "project": "P010",
+  "url": "https://github.com/mavlink/qgroundcontrol.git",
+  "course_path": "weeks/W21/P010_qgroundcontrol",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "474861ffd7bb2110f72e31f9631c487079792c8f",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n474861ffd7bb2110f72e31f9631c487079792c8f\tHEAD",
+  "run": "runs/W21/P010/20261229T100436Z-fetch.PwHYRU",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:04:55+08:00"
+}

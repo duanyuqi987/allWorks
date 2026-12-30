@@ -1,0 +1,38 @@
+{
+  "week": "W11",
+  "project": "P045",
+  "commit": "4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "cpu",
+  "automation": "passed",
+  "upstream_tests": "passed",
+  "summary": "官方 TUM RGB-D fr1/xyz 输入 792 帧，轨迹输出 792 帧，ATE 0.01055 m、1 秒平移 RPE 0.01734 m。独立复跑和原版 CLI 边界通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W11/P045/checkout.json"
+    ],
+    "environment": [
+      "runs/W11/P045/20261230T014144Z-build.V9GC5E/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W11/P045/source.md"
+    ],
+    "upstream_tests": [
+      "runs/W11/P045/20261230T014149Z-upstream-test.1AWYA0/exit-code.txt",
+      "runs/W11/P045/20261230T014149Z-upstream-test.1AWYA0/stdout.log"
+    ],
+    "official": [
+      "runs/W11/P045/20261230T014841Z-official.5WWmPH/exit-code.txt",
+      "runs/W11/P045/20261230T014841Z-official.5WWmPH/metrics.json",
+      "runs/W11/P045/20261230T014841Z-official.5WWmPH/inputs.sha256"
+    ],
+    "automation": [
+      "runs/W11/P045/20261230T014923Z-contract.b7xxeP/exit-code.txt",
+      "runs/W11/P045/20261230T014923Z-contract.b7xxeP/metrics.json"
+    ]
+  }
+}

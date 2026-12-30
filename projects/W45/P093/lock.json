@@ -1,0 +1,15 @@
+{
+  "week": "W45",
+  "project": "P093",
+  "commit": "33ff850594f22d5bb0303c45cc9a5be500c6e039",
+  "upstream": "https://github.com/triggerdotdev/trigger.dev.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "environment": "envs/P093/33ff850594f22d5bb0303c45cc9a5be500c6e039",
+  "environment_evidence": [
+    "runs/W45/P093/20261230T024126Z-build.ZdriJT",
+    "runs/W45/P093/20261230T024625Z-env.zF66NJ",
+    "runs/W45/P093/20261230T024621Z-env.yZEJda"
+  ]
+}

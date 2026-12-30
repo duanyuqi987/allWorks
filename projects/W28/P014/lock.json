@@ -1,0 +1,43 @@
+{
+  "week": "W28",
+  "project": "P014",
+  "commit": "41be219fe4ecc43bf0e0c2b42a523f8755ccc0bd",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "upstream": "https://github.com/HKUST-Aerial-Robotics/Fast-Planner.git",
+  "source_ref": "refs/heads/master",
+  "runtime": "Ubuntu 22.04.5 amd64 容器，Jammy ROS 1 roscpp 1.15.14，Catkin 0.8.10，Python 3.10.12，GCC 11.4.0，Eigen 3.4，NLopt 2.7.1，CPU 点云",
+  "environment_evidence": "runs/W28/P014/20261230T060003Z-env.rS4ddm/stdout.log",
+  "checked_at": "2026-12-30T14:07:33+08:00",
+  "environment": "cache/P014/41be219fe4ecc43bf0e0c2b42a523f8755ccc0bd/catkin",
+  "dockerfile": "projects/W28/P014/Dockerfile.jammy-offline",
+  "base_image": "osrf/ros@sha256:46efd5ebec72c5da478027890ac534cbcb0c2cf93482559e0f35a9fc3c05d47a",
+  "image_tag": "allworks-p014-ros1:jammy-offline",
+  "image_id": "sha256:ddc4b6907c9451bc943b45a8b5fcf616f6c0abb7aeccac2270ed3edad0c0dbe8",
+  "image_repo_digests": [
+    "allworks-p014-ros1@sha256:ddc4b6907c9451bc943b45a8b5fcf616f6c0abb7aeccac2270ed3edad0c0dbe8"
+  ],
+  "image_evidence": "runs/W28/P014/20261230T060003Z-env.rS4ddm/image.lock",
+  "package_hashes": "runs/W28/P014/20261230T060003Z-env.rS4ddm/packages.sha256",
+  "compatible_checkout_patch": "runs/W28/P014/20261230T060450Z-build.is4Gnt/jammy-compat.patch",
+  "compatible_checkout_patch_sha256": "44126c89f3335ff0257030f33ef8a8fcddf87110ead939f5b3a4b1f2609db9dc",
+  "runtime_limits": {
+    "platform": "linux/amd64",
+    "network": "none",
+    "cpu_limit": 4,
+    "memory_limit": "5g"
+  },
+  "input_evidence": {
+    "official_inputs": "runs/W28/P014/20261230T060628Z-official.O6sRnR/inputs.sha256",
+    "official_map_seed": null,
+    "official_map_seed_source": "std::random_device",
+    "official_world_cloud_sha256": "2e633de4d5e05cdc4d896f281a373c2ef3af771301dc4a54ee8a9dee8f3548b1",
+    "official_goal_m": [
+      -17.75,
+      0.0,
+      1.0
+    ],
+    "course_route": "runs/W28/P014/20261230T060628Z-contract.ZDmecZ/inputs.sha256",
+    "course_polynomial": "runs/W28/P014/20261230T060003Z-contract.NJLw1W/inputs.sha256"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "week": "W44",
+  "project": "P088",
+  "commit": "c4f36935c6420af192cd3668bb9b785e8284653d",
+  "official_mode": "cpu",
+  "summary": "本机空白和占位文本的检测报告得到预期相反统计，上游 17 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W44/P088/checkout.json"
+    ],
+    "analysis": [
+      "projects/W44/P088/source.md"
+    ],
+    "environment": [
+      "runs/W44/P088/20261230T024440Z-env.xUdrnT/exit-code.txt",
+      "runs/W44/P088/20261230T024440Z-env.xUdrnT/argv.sh",
+      "runs/W44/P088/20261230T024440Z-env.xUdrnT/python.txt"
+    ],
+    "official": [
+      "runs/W44/P088/20261230T025703Z-official.zTyttu/exit-code.txt",
+      "runs/W44/P088/20261230T025703Z-official.zTyttu/argv.sh",
+      "runs/W44/P088/20261230T025703Z-official.zTyttu/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W44/P088/20261230T024940Z-upstream-test.ZYmi3l/exit-code.txt",
+      "runs/W44/P088/20261230T024940Z-upstream-test.ZYmi3l/argv.sh",
+      "runs/W44/P088/20261230T024940Z-upstream-test.ZYmi3l/stdout.log"
+    ],
+    "automation": [
+      "runs/W44/P088/20261230T025346Z-contract.S0xQoV/exit-code.txt",
+      "runs/W44/P088/20261230T025346Z-contract.S0xQoV/argv.sh",
+      "runs/W44/P088/20261230T025346Z-contract.S0xQoV/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

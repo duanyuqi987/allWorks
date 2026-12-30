@@ -1,0 +1,42 @@
+{
+  "week": "W35",
+  "project": "P061",
+  "commit": "e6a55d2722a65870ef52a6c9f6ecfc0e90f38362",
+  "official_mode": "cpu",
+  "summary": "Mimi 编码 55 帧，流式和批量解码均为 105600 个 24 kHz 样本，上游流式卷积 8 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W35/P061/checkout.json"
+    ],
+    "analysis": [
+      "projects/W35/P061/source.md"
+    ],
+    "environment": [
+      "runs/W35/P061/20261230T014642Z-env.IeveYh/exit-code.txt",
+      "runs/W35/P061/20261230T014642Z-env.IeveYh/argv.sh",
+      "runs/W35/P061/20261230T014642Z-env.IeveYh/python.txt"
+    ],
+    "official": [
+      "runs/W35/P061/20261230T015634Z-official.z4GjH5/exit-code.txt",
+      "runs/W35/P061/20261230T015634Z-official.z4GjH5/argv.sh",
+      "runs/W35/P061/20261230T015634Z-official.z4GjH5/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W35/P061/20261230T015317Z-upstream-test.5KS4pA/exit-code.txt",
+      "runs/W35/P061/20261230T015317Z-upstream-test.5KS4pA/argv.sh",
+      "runs/W35/P061/20261230T015317Z-upstream-test.5KS4pA/stdout.log"
+    ],
+    "automation": [
+      "runs/W35/P061/20261230T015640Z-contract.V87sDP/exit-code.txt",
+      "runs/W35/P061/20261230T015640Z-contract.V87sDP/argv.sh",
+      "runs/W35/P061/20261230T015640Z-contract.V87sDP/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

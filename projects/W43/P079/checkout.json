@@ -1,0 +1,14 @@
+{
+  "week": "W43",
+  "project": "P079",
+  "url": "https://github.com/trycua/cua.git",
+  "course_path": "weeks/W43/P079_cua",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "b4d85bcf2c5ac6435def69f0b1a7e4971d96d431",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nb4d85bcf2c5ac6435def69f0b1a7e4971d96d431\tHEAD",
+  "run": "runs/W43/P079/20261229T102005Z-fetch.dRqpPv",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:20:34+08:00"
+}

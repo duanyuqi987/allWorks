@@ -1,0 +1,41 @@
+{
+  "week": "W40",
+  "project": "P085",
+  "commit": "11f3c7435e71024aa0a2b53710a28d3289d922d1",
+  "official_mode": "local_service",
+  "summary": "稳定版 1.5.9 的持久化重开、最近邻排序、元数据筛选和空结果均通过。上游类型测试 2 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W40/P085/checkout.json"
+    ],
+    "environment": [
+      "runs/W40/P085/20261229T103559Z-env.RXSG2p/exit-code.txt",
+      "runs/W40/P085/20261229T103559Z-env.RXSG2p/pip-freeze.txt"
+    ],
+    "analysis": [
+      "projects/W40/P085/source.md"
+    ],
+    "official": [
+      "runs/W40/P085/20261229T103600Z-official.Rqo6Si/exit-code.txt",
+      "runs/W40/P085/20261229T103600Z-official.Rqo6Si/argv.sh",
+      "runs/W40/P085/20261229T103600Z-official.Rqo6Si/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W40/P085/20261229T103602Z-upstream-test.tu377i/exit-code.txt",
+      "runs/W40/P085/20261229T103602Z-upstream-test.tu377i/argv.sh",
+      "runs/W40/P085/20261229T103602Z-upstream-test.tu377i/stdout.log"
+    ],
+    "automation": [
+      "runs/W40/P085/20261229T103603Z-contract.eCzNP4/exit-code.txt",
+      "runs/W40/P085/20261229T103603Z-contract.eCzNP4/argv.sh",
+      "runs/W40/P085/20261229T103603Z-contract.eCzNP4/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

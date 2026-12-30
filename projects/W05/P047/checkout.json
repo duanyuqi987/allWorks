@@ -1,0 +1,14 @@
+{
+  "week": "W05",
+  "project": "P047",
+  "url": "https://github.com/isl-org/Open3D.git",
+  "course_path": "weeks/W05/P047_open3d",
+  "status": "passed",
+  "ref": "refs/tags/v0.19.0",
+  "commit": "1e7b17438687a0b0c1e5a7187321ac7044afe275",
+  "selection": "课程指定发行版",
+  "remote_refs": "1e7b17438687a0b0c1e5a7187321ac7044afe275\trefs/tags/v0.19.0",
+  "run": "runs/W05/P047/20261229T095105Z-fetch.Hhaig9",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:51:05+08:00"
+}

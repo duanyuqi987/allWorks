@@ -1,0 +1,42 @@
+{
+  "week": "W39",
+  "project": "P073",
+  "commit": "1576517131461757620d1acec062f25e3cf16d82",
+  "official_mode": "cpu",
+  "summary": "HTML 转 Markdown 保留 3×2 表格，未知格式返回 skipped，上游 HTML 测试 6 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W39/P073/checkout.json"
+    ],
+    "analysis": [
+      "projects/W39/P073/source.md"
+    ],
+    "environment": [
+      "runs/W39/P073/20261230T014408Z-env.MVHxff/exit-code.txt",
+      "runs/W39/P073/20261230T014408Z-env.MVHxff/argv.sh",
+      "runs/W39/P073/20261230T014408Z-env.MVHxff/python.txt"
+    ],
+    "official": [
+      "runs/W39/P073/20261230T014742Z-official.xfWTt2/exit-code.txt",
+      "runs/W39/P073/20261230T014742Z-official.xfWTt2/argv.sh",
+      "runs/W39/P073/20261230T014742Z-official.xfWTt2/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W39/P073/20261230T014744Z-upstream-test.IDfkUg/exit-code.txt",
+      "runs/W39/P073/20261230T014744Z-upstream-test.IDfkUg/argv.sh",
+      "runs/W39/P073/20261230T014744Z-upstream-test.IDfkUg/stdout.log"
+    ],
+    "automation": [
+      "runs/W39/P073/20261230T014748Z-contract.Lp5XZp/exit-code.txt",
+      "runs/W39/P073/20261230T014748Z-contract.Lp5XZp/argv.sh",
+      "runs/W39/P073/20261230T014748Z-contract.Lp5XZp/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

@@ -1,0 +1,137 @@
+{
+  "name": "allworks-p070",
+  "networks": {
+    "backend": {
+      "name": "allworks-p070_backend",
+      "ipam": {},
+      "internal": true
+    }
+  },
+  "services": {
+    "api": {
+      "command": [
+        "node",
+        "dist/src/harness.js",
+        "--start-docker"
+      ],
+      "entrypoint": null,
+      "environment": {
+        "ALLOW_LOCAL_WEBHOOKS": "true",
+        "ENV": "local",
+        "HARNESS_STARTUP_TIMEOUT_MS": "90000",
+        "HOST": "0.0.0.0",
+        "NUM_WORKERS_PER_QUEUE": "1",
+        "NUQ_RABBITMQ_URL": "amqp://rabbitmq:5672",
+        "PLAYWRIGHT_MICROSERVICE_URL": "",
+        "PORT": "3002",
+        "POSTGRES_DB": "postgres",
+        "POSTGRES_HOST": "nuq-postgres",
+        "POSTGRES_PASSWORD": "course",
+        "POSTGRES_USER": "postgres",
+        "REDIS_RATE_LIMIT_URL": "redis://redis:6379",
+        "REDIS_URL": "redis://redis:6379",
+        "USE_DB_AUTHENTICATION": "false",
+        "WORKER_PORT": "3005"
+      },
+      "image": "allworks-p070-api:dc89231",
+      "networks": {
+        "backend": null
+      },
+      "depends_on": {
+        "nuq-postgres": {
+          "condition": "service_healthy",
+          "required": true
+        },
+        "rabbitmq": {
+          "condition": "service_healthy",
+          "required": true
+        },
+        "redis": {
+          "condition": "service_started",
+          "required": true
+        }
+      }
+    },
+    "fixture": {
+      "command": [
+        "busybox",
+        "httpd",
+        "-f",
+        "-p",
+        "8080",
+        "-h",
+        "/fixture"
+      ],
+      "entrypoint": null,
+      "image": "alpine@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc",
+      "networks": {
+        "backend": null
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/media/ps/lanyuebot/ThirdWorks/allWorks/runs/W38/P070/20261230T023134Z-env.n3AXK0",
+          "target": "/fixture",
+          "read_only": true,
+          "bind": {}
+        }
+      ]
+    },
+    "nuq-postgres": {
+      "command": null,
+      "entrypoint": null,
+      "environment": {
+        "POSTGRES_DB": "postgres",
+        "POSTGRES_PASSWORD": "course",
+        "POSTGRES_USER": "postgres"
+      },
+      "image": "ghcr.io/firecrawl/nuq-postgres:latest",
+      "networks": {
+        "backend": null
+      },
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "pg_isready",
+          "-U",
+          "postgres",
+          "-d",
+          "postgres"
+        ],
+        "timeout": "3s",
+        "interval": "3s",
+        "retries": 15
+      }
+    },
+    "rabbitmq": {
+      "command": null,
+      "entrypoint": null,
+      "environment": {
+        "RABBITMQ_SERVER_ADDITIONAL_ERL_ARGS": "+S 2:2"
+      },
+      "image": "rabbitmq:3-management",
+      "networks": {
+        "backend": null
+      },
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "rabbitmq-diagnostics",
+          "-q",
+          "check_running"
+        ],
+        "timeout": "5s",
+        "interval": "5s",
+        "retries": 10
+      }
+    },
+    "redis": {
+      "command": null,
+      "entrypoint": null,
+      "image": "redis:alpine",
+      "networks": {
+        "backend": null
+      }
+    }
+  }
+}

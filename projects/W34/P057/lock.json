@@ -1,0 +1,12 @@
+{
+  "week": "W34",
+  "project": "P057",
+  "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "upstream": "https://github.com/resemble-ai/chatterbox.git",
+  "source_ref": "refs/heads/master",
+  "runtime": "Python 3.10，PyTorch 2.6 CPU，Nano 官方权重，自带默认音色",
+  "environment_evidence": "runs/W34/P057/20261230T023627Z-env.JnFJ1J/python.txt",
+  "checked_at": "2026-12-30T10:42:58+08:00"
+}

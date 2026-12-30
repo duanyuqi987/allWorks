@@ -1,0 +1,14 @@
+{
+  "week": "W19",
+  "project": "P030",
+  "url": "https://github.com/amazon-far/holosoma.git",
+  "course_path": "weeks/W19/P030_holosoma",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "2d1b39bf761a8c4e9eac9b0594a34da493c41dfd",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n2d1b39bf761a8c4e9eac9b0594a34da493c41dfd\tHEAD",
+  "run": "runs/W19/P030/20261229T100226Z-fetch.1rci0u",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:02:58+08:00"
+}

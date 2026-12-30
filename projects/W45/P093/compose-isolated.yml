@@ -1,0 +1,61 @@
+services:
+  webapp:
+    image: ghcr.io/triggerdotdev/trigger.dev@sha256:99d4fa033ab7ba2c4d16fe78db618e0f2c85f454cb9fbcedcd81c76bee724369
+    platform: linux/amd64
+    ports: !reset []
+    restart: "no"
+    cpus: 3
+    mem_limit: 4g
+    stop_grace_period: 5s
+    security_opt: ["no-new-privileges:true"]
+    depends_on: !override
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      clickhouse:
+        condition: service_healthy
+    environment:
+      TRIGGER_BOOTSTRAP_ENABLED: "0"
+      NODE_MAX_OLD_SPACE_SIZE: "2600"
+
+  postgres:
+    image: postgres:14
+    platform: linux/amd64
+    ports: !reset []
+    restart: "no"
+    cpus: 2
+    mem_limit: 1400m
+    stop_grace_period: 5s
+    security_opt: ["no-new-privileges:true"]
+
+  redis:
+    image: redis:alpine
+    platform: linux/amd64
+    ports: !reset []
+    restart: "no"
+    cpus: 1
+    mem_limit: 256m
+    stop_grace_period: 5s
+    security_opt: ["no-new-privileges:true"]
+
+  clickhouse:
+    image: clickhouse/clickhouse-server:26.2
+    platform: linux/amd64
+    ports: !reset []
+    restart: "no"
+    cpus: 2
+    mem_limit: 2200m
+    stop_grace_period: 5s
+    security_opt: ["no-new-privileges:true"]
+
+networks:
+  webapp:
+    name: ${P093_GROUP:?}-webapp
+    internal: true
+  supervisor:
+    name: ${P093_GROUP:?}-supervisor
+    internal: true
+  docker-proxy:
+    name: ${P093_GROUP:?}-docker-proxy
+    internal: true

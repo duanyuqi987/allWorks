@@ -1,0 +1,13 @@
+{
+  "week": "W32",
+  "project": "P055",
+  "commit": "e26e8ad74e547a85e3c723c7410cee2ffe87cedf",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "upstream": "https://github.com/ollama/ollama.git",
+  "source_ref": "refs/tags/v0.40.26",
+  "runtime": "Ollama v0.40.26 原生 CPU，Go 1.26.12，固定 llama.cpp b13665 与 GGUF",
+  "environment_evidence": "runs/W32/P055/20261230T060152Z-env.3ftaiZ/binaries.sha256",
+  "checked_at": "2026-12-30T14:15:05+08:00",
+  "repo_path": "upstream/W32/P055-0.40.26"
+}

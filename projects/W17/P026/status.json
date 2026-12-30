@@ -1,0 +1,36 @@
+{
+  "week": "W17",
+  "project": "P026",
+  "commit": "846988d433ce1f341e85ac6fbd2cd51911bb3341",
+  "checkout": "passed",
+  "environment": "blocked",
+  "analysis": "passed",
+  "official": "blocked",
+  "official_mode": null,
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 PHC+ 单环境站姿评估受 Isaac Gym 缺失阻塞。上游旋转断言与课程 2 项 CPU 断言通过。",
+  "blockers": [
+    "当前工作站缺失 Isaac Gym，官方站姿评估还需许可范围内的对应 SMPL 参数及模型资产。"
+  ],
+  "evidence": {
+    "checkout": [
+      "projects/W17/P026/checkout.json"
+    ],
+    "analysis": [
+      "projects/W17/P026/source.md"
+    ],
+    "environment": [
+      "runs/W17/P026/20261230T015048Z-env.QYlP13/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W17/P026/20261230T015052Z-official.BDYU7p/stderr.log"
+    ],
+    "upstream_tests": [
+      "runs/W17/P026/20261230T015052Z-upstream-test.yXXmsw/stdout.log"
+    ],
+    "automation": [
+      "runs/W17/P026/20261230T015053Z-contract.0hLNSo/stderr.log"
+    ]
+  }
+}

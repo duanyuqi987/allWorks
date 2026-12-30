@@ -1,0 +1,47 @@
+{
+  "week": "W21",
+  "project": "P001",
+  "commit": "24e09cf8a2cb710d6de7c30a10911fcdc08ff775",
+  "official_mode": "simulator",
+  "summary": "官方 CPU SIH 四旋翼发布 3 条实测姿态。独立测试确认初始未解锁，内置 mathlib 9 项通过。",
+  "blockers": [],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W21/P001/20261230T013235Z-env.nCWyC1/exit-code.txt",
+      "runs/W21/P001/20261230T013235Z-env.nCWyC1/argv.sh",
+      "runs/W21/P001/20261230T013235Z-env.nCWyC1/stdout.log",
+      "runs/W21/P001/20261230T013235Z-env.nCWyC1/stderr.log",
+      "runs/W21/P001/20261230T014428Z-build.ANYUCr/exit-code.txt",
+      "runs/W21/P001/20261230T014428Z-build.ANYUCr/argv.sh",
+      "runs/W21/P001/20261230T014428Z-build.ANYUCr/stdout.log",
+      "runs/W21/P001/20261230T014428Z-build.ANYUCr/stderr.log"
+    ],
+    "official": [
+      "runs/W21/P001/20261230T014720Z-official.ZAuIhv/exit-code.txt",
+      "runs/W21/P001/20261230T014720Z-official.ZAuIhv/argv.sh",
+      "runs/W21/P001/20261230T014720Z-official.ZAuIhv/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W21/P001/20261230T014932Z-upstream-test.uHMvv0/exit-code.txt",
+      "runs/W21/P001/20261230T014932Z-upstream-test.uHMvv0/argv.sh",
+      "runs/W21/P001/20261230T014932Z-upstream-test.uHMvv0/stdout.log"
+    ],
+    "automation": [
+      "runs/W21/P001/20261230T014934Z-contract.mNGmCR/exit-code.txt",
+      "runs/W21/P001/20261230T014934Z-contract.mNGmCR/argv.sh",
+      "runs/W21/P001/20261230T014934Z-contract.mNGmCR/stdout.log"
+    ],
+    "analysis": [
+      "projects/W21/P001/source.md"
+    ],
+    "checkout": [
+      "projects/W21/P001/checkout.json"
+    ]
+  }
+}

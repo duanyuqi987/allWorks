@@ -1,0 +1,14 @@
+{
+  "week": "W37",
+  "project": "P065",
+  "url": "https://github.com/openai/openai-agents-python.git",
+  "course_path": "weeks/W37/P065_openai-agents-python",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "dd0cc4e44a210ef5e286f5f2c62f54ac909bc502",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\ndd0cc4e44a210ef5e286f5f2c62f54ac909bc502\tHEAD",
+  "run": "runs/W37/P065/20261229T101454Z-fetch.0XFCZO",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:15:08+08:00"
+}

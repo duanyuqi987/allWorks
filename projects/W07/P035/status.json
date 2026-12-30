@@ -1,0 +1,36 @@
+{
+  "week": "W07",
+  "project": "P035",
+  "commit": "b7a9c29f196edff0eb54dbe14588d7ae5e3dde28",
+  "official_mode": "cpu",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "not_applicable",
+  "automation": "passed",
+  "summary": "CPU 图像掩膜与车辆视频复跑 2 次。连续 6 帧保持对象 ID 1、掩膜面积 1592 至 1781 px²，课程断言 3 项。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W07/P035/checkout.json"
+    ],
+    "environment": [
+      "runs/W07/P035/20261229T100156Z-env.MqJZa4/pip-freeze.txt",
+      "runs/W07/P035/20261229T100156Z-env.MqJZa4/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W07/P035/source.md"
+    ],
+    "official": [
+      "runs/W07/P035/20261229T100610Z-official.NNbKkl/stdout.log",
+      "runs/W07/P035/20261229T100610Z-official.NNbKkl/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "projects/W07/P035/source.md"
+    ],
+    "automation": [
+      "runs/W07/P035/20261229T100626Z-contract.ESCYUJ/stderr.log"
+    ]
+  }
+}

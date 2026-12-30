@@ -1,0 +1,13 @@
+{
+  "week": "W26",
+  "project": "P009",
+  "commit": "368f636e6de3c8b776d62b1ab5d96cd8d1164bd8",
+  "upstream": "https://github.com/OpenHD/OpenHD.git",
+  "source_ref": "refs/heads/dev-release",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "environment": "envs/P009/368f636e6de3c8b776d62b1ab5d96cd8d1164bd8",
+  "environment_evidence": [
+    "runs/W26/P009/20261230T015737Z-env.KuBylO"
+  ]
+}

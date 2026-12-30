@@ -1,0 +1,13 @@
+{
+  "week": "W43",
+  "project": "P081",
+  "commit": "8cdb812846e0f60b09424dcf9f2ce4cc9c12d99f",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "upstream": "https://github.com/github/github-mcp-server.git",
+  "source_ref": "refs/tags/v2.4.2",
+  "runtime": "GitHub MCP Server 官方 2.4.2，stdio 和只读工具集，Go 1.27.5",
+  "environment_evidence": "runs/W43/P081/20261230T021445Z-env.rN1E2A/binaries.sha256",
+  "checked_at": "2026-12-30T10:35:25+08:00",
+  "repo_path": "upstream/W43/P081-2.4.2"
+}

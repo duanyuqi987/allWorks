@@ -1,0 +1,37 @@
+{
+  "week": "W46",
+  "project": "P094",
+  "commit": "cd400c4d1364390b203de10fed508b63a067990b",
+  "host": "Ubuntu 22.04.5 LTS x86_64，Docker 29.10.1",
+  "mode": "local_service",
+  "upstream": "https://github.com/coollabsio/coolify.git",
+  "source_ref": "refs/tags/v4.7.13",
+  "repo_path": "upstream/W46/P094-4.7.13",
+  "runtime": "Coolify 4.7.13，PHP 8.4.29 NTS，Alpine 3.24.4 x86_64，Pest 4.7.8",
+  "runtime_image": "ghcr.io/coollabsio/coolify@sha256:2a6d994513284cae8b5d8a07ae02f981d78fd286e096a0157a2fd38e482191f4",
+  "runtime_oci_revision": "cd400c4d1364390b203de10fed508b63a067990b",
+  "local_fixtures": {
+    "postgres": {
+      "image": "postgres@sha256:c0e9c0e9bac7e4c1834b698217a03ee5c708de30d313c84a506972de0e24b059",
+      "version": "14.25"
+    },
+    "redis": {
+      "image": "redis@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2",
+      "version": "8.12.2"
+    }
+  },
+  "test_image": {
+    "local_id": "sha256:47d296921c73d6764f9f33f811c8091c77a4881569c6fb472237d8cd1326e110",
+    "recipe": "projects/W46/P094/test.Dockerfile",
+    "php_extension_api": "20240924"
+  },
+  "php_sockets_package": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/php84-sockets-8.4.29-r0.apk",
+    "sha256": "548d2167de0ee25727d8b96f4de7cc01162f665b258fbae7321ac892646f520e",
+    "module_sha256": "ea0bdb97f865225ebf062c5edf4e29ad7ab6ee728c4e577235cb0f0b969abc54",
+    "signature_check": "apk verify，沿用发行镜像内置 Alpine 信任密钥"
+  },
+  "composer_lock_sha256": "dedd805533cb9ea54394a25476e7bc1f08380ed043ebe240ab4bec0132f02626",
+  "environment_evidence": "runs/W46/P094/20261230T055931Z-env.OtO8D1/stdout.log",
+  "checked_at": "2026-12-30T14:03:10+08:00"
+}

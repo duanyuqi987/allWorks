@@ -1,0 +1,14 @@
+{
+  "week": "W25",
+  "project": "P008",
+  "url": "https://github.com/EdgeTX/edgetx.git",
+  "course_path": "weeks/W25/P008_edgetx",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "587ed375ee973de7762e27d95d9a28c72f8e4060",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n587ed375ee973de7762e27d95d9a28c72f8e4060\tHEAD",
+  "run": "runs/W25/P008/20261229T100931Z-fetch.qAk9Hi",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:10:20+08:00"
+}

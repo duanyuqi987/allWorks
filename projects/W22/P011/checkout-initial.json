@@ -1,0 +1,14 @@
+{
+  "week": "W22",
+  "project": "P011",
+  "url": "https://github.com/mavlink/MAVSDK.git",
+  "course_path": "weeks/W22/P011_mavsdk",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "f7534eb98499fbea9c93757dc1e4f2728f169f4c",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nf7534eb98499fbea9c93757dc1e4f2728f169f4c\tHEAD",
+  "run": "runs/W22/P011/20261229T100728Z-fetch.PQRPAt",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:07:45+08:00"
+}

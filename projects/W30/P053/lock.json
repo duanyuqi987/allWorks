@@ -1,0 +1,13 @@
+{
+  "week": "W30",
+  "project": "P053",
+  "commit": "619594221564e7928c830db85773aa407a047dcc",
+  "upstream": "https://github.com/SYSTRAN/faster-whisper.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "environment": "envs/P053/619594221564e7928c830db85773aa407a047dcc",
+  "environment_evidence": "runs/W30/P053/20261229T101820Z-env.wNve18",
+  "dependency_manifest": "runs/W30/P053/20261229T101820Z-env.wNve18/pip-freeze.txt",
+  "inputs_sha256": "runs/W30/P053/20261229T102212Z-official.cumkG7/inputs.sha256"
+}

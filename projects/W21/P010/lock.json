@@ -1,0 +1,13 @@
+{
+  "week": "W21",
+  "project": "P010",
+  "commit": "e0816c957602789200ae5ba0af45217f0f2f1db4",
+  "upstream": "https://github.com/mavlink/qgroundcontrol.git",
+  "source_ref": "refs/tags/v5.0.8",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P010/v5.0.8",
+  "environment_evidence": [
+    "runs/W21/P010/20261230T014138Z-env.vDlWKA"
+  ]
+}

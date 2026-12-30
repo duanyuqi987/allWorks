@@ -1,0 +1,12 @@
+{
+  "week": "W37",
+  "project": "P067",
+  "commit": "571736d35db0f0611f2faf90bc0703f2eb632670",
+  "upstream": "https://github.com/github/spec-kit.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "environment": "envs/P067/571736d35db0f0611f2faf90bc0703f2eb632670",
+  "environment_evidence": "runs/W37/P067/20261229T101657Z-env.htLg7h",
+  "dependency_manifest": "runs/W37/P067/20261229T101657Z-env.htLg7h/pip-freeze.txt"
+}

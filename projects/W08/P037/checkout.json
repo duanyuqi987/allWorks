@@ -1,0 +1,14 @@
+{
+  "week": "W08",
+  "project": "P037",
+  "url": "https://github.com/DepthAnything/Depth-Anything-V2.git",
+  "course_path": "weeks/W08/P037_depth-anything-v2",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\na561b849ebae10a6f5ef49e26c83cbbcd36c71bf\tHEAD",
+  "run": "runs/W08/P037/20261229T095149Z-fetch.xBC58u",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:52:01+08:00"
+}

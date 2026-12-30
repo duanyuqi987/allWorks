@@ -1,0 +1,42 @@
+{
+  "week": "W35",
+  "project": "P062",
+  "commit": "7d96b511273d93a84ba1a1c762a89ea3a70477e1",
+  "official_mode": "cpu",
+  "summary": "原版心跳例在 10 s 触发超时回调，上游 59 项与 4 个子测试通过，过滤和结束对照通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W35/P062/checkout.json"
+    ],
+    "analysis": [
+      "projects/W35/P062/source.md"
+    ],
+    "environment": [
+      "runs/W35/P062/20261230T013805Z-env.h3v6zW/exit-code.txt",
+      "runs/W35/P062/20261230T013805Z-env.h3v6zW/argv.sh",
+      "runs/W35/P062/20261230T013805Z-env.h3v6zW/python.txt"
+    ],
+    "official": [
+      "runs/W35/P062/20261230T014300Z-official.tMrc99/exit-code.txt",
+      "runs/W35/P062/20261230T014300Z-official.tMrc99/argv.sh",
+      "runs/W35/P062/20261230T014300Z-official.tMrc99/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W35/P062/20261230T014009Z-upstream-test.exvii7/exit-code.txt",
+      "runs/W35/P062/20261230T014009Z-upstream-test.exvii7/argv.sh",
+      "runs/W35/P062/20261230T014009Z-upstream-test.exvii7/stdout.log"
+    ],
+    "automation": [
+      "runs/W35/P062/20261230T014408Z-contract.VRTFys/exit-code.txt",
+      "runs/W35/P062/20261230T014408Z-contract.VRTFys/argv.sh",
+      "runs/W35/P062/20261230T014408Z-contract.VRTFys/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

@@ -1,0 +1,14 @@
+{
+  "week": "W25",
+  "project": "P007",
+  "url": "https://github.com/ExpressLRS/ExpressLRS.git",
+  "course_path": "weeks/W25/P007_expresslrs",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "4d7e86cbf0b5f872937e81d8bad69171263b1b16",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n4d7e86cbf0b5f872937e81d8bad69171263b1b16\tHEAD",
+  "run": "runs/W25/P007/20261229T100924Z-fetch.DsimBZ",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:09:27+08:00"
+}

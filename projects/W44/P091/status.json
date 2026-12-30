@@ -1,0 +1,42 @@
+{
+  "week": "W44",
+  "project": "P091",
+  "commit": "a8220bc4af7439f55cf77a271ad4b1151f0374c3",
+  "official_mode": "cpu",
+  "summary": "配置的保留词可靠触发，普通文本放行。上游规则测试 23 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W44/P091/checkout.json"
+    ],
+    "analysis": [
+      "projects/W44/P091/source.md"
+    ],
+    "environment": [
+      "runs/W44/P091/20261230T020101Z-env.3a05fm/exit-code.txt",
+      "runs/W44/P091/20261230T020101Z-env.3a05fm/argv.sh",
+      "runs/W44/P091/20261230T020101Z-env.3a05fm/python.txt"
+    ],
+    "official": [
+      "runs/W44/P091/20261230T021012Z-official.4QzfXg/exit-code.txt",
+      "runs/W44/P091/20261230T021012Z-official.4QzfXg/argv.sh",
+      "runs/W44/P091/20261230T021012Z-official.4QzfXg/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W44/P091/20261230T021208Z-upstream-test.pz35fV/exit-code.txt",
+      "runs/W44/P091/20261230T021208Z-upstream-test.pz35fV/argv.sh",
+      "runs/W44/P091/20261230T021208Z-upstream-test.pz35fV/stdout.log"
+    ],
+    "automation": [
+      "runs/W44/P091/20261230T021014Z-contract.0c6jt9/exit-code.txt",
+      "runs/W44/P091/20261230T021014Z-contract.0c6jt9/argv.sh",
+      "runs/W44/P091/20261230T021014Z-contract.0c6jt9/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

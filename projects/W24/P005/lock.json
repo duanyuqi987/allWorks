@@ -1,0 +1,13 @@
+{
+  "week": "W24",
+  "project": "P005",
+  "commit": "b8654829626bff67e492cd948ae27aa0303d5660",
+  "upstream": "https://github.com/bitcraze/crazyflie-firmware.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P005/b8654829626bff67e492cd948ae27aa0303d5660",
+  "environment_evidence": [
+    "runs/W24/P005/20261230T014932Z-env.5JIuVV"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "week": "W13",
+  "project": "P018",
+  "commit": "c2ff1f113b711af15cf85e6fcec1de00c304a6e4",
+  "upstream": "https://github.com/google-deepmind/mujoco_playground.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P018/c2ff1f113b711af15cf85e6fcec1de00c304a6e4",
+  "environment_evidence": "runs/W13/P018/20261229T100859Z-env.fEQQEM",
+  "dependency_manifest": "runs/W13/P018/20261229T100859Z-env.fEQQEM/pip-freeze.txt"
+}

@@ -1,0 +1,57 @@
+{
+  "week": "W38",
+  "project": "P070",
+  "commit": "dc89231329ee47833ef13ef96e6f4bf87066a900",
+  "official_mode": "local_service",
+  "summary": "固定提交自建 API 与 Redis、RabbitMQ、NuQ PostgreSQL 在专用网内通过官方 v2 抓取，回传 67 字符 Markdown；Chromium 独立抓取 293 字符 HTML；API 核心 1808 项、浏览器 6 项通过，缺 URL 400。",
+  "blockers": [],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W38/P070/20261230T022653Z-env.JCI0Qc/exit-code.txt",
+      "runs/W38/P070/20261230T022653Z-env.JCI0Qc/argv.sh",
+      "runs/W38/P070/20261230T022653Z-env.JCI0Qc/stderr.log",
+      "runs/W38/P070/20261230T022653Z-env.2yHpF2/exit-code.txt",
+      "runs/W38/P070/20261230T022653Z-env.2yHpF2/argv.sh",
+      "runs/W38/P070/20261230T022653Z-env.2yHpF2/stdout.log",
+      "runs/W38/P070/20261230T022653Z-env.2yHpF2/stderr.log",
+      "runs/W38/P070/20261230T023316Z-env.GL74Hb/exit-code.txt",
+      "runs/W38/P070/20261230T023316Z-env.GL74Hb/argv.sh",
+      "runs/W38/P070/20261230T023316Z-env.GL74Hb/stdout.log"
+    ],
+    "official": [
+      "runs/W38/P070/20261230T023407Z-official.Jc6aEx/exit-code.txt",
+      "runs/W38/P070/20261230T023407Z-official.Jc6aEx/argv.sh",
+      "runs/W38/P070/20261230T023407Z-official.Jc6aEx/stdout.log",
+      "runs/W38/P070/20261230T023316Z-official.P3UehA/exit-code.txt",
+      "runs/W38/P070/20261230T023316Z-official.P3UehA/argv.sh",
+      "runs/W38/P070/20261230T023316Z-official.P3UehA/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W38/P070/20261230T023448Z-upstream-test.PSo2FV/exit-code.txt",
+      "runs/W38/P070/20261230T023448Z-upstream-test.PSo2FV/argv.sh",
+      "runs/W38/P070/20261230T023448Z-upstream-test.PSo2FV/stdout.log",
+      "runs/W38/P070/20261230T023448Z-upstream-test.PSo2FV/stderr.log",
+      "runs/W38/P070/20261230T022844Z-upstream-test.EH6gzy/exit-code.txt",
+      "runs/W38/P070/20261230T022844Z-upstream-test.EH6gzy/argv.sh",
+      "runs/W38/P070/20261230T022844Z-upstream-test.EH6gzy/stdout.log",
+      "runs/W38/P070/20261230T022844Z-upstream-test.EH6gzy/stderr.log"
+    ],
+    "automation": [
+      "runs/W38/P070/20261230T023317Z-contract.w3F015/exit-code.txt",
+      "runs/W38/P070/20261230T023317Z-contract.w3F015/argv.sh",
+      "runs/W38/P070/20261230T023317Z-contract.w3F015/stdout.log"
+    ],
+    "analysis": [
+      "projects/W38/P070/source.md"
+    ],
+    "checkout": [
+      "projects/W38/P070/checkout.json"
+    ]
+  }
+}

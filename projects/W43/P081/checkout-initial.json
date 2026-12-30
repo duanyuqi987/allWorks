@@ -1,0 +1,14 @@
+{
+  "week": "W43",
+  "project": "P081",
+  "url": "https://github.com/github/github-mcp-server.git",
+  "course_path": "weeks/W43/P081_github-mcp-server",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "abadc771cdadacb4de16dc59dd8faf748ee82ab6",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nabadc771cdadacb4de16dc59dd8faf748ee82ab6\tHEAD",
+  "run": "runs/W43/P081/20261229T102040Z-fetch.fv4lGk",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:20:44+08:00"
+}

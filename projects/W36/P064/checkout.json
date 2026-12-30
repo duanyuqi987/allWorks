@@ -1,0 +1,14 @@
+{
+  "week": "W36",
+  "project": "P064",
+  "url": "https://github.com/pollen-robotics/reachy_mini_conversation_app.git",
+  "course_path": "weeks/W36/P064_reachy_mini_conversation_app",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "2679150eefca398121e6d8685977dd139aee73b0",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n2679150eefca398121e6d8685977dd139aee73b0\tHEAD",
+  "run": "runs/W36/P064/20261229T101449Z-fetch.u8dX7M",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:14:52+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "week": "W11",
+  "project": "P044",
+  "url": "https://github.com/facebookresearch/dinov3.git",
+  "course_path": "weeks/W11/P044_dinov3",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "6876159a11b4df116f30f667f8c9888617df0751",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n6876159a11b4df116f30f667f8c9888617df0751\tHEAD",
+  "run": "runs/W11/P044/20261229T095228Z-fetch.qBxWEA",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:52:32+08:00"
+}

@@ -1,0 +1,39 @@
+{
+  "week": "W27",
+  "project": "P012",
+  "commit": "d647e1b67d7504efd186896ecce9e99574dbd916",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "simulator",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方单机 PID 例无界面推进 192 控制帧、4 秒，终点跟踪误差约 0.09369 m；上游 14 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W27/P012/checkout.json"
+    ],
+    "environment": [
+      "runs/W27/P012/20261229T101412Z-env.zI13N2/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W27/P012/source.md"
+    ],
+    "official": [
+      "runs/W27/P012/20261229T101735Z-official.AEKYvX/exit-code.txt",
+      "runs/W27/P012/20261229T101735Z-official.AEKYvX/argv.sh",
+      "runs/W27/P012/20261229T101735Z-official.AEKYvX/stdout.log",
+      "runs/W27/P012/20261229T101735Z-official.AEKYvX/stderr.log"
+    ],
+    "upstream_tests": [
+      "runs/W27/P012/20261229T101735Z-upstream-test.DvhqBj/exit-code.txt",
+      "runs/W27/P012/20261229T101735Z-upstream-test.DvhqBj/argv.sh"
+    ],
+    "automation": [
+      "runs/W27/P012/20261229T101859Z-contract.yW8Uqv/exit-code.txt",
+      "runs/W27/P012/20261229T101859Z-contract.yW8Uqv/argv.sh"
+    ]
+  }
+}

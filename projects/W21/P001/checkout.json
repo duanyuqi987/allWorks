@@ -1,0 +1,14 @@
+{
+  "week": "W21",
+  "project": "P001",
+  "url": "https://github.com/PX4/PX4-Autopilot.git",
+  "course_path": "weeks/W21/P001_px4-autopilot",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "24e09cf8a2cb710d6de7c30a10911fcdc08ff775",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n24e09cf8a2cb710d6de7c30a10911fcdc08ff775\tHEAD",
+  "run": "runs/W21/P001/20261229T100322Z-fetch.CXaztc",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:04:35+08:00"
+}

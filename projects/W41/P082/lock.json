@@ -1,0 +1,12 @@
+{
+  "week": "W41",
+  "project": "P082",
+  "commit": "c346d22d73bc821517a840f84d72c9a451fe1fc3",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "upstream": "https://github.com/getzep/graphiti.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Python 3.12，Graphiti 固定源码、FalkorDB 6.4.1、固定嵌入夹具",
+  "environment_evidence": "runs/W41/P082/20261230T021012Z-env.l6mZNd/python.txt",
+  "checked_at": "2026-12-30T10:51:08+08:00"
+}

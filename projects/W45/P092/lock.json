@@ -1,0 +1,13 @@
+{
+  "week": "W45",
+  "project": "P092",
+  "commit": "27a8c6b8ba594e23f2664f08d59dc4c5255c8c5b",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "upstream": "https://github.com/temporalio/temporal.git",
+  "source_ref": "refs/tags/v1.33.0",
+  "runtime": "Temporal CLI 1.11.0，内嵌 Temporal 1.33.0，Python worker 与 Go 1.27.5",
+  "environment_evidence": "runs/W45/P092/20261230T020127Z-env.7HSOFM/pip-freeze.txt",
+  "checked_at": "2026-12-30T10:35:25+08:00",
+  "repo_path": "upstream/W45/P092-1.33.0"
+}

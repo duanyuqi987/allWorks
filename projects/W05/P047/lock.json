@@ -1,0 +1,17 @@
+{
+  "week": "W05",
+  "project": "P047",
+  "commit": "1e7b17438687a0b0c1e5a7187321ac7044afe275",
+  "upstream": "https://github.com/isl-org/Open3D.git",
+  "ref": "refs/tags/v0.19.0",
+  "host": "Ubuntu 22.04.5 LTS x86_64",
+  "python": "3.10.12",
+  "official_mode": "cpu",
+  "dependency_manifest": "runs/W05/P047/20261229T095211Z-env.5mqTzI/pip-freeze.txt",
+  "wheel_hashes": "runs/W05/P047/20261229T094715Z-env.QADW4w/wheels.sha256",
+  "input_hashes": "runs/W05/P047/20261229T095310Z-official.Ye7S0r/inputs.sha256",
+  "environment": "envs/P047/1e7b17438687a0b0c1e5a7187321ac7044afe275",
+  "runtime_dependency_manifest": "runs/W05/P047/20261229T094715Z-env.QADW4w/pip-freeze.txt",
+  "asset_upstream": "https://github.com/isl-org/open3d_downloads/releases/download/20220301-data/DemoICPPointClouds.zip",
+  "test_wheel_hashes": "runs/W05/P047/20261229T095211Z-env.5mqTzI/wheels.sha256"
+}

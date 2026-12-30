@@ -1,0 +1,14 @@
+{
+  "week": "W16",
+  "project": "P024",
+  "url": "https://github.com/robfiras/loco-mujoco.git",
+  "course_path": "weeks/W16/P024_loco-mujoco",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "663605c5e1ac1a2cf1b6c05e331ac262e41718fb",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n663605c5e1ac1a2cf1b6c05e331ac262e41718fb\tHEAD",
+  "run": "runs/W16/P024/20261229T100018Z-fetch.QY9GYy",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:00:22+08:00"
+}

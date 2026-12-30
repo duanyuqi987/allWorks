@@ -1,0 +1,13 @@
+{
+  "week": "W25",
+  "project": "P007",
+  "commit": "4d7e86cbf0b5f872937e81d8bad69171263b1b16",
+  "upstream": "https://github.com/ExpressLRS/ExpressLRS.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "environment": "envs/P007/4d7e86cbf0b5f872937e81d8bad69171263b1b16",
+  "environment_evidence": [
+    "runs/W25/P007/20261230T014529Z-env.h2BDop"
+  ]
+}

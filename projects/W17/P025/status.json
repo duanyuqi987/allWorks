@@ -1,0 +1,35 @@
+{
+  "week": "W17",
+  "project": "P025",
+  "commit": "25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "cpu",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 BVH 到 G1 在 CPU 转换 7840 帧、29 关节，两次轨迹字节一致，上游 7 项及课程 2 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W17/P025/checkout.json"
+    ],
+    "analysis": [
+      "projects/W17/P025/source.md"
+    ],
+    "environment": [
+      "runs/W17/P025/20261230T014747Z-env.LsIcdD/pip-freeze.txt"
+    ],
+    "official": [
+      "runs/W17/P025/20261230T014917Z-official.22wlm3/metrics.json",
+      "runs/W17/P025/20261230T015013Z-official.A6DYd9/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W17/P025/20261230T014939Z-upstream-test.PEOzor/stdout.log"
+    ],
+    "automation": [
+      "runs/W17/P025/20261230T014945Z-contract.4VDcFX/stderr.log"
+    ]
+  }
+}

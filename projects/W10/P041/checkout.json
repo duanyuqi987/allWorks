@@ -1,0 +1,14 @@
+{
+  "week": "W10",
+  "project": "P041",
+  "url": "https://github.com/naver/mast3r.git",
+  "course_path": "weeks/W10/P041_mast3r",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "f5209afc300cec36239a7ac992263f36847bbba0",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nf5209afc300cec36239a7ac992263f36847bbba0\tHEAD",
+  "run": "runs/W10/P041/20261229T095224Z-fetch.onk62G",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:52:26+08:00"
+}

@@ -1,0 +1,15 @@
+{
+  "week": "W45",
+  "project": "P092",
+  "url": "https://github.com/temporalio/temporal.git",
+  "course_path": "weeks/W45/P092_temporal",
+  "status": "passed",
+  "ref": "refs/tags/v1.33.0",
+  "commit": "27a8c6b8ba594e23f2664f08d59dc4c5255c8c5b",
+  "selection": "与此项目发行包对应的稳定标签，初始源码快照已保留",
+  "remote_refs": "27a8c6b8ba594e23f2664f08d59dc4c5255c8c5b\trefs/tags/v1.33.0",
+  "run": "runs/W45/P092/20261230T020101Z-fetch.bVdSsp",
+  "previous_errors": [],
+  "checked_at": "2026-12-30T10:01:27+08:00",
+  "repo_path": "upstream/W45/P092-1.33.0"
+}

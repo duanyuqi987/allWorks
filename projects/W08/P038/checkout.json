@@ -1,0 +1,14 @@
+{
+  "week": "W08",
+  "project": "P038",
+  "url": "https://github.com/apple-aiml-research/ml-depth-pro.git",
+  "course_path": "weeks/W08/P038_ml-depth-pro",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "9e65e4dbe9568d23c546fcec53302b10445e109e",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n9e65e4dbe9568d23c546fcec53302b10445e109e\tHEAD",
+  "run": "runs/W08/P038/20261229T095204Z-fetch.2Ep1Tx",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:52:07+08:00"
+}

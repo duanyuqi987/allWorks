@@ -1,0 +1,15 @@
+{
+  "week": "W38",
+  "project": "P070",
+  "commit": "dc89231329ee47833ef13ef96e6f4bf87066a900",
+  "upstream": "https://github.com/firecrawl/firecrawl.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "environment": "envs/P070/dc89231329ee47833ef13ef96e6f4bf87066a900",
+  "environment_evidence": [
+    "runs/W38/P070/20261230T022653Z-env.JCI0Qc",
+    "runs/W38/P070/20261230T022653Z-env.2yHpF2",
+    "runs/W38/P070/20261230T023316Z-env.GL74Hb"
+  ]
+}

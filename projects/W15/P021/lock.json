@@ -1,0 +1,14 @@
+{
+  "week": "W15",
+  "project": "P021",
+  "commit": "276801e46c5d433564f24658bac64f254b7d2d4b",
+  "upstream": "https://github.com/unitreerobotics/unitree_rl_gym.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P021/sim2sim-cpu",
+  "environment_evidence": "runs/W15/P021/20261230T013406Z-env.Rc68Sd/pip-freeze.txt",
+  "inputs_sha256": "runs/W15/P021/20261230T013449Z-official.BY2EdL/inputs.sha256",
+  "official_runtime": "Python 3.10 + PyTorch 2.3.1+cpu + MuJoCo 3.1.6",
+  "source_license": "BSD-3-Clause"
+}

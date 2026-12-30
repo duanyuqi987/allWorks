@@ -1,0 +1,39 @@
+{
+  "week": "W37",
+  "project": "P066",
+  "commit": "5069018864d5f07dd862dce5deceed63de5523da",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "local_service",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 StateGraph 的 interrupt/resume 在本地运行，两个线程检查点隔离；上游 24 项和课程 2 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W37/P066/checkout.json"
+    ],
+    "environment": [
+      "runs/W37/P066/20261229T101651Z-env.yaxzDy/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W37/P066/source.md"
+    ],
+    "official": [
+      "runs/W37/P066/20261229T102111Z-official.UibZOe/exit-code.txt",
+      "runs/W37/P066/20261229T102111Z-official.UibZOe/argv.sh",
+      "runs/W37/P066/20261229T102111Z-official.UibZOe/stdout.log",
+      "runs/W37/P066/20261229T102111Z-official.UibZOe/stderr.log"
+    ],
+    "upstream_tests": [
+      "runs/W37/P066/20261229T102245Z-upstream-test.Ttpbk0/exit-code.txt",
+      "runs/W37/P066/20261229T102245Z-upstream-test.Ttpbk0/argv.sh"
+    ],
+    "automation": [
+      "runs/W37/P066/20261229T102112Z-contract.ruG6RM/exit-code.txt",
+      "runs/W37/P066/20261229T102112Z-contract.ruG6RM/argv.sh"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "week": "W42",
+  "project": "P078",
+  "commit": "5ef2e6f9e0c6c75802906b54dc4941282f53a3ef",
+  "upstream": "https://github.com/browserbase/stagehand.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "environment": "envs/P078/source",
+  "mode": "cpu",
+  "runtime": "Node.js 24.15.0, pnpm 11.25.0, Vitest 4.1.12, Stagehand TS 4.5.0, Chrome for Testing 161.0.8219.4",
+  "dependency_manifest": "envs/P078/source/pnpm-lock.yaml",
+  "pnpm_lock_sha256": "134c2fdde39a5732dac1200cd377efe7fb20f7a5a15c7da5f97334cd2e29e0b9",
+  "build_manifest": "runs/W42/P078/20261230T023901Z-build.KBW9QI/stdout.log",
+  "browser_manifest": "runs/W42/P078/20261230T024631Z-env.cAITc9/stdout.log",
+  "fixture_sha256": "9f3b5bce8815346b8f9370ffb758ce8a73b4b638cf05a63bd557b771e80738a8"
+}

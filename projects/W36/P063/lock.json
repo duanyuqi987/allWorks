@@ -1,0 +1,19 @@
+{
+  "week": "W36",
+  "project": "P063",
+  "commit": "b36689b4ca0001ddd77228e2247d77a47800eed3",
+  "source_ref": "refs/heads/main",
+  "upstream": "https://github.com/huggingface/speech-to-speech.git",
+  "mode": "local_service",
+  "environment": "envs/P063/b36689b4ca0001ddd77228e2247d77a47800eed3",
+  "environment_evidence": "runs/W36/P063/20261230T025407Z-env.YqGzFz/pip-freeze.txt",
+  "official_runtime": "Ubuntu 22.04.5, Python 3.12.13, Python torch/torchaudio 2.8.0+cpu, CTranslate2 4.9.5, Kokoro 0.9.4",
+  "source_license": "Apache-2.0",
+  "silero_commit": "7e30209a3e901f9842f81b225f3e93d8199902b1",
+  "kokoro_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "nltk_data_commit": "550b6625bcef1f2abff2ff770a5a0d272c9c6b2a",
+  "torch_wheel_sha256": "cb9a8ba8137ab24e36bf1742cb79a1294bd374db570f09fc15a5e1318160db4e",
+  "wheels": "runs/W36/P063/20261230T025403Z-fetch.AehHpB/wheels.json",
+  "inputs_sha256": "runs/W36/P063/20261230T025226Z-fetch.E4PEbP/inputs.sha256",
+  "arithmetic_prompt_wav_sha256": "8c9955a1ac03c872d9063e1aa3802c1f91e39664a35f387976da5a36bc7b3f49"
+}

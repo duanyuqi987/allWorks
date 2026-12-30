@@ -1,0 +1,14 @@
+{
+  "week": "W12",
+  "project": "P046",
+  "url": "https://github.com/introlab/rtabmap.git",
+  "course_path": "weeks/W12/P046_rtabmap",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "d9af94e189bb6b66ace541aed1c9898f058a6cf1",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\nd9af94e189bb6b66ace541aed1c9898f058a6cf1\tHEAD",
+  "run": "runs/W12/P046/20261229T095400Z-fetch.XLQnlk",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:54:36+08:00"
+}

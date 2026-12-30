@@ -1,0 +1,12 @@
+{
+  "week": "W33",
+  "project": "P059",
+  "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "upstream": "https://github.com/hexgrad/kokoro.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Python 3.10，PyTorch 2.7.1+cpu，Kokoro-82M v1.0",
+  "environment_evidence": "runs/W33/P059/20261230T014928Z-env.kD71pq/pip-freeze.txt",
+  "checked_at": "2026-12-30T09:57:17+08:00"
+}

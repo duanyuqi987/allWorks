@@ -1,0 +1,14 @@
+{
+  "week": "W37",
+  "project": "P067",
+  "url": "https://github.com/github/spec-kit.git",
+  "course_path": "weeks/W37/P067_spec-kit",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "571736d35db0f0611f2faf90bc0703f2eb632670",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\n571736d35db0f0611f2faf90bc0703f2eb632670\tHEAD",
+  "run": "runs/W37/P067/20261229T101524Z-fetch.zaktDI",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:15:29+08:00"
+}

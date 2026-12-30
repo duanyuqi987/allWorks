@@ -1,0 +1,39 @@
+# allWorks 月度问题台账
+
+## 2026-12-29
+
+| 时间 | 问题/现象 | 原因/判断 | 解决方法 | 技术手段/涉及文件 | 验证结果 | 状态/后续 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17:45:41 | 课程手册的预设工作站与实际环境不同，GPU 无法运行 | 已确认 Ubuntu 22.04.5、PCI 对应 RTX 5080、当前内核没有 NVIDIA 驱动模块 | 按实际解释器和依赖版本推进 CPU 与仿真案例，保留 CUDA 专用项目条件 | [预检](../reports/preflight.md) | nvidia-smi 退出 9，CPU 路线通过实际案例验证 | GPU 案例待驱动与授权后复验 |
+| 17:46:05 | OpenCV 虚拟环境的 pip 检查报告了 ROS 包依赖异常 | 已确认宿主 Python 路径传入了 ROS 模块 | 在课程运行器内清除继承的 Python 路径，ROS 课程单独加载 Humble | [运行记录器](../tools/run-check.sh) | 独立环境 pip check 通过 | 已解决 |
+| 17:47:34 | OpenCV 默认棋盘角点规格导致无有效帧 | 已确认 bundled 样本实测匹配 9×6，4×6 没检出角点 | 给原版 main 传实际角点尺寸和展开的样本清单 | [失败日志](../runs/W05/P033/20261229T094734Z-official.NxjKGc/stderr.log) · [复现说明](../projects/W05/P033/reproduction.md) | 13 帧，RMS 0.196235113 px，独立复跑一致 | 已解决 |
+| 17:58:00 | Depth Pro 权重下载连接两次中断 | 已确认官方服务器支持范围请求，连接中止后已有文件前缀不完整 | 从有效前缀递进下载，逐段核对响应范围后合并 | [续传脚本](../projects/W08/P038/fetch_checkpoint.py) | 最终文件 1,904,446,787 字节，摘要记录，CPU 官方案例通过 | 已解决 |
+| 18:08:00 | MuJoCo Playground 原锁文件不满足两条包自身的版本约束 | 已确认原锁引入 mujoco-warp 4.1.0，声明需要至少 4.2.0 | 在独立环境用官方 4.2.0 发行包修正解析结果 | [初次记录](../runs/W13/P018/20261229T100600Z-env.lDny7K/stderr.log) · [修正结果](../runs/W13/P018/20261229T100859Z-env.fEQQEM/stderr.log) | 依赖检查通过，官方 CPU SO101PickCube 短滚动通过 | 已解决 |
+| 18:10:04 | Unitree 官方回环发布者出现 free(): invalid pointer | 已确认 ddsc 来自宿主 ROS，ddscxx 来自 SDK 附件 | 在本次实验进程内清除 ROS 动态库路径并使用 SDK 自带的一组 DDS 库 | [失败](../runs/W20/P032/20261229T101004Z-official.SaBF1y/publisher-present/publisher.log) · [隔离入口](../projects/W20/P032/verify.sh) | 两次各收到 5 条消息，无发布者时收到零条 | 已解决 |
+| 18:12:02 | RTAB-Map 配置和测试二进制链接先后失败 | 已确认 C++ 标准未传入，后续 CMake 选用了 Conda GTest 引入不兼容的依赖库 | 明确 C++17 与系统 GTest 目录 | [首次构建](../runs/W12/P046/20261229T101109Z-build.bBSWQj/stderr.log) · [最终构建](../runs/W12/P046/20261229T101711Z-build.vQVNO9/exit-code.txt) | 官方公开数据库重放成功，上游 91 项通过 | 可选 g2o 相关 6 项跳过 |
+| 18:18:00 | Piper 中文语音启动时缺少 unicode_rbnf，添加中文依赖后继承的 SOCKS 设置仍导致下载失败 | 已确认中文前端使用独立依赖，HTTP 客户端缺少 SOCKS 支持 | 安装官方 zh extra 及 socksio，把语言资源缓存定向到课程目录 | [首轮错误](../runs/W33/P058/20261229T101800Z-official.5cx4Uk/stderr.log) · [再试错误](../runs/W33/P058/20261229T102149Z-official.7jnKxN/stderr.log) | 中文 WAV 22050 Hz、4.296 s，上游 9 项通过 | 已解决 |
+| 18:26:58 | W48 留出样本的视觉分数未进入状态机 | 已确认 P035 每个单掩膜的分数序列化为单元素数组 | 在输入适配器内校验并展开为标量 | [最初失败](../runs/W48/20261229T102658Z-holdout.zBPFx2/stderr.log) · [修复复跑](../runs/W48/20261229T102753Z-holdout.0tuGTp/stderr.log) | 独立进程恢复及进程超时 2 项通过 | 已解决 |
+| 18:28:17 | Chroma 默认分支所声明的 1.6.0 未能从 PyPI 安装 | 已确认公开 PyPI 当时无该版本 | 从同一上游固定稳定标签 1.5.9 并保留初始源码快照 | [失败日志](../runs/W40/P085/20261229T102817Z-env.Ydbsfk/stderr.log) · [稳定版复现](../projects/W40/P085/reproduction.md) | 本地存储重开、筛选及空检索通过，上游类型测试 2 项通过 | 已解决 |
+| 18:35:59 | 早期 Chroma 日志的通用提交字段指向初始快照 | 已确认案例使用稳定版 wheel 和源码，但记录器读取默认 checkout 路径 | 记录器读取当前锁定路径，重跑环境检查、案例、上游测试与课程断言 | [记录器](../tools/run-check.sh) · [复跑提交](../runs/W40/P085/20261229T103600Z-official.Rqo6Si/commit.txt) | 四次复跑均退出 0，日志提交与稳定标签一致 | 已解决 |
+
+## 2026-12-30
+
+| 时间 | 问题/现象 | 原因/判断 | 解决方法 | 技术手段/涉及文件 | 验证结果 | 状态/后续 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 09:36:16 | RTX 5080 被识别，CUDA 探针失败 | 已确认运行内核缺少 NVIDIA 模块。遗留 580.119.02 用户态来自 NVIDIA 安装器，当前会话禁止 sudo 提权 | 用宿主建议的开源驱动替代组合做只读依赖模拟 | [驱动排查](../reports/nvidia-driver-20261230.md) | 固定内核预编译包依赖冲突。DKMS 组合模拟通过 | 待管理员执行和重新实测 |
+| 09:38:40 | sherpa-onnx 的 8 kHz 样本严格词匹配失败 | 已确认重采样生效，识别只替换了一个专有名词 | 16 kHz 样本仍走全等断言。8 kHz 对照单独记录 WER 和差异 | [复现记录](../projects/W31/P054/reproduction.md) | 16 kHz WER 0%，8 kHz WER 9.09% | 已记录 |
+| 09:43:00 | Pipecat 测试工具未返回自动注入的 EndFrame | 已确认 run_test 默认过滤自动结束帧 | 使用显式注入并按返回顺序断言 | [边界脚本](../projects/W35/P062/frame_contract.py) | 文本顺序和 EndFrame 均符合预期 | 已解决 |
+| 09:50:06 | Kokoro 可选 STFT 上游波形重建两项失败 | 已确认实现缺少单侧频谱镜像系数、窗能量归一和指定长度的裁剪 | 在隔离副本补齐计算并保存补丁 | [原始失败](../runs/W33/P059/20261230T015006Z-upstream-test.FDfuLb/stdout.log) · [隔离补丁](../projects/W33/P059/custom-stft-compat.patch) | 使用补丁后原文件的 4 个测试通过。默认 TTS 实测 24000 Hz 单声道 | 隔离复跑通过 |
+| 09:53:14 | Moshi Mimi 原版示例把设备字符串送进模型配置 | 已确认例程与当前加载函数签名不同 | 课程调用适配为 device 关键字，并用本地合成语音 | [复现记录](../projects/W35/P061/reproduction.md) | 流式和批量输出均为 105600 个 24 kHz 样本 | 已解决 |
+| 09:59:01 | Qdrant 二进制归档按字节拼接后 SHA-256 不符 | 已确认文件长度正确，完整校验失败 | 保留失败产物。切换至官方 OCI 镜像摘要并核验版本 | [失败日志](../runs/W40/P086/20261230T015901Z-env.g7KiXS/stderr.log) | 校验失败的归档未进入运行环境 | 待 OCI 环境复验 |
+| 10:02:17 | Temporal 开发实例启动后客户端就绪探针超时 | 已确认短超时和 SQLite 初始化共同影响时序 | 调整为官方内存开发实例，使用当前 CLI 支持的 -o json | [工作流日志](../runs/W45/P092/20261230T021012Z-official.QqmI4w/stdout.log) | 正常 1 次、瞬时失败重试 2 次、明确拒绝失败，独立复跑通过 | 开发实例通过。持久数据库案例待扩展 |
+| 10:09:10 | Guardrails 无上下文对象无法启动检查 | 已确认执行器要求上下文提供属性访问 | 为无外部依赖的关键词规则传入空上下文对象 | [运行脚本](../projects/W44/P091/keyword_case.py) | 两轮均允许清洁输入且阻断配置词 | 已解决 |
+| 10:16:14 | Mobile MCP 枚举时无法创建本机 Unix socket | 已确认项目绝对路径超过 socket 允许长度 | 给设备 CLI 使用本次运行专用的短临时路径，并保存退出证据 | [修复入口](../projects/W43/P080/verify.sh) | 两次 MCP 设备枚举返回空数组，上游 3 项通过 | 设备发现通过，应用动作等待模拟器 |
+| 10:26:56 | Qdrant REST 查询首轮读超时，上游脚本空请求头参数报错 | 已确认建集合单次耗时 23.53 秒，上游空头部数组展开异常 | 使用官方镜像同版二进制，限制分段及线程并提高时限；上游脚本使用普通课程头部 | [Qdrant 复现](../projects/W40/P086/reproduction.md) | 排序 [1,2]、筛选 [2]、错误向量维度 HTTP 400，上游脚本通过 | 已解决 |
+| 10:32:05 | Fish Speech 依赖编译找不到 portaudio.h | 已确认基础工作站仅有运行库，独立构建需要开发头文件 | 将 Ubuntu 包解到项目缓存，给独立构建显式指定头和链接路径 | [Fish Speech 复现](../projects/W34/P060/reproduction.md) | 官方 codec 生成 190464 帧，独立解码逐样本一致，12 项上游通过 | 已解决 |
+| 10:42:05 | Playwright MCP 已生成快照，但首次测试夹具未按时退出 | 已确认浏览器快照由工具写入文件，PID 命名空间里的临时 HTTP 进程仍存活 | 验证真实快照文件，按 PID 清理独立 HTTP 夹具并保留回环隔离 | [Playwright MCP 复现](../projects/W42/P077/reproduction.md) | 正向与 404 页面快照通过，2 项上游通过 | 已解决 |
+| 10:44:20 | Graphiti 写入可用，测试误迭代整个 SearchResults，且退出时索引任务仍运行 | 已确认关系存于 edges，分组驱动启动索引任务 | 校验 edges，写入明确事实时间并等待后台索引结束 | [Graphiti 复现](../projects/W41/P082/reproduction.md) | 指定分组 1 条、未知分组 0 条，复跑标准错误为空 | 已解决 |
+| 10:46:49 | 重查 GPU 探针依然退出 9 | 已确认会话仍为 NoNewPrivs=1，当前内核未加载 NVIDIA 驱动 | 用户确认先继续 CPU 和仿真，驱动恢复后再触发 GPU 实测 | [驱动复查](../reports/nvidia-driver-20261230.md) · [五项目入口](../reports/gpu-prerequisites.md) | 五个项目的复现记录均有当前驱动阻塞说明 | 待工作站驱动恢复 |
+| 10:48:19 | Crawl4AI 的极简合成页面被内容检测器标记为无有效内容 | 已确认页面仅 18 个可见字符，运行库按小页面阈值拦截 | 给本轮同一个回环页面补上有用的标题和说明，保持现有检测逻辑 | [首次记录](../runs/W39/P071/20261230T024819Z-contract.GRny4y/stderr.log) · [复跑](../projects/W39/P071/reproduction.md) | JavaScript 记录 1 条，缺页 HTTP 404，11 项上游通过 | 已解决 |
+| 10:53:46 | Cognee 离线代码图连接时缺 Ladybug JSON 扩展 | 已确认 Linux 轮包尝试从官方服务安装当前版本扩展 | 下载该版本平台二进制并放到隔离安装的上游预置目录 | [组件复现](../projects/W41/P083/reproduction.md) | 查询到两个指定函数，导出 Mermaid，24 项上游通过 | 已解决 |
+| 10:56:27 | Coolify 数据迁移完成但 Reverb 端口未就绪 | 已确认初始化阶段缺安装器应创建的 SSH 密钥文件，应用未完成标准引导 | 独立容器卷生成无外部授权的夹具密钥，并同时等待 HTTP 与 Reverb | [本机服务日志](../runs/W46/P094/20261230T025817Z-official.Yr7jA3/metrics.json) | 实际迁移 535 项，HTTP 200，二次实例受保护接口返回 401 | 本地应用入口通过 |

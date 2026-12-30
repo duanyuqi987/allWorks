@@ -1,0 +1,14 @@
+{
+  "week": "W41",
+  "project": "P082",
+  "url": "https://github.com/getzep/graphiti.git",
+  "course_path": "weeks/W41/P082_graphiti",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "c346d22d73bc821517a840f84d72c9a451fe1fc3",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nc346d22d73bc821517a840f84d72c9a451fe1fc3\tHEAD",
+  "run": "runs/W41/P082/20261229T101921Z-fetch.a50Tjk",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:19:25+08:00"
+}

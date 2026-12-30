@@ -1,0 +1,12 @@
+{
+  "week": "W42",
+  "project": "P077",
+  "commit": "75f4181ec2bb2517c8483f28540f4d7805a589e8",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "upstream": "https://github.com/microsoft/playwright-mcp.git",
+  "source_ref": "refs/heads/main",
+  "runtime": "Node.js 24，锁定 Playwright MCP 源码，Chromium Headless Shell 1260",
+  "environment_evidence": "runs/W42/P077/20261230T021117Z-env.w7kKL0/stdout.log",
+  "checked_at": "2026-12-30T10:51:08+08:00"
+}

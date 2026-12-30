@@ -1,0 +1,14 @@
+{
+  "week": "W35",
+  "project": "P075",
+  "url": "https://github.com/livekit/agents.git",
+  "course_path": "weeks/W35/P075_agents",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "d4f413da12265c0e65b8df4a88284594afc8841f",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nd4f413da12265c0e65b8df4a88284594afc8841f\tHEAD",
+  "run": "runs/W35/P075/20261229T101436Z-fetch.CFvlLI",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:14:40+08:00"
+}

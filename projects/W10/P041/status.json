@@ -1,0 +1,39 @@
+{
+  "week": "W10",
+  "project": "P041",
+  "commit": "f5209afc300cec36239a7ac992263f36847bbba0",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "official_mode": "cpu",
+  "automation": "passed",
+  "upstream_tests": "not_applicable",
+  "summary": "官方 Chateau 图像对得到 1009 对匹配，RANSAC 验证 966 个内点。独立复跑匹配档案逐字节一致，课程未知距离测试通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W10/P041/checkout.json"
+    ],
+    "environment": [
+      "runs/W10/P041/20261230T013424Z-env.uUm3k8/exit-code.txt",
+      "runs/W10/P041/20261230T013424Z-env.uUm3k8/pip-freeze.txt"
+    ],
+    "analysis": [
+      "projects/W10/P041/source.md"
+    ],
+    "upstream_tests": [
+      "projects/W10/P041/source.md"
+    ],
+    "official": [
+      "runs/W10/P041/20261230T021057Z-official.F0gV55/exit-code.txt",
+      "runs/W10/P041/20261230T021057Z-official.F0gV55/metrics.json",
+      "runs/W10/P041/20261230T021057Z-official.F0gV55/inputs.sha256"
+    ],
+    "automation": [
+      "runs/W10/P041/20261230T021130Z-contract.HZ6MqD/exit-code.txt",
+      "runs/W10/P041/20261230T021130Z-contract.HZ6MqD/metrics.json",
+      "runs/W10/P041/20261230T021130Z-contract.HZ6MqD/stdout.log"
+    ]
+  }
+}

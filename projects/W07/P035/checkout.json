@@ -1,0 +1,14 @@
+{
+  "week": "W07",
+  "project": "P035",
+  "url": "https://github.com/IDEA-Research/Grounded-SAM-2.git",
+  "course_path": "weeks/W07/P035_grounded-sam-2",
+  "status": "passed",
+  "ref": "refs/heads/main",
+  "commit": "b7a9c29f196edff0eb54dbe14588d7ae5e3dde28",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/main\tHEAD\nb7a9c29f196edff0eb54dbe14588d7ae5e3dde28\tHEAD",
+  "run": "runs/W07/P035/20261229T095123Z-fetch.99f7aU",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:51:41+08:00"
+}

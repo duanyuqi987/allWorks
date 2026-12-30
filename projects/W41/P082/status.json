@@ -1,0 +1,42 @@
+{
+  "week": "W41",
+  "project": "P082",
+  "commit": "c346d22d73bc821517a840f84d72c9a451fe1fc3",
+  "official_mode": "local_service",
+  "summary": "真实 FalkorDB 显式三元组写入和分组检索，当前 1 条、未知分组 0 条。37 测试通过、9 跳过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W41/P082/checkout.json"
+    ],
+    "analysis": [
+      "projects/W41/P082/source.md"
+    ],
+    "environment": [
+      "runs/W41/P082/20261230T021012Z-env.l6mZNd/exit-code.txt",
+      "runs/W41/P082/20261230T021012Z-env.l6mZNd/argv.sh",
+      "runs/W41/P082/20261230T021012Z-env.l6mZNd/python.txt"
+    ],
+    "official": [
+      "runs/W41/P082/20261230T024817Z-official.z4dkyO/exit-code.txt",
+      "runs/W41/P082/20261230T024817Z-official.z4dkyO/argv.sh",
+      "runs/W41/P082/20261230T024817Z-official.z4dkyO/metrics.json"
+    ],
+    "upstream_tests": [
+      "runs/W41/P082/20261230T024016Z-upstream-test.yyfUfR/exit-code.txt",
+      "runs/W41/P082/20261230T024016Z-upstream-test.yyfUfR/argv.sh",
+      "runs/W41/P082/20261230T024016Z-upstream-test.yyfUfR/stdout.log"
+    ],
+    "automation": [
+      "runs/W41/P082/20261230T024819Z-contract.RkfNXl/exit-code.txt",
+      "runs/W41/P082/20261230T024819Z-contract.RkfNXl/argv.sh",
+      "runs/W41/P082/20261230T024819Z-contract.RkfNXl/metrics.json"
+    ]
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

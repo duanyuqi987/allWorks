@@ -1,0 +1,29 @@
+{
+  "week": "W09",
+  "project": "P042",
+  "commit": "a1b694b83e633c2cb6115b9063d940a687759392",
+  "official_mode": null,
+  "checkout": "passed",
+  "environment": "pending",
+  "analysis": "passed",
+  "official": "blocked",
+  "automation": "pending",
+  "upstream_tests": "pending",
+  "blockers": [
+    "官方 RGB-D 位姿入口在初始化阶段使用 CUDA。工作站驱动探针退出 9。",
+    "识别到 RTX 5080（PCI 10de:2c02）。活动内核 6.8.0-149-generic 未绑定 NVIDIA 模块，nvidia-smi 退出 9。NoNewPrivs=1 阻止本会话提权，驱动尚未安装。"
+  ],
+  "evidence": {
+    "checkout": [
+      "projects/W09/P042/checkout.json"
+    ],
+    "official": [
+      "projects/W09/P042/reproduction.md",
+      "reports/nvidia-driver-20261230.md",
+      "reports/gpu-prerequisites.md"
+    ],
+    "analysis": [
+      "projects/W09/P042/source.md"
+    ]
+  }
+}

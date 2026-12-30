@@ -1,0 +1,14 @@
+{
+  "week": "W15",
+  "project": "P022",
+  "commit": "ae46e201c85a2b17e7f2cea59a441dae7ea88a8f",
+  "upstream": "https://github.com/roboterax/humanoid-gym.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "simulator",
+  "environment": "envs/P022/sim2sim-cpu",
+  "environment_evidence": "runs/W15/P022/20261230T013817Z-env.V8Lzco/pip-freeze.txt",
+  "inputs_sha256": "runs/W15/P022/20261230T013929Z-official.I0afoA/inputs.sha256",
+  "official_runtime": "Python 3.10 + PyTorch 2.3.1+cpu + MuJoCo 2.3.6 + NumPy 1.23.5",
+  "source_license": "BSD-3-Clause"
+}

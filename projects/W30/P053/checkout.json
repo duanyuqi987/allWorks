@@ -1,0 +1,14 @@
+{
+  "week": "W30",
+  "project": "P053",
+  "url": "https://github.com/SYSTRAN/faster-whisper.git",
+  "course_path": "weeks/W30/P053_faster-whisper",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "619594221564e7928c830db85773aa407a047dcc",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n619594221564e7928c830db85773aa407a047dcc\tHEAD",
+  "run": "runs/W30/P053/20261229T101318Z-fetch.Z8wlCH",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:13:24+08:00"
+}

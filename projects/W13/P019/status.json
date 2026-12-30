@@ -1,0 +1,36 @@
+{
+  "week": "W13",
+  "project": "P019",
+  "commit": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+  "official_mode": "simulator",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "官方 G1 场景双跑，29 轴、35 个网格，100 步推进 0.2 秒；上游 12 项和课程 2 项通过。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W13/P019/checkout.json"
+    ],
+    "environment": [
+      "runs/W13/P019/20261229T095915Z-env.ixuKn7/pip-freeze.txt",
+      "runs/W13/P019/20261229T095915Z-env.ixuKn7/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W13/P019/source.md"
+    ],
+    "official": [
+      "runs/W13/P019/20261229T100142Z-official.JPrG4b/stdout.log",
+      "runs/W13/P019/20261229T100142Z-official.JPrG4b/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "runs/W13/P019/20261229T100143Z-upstream-test.BqAkOJ/stdout.log"
+    ],
+    "automation": [
+      "runs/W13/P019/20261229T100152Z-contract.HSqmXS/stderr.log"
+    ]
+  }
+}

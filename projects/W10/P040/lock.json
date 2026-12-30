@@ -1,0 +1,15 @@
+{
+  "week": "W10",
+  "project": "P040",
+  "commit": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+  "upstream": "https://github.com/facebookresearch/vggt.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "environment": "envs/P040/a288dd0f14786c93483e45524328726ab7b1b4ce",
+  "runtime": "PyTorch 2.7.1+cpu，torchvision 0.22.1+cpu",
+  "environment_evidence": "runs/W10/P040/20261230T013209Z-env.uGLEr7",
+  "weights_ref": "facebook/VGGT-1B@860abec7937da0a4c03c41d3c269c366e82abdf9",
+  "weights_sha256": "f164acf60724910d8fe1578bb499d800850c7bb0948db7555c413f9fbe60467e",
+  "official_input_hashes": "runs/W10/P040/20261230T022721Z-official.bZUkyd/inputs.sha256",
+  "weights_download": "runs/W10/P040/20261230T022609Z-env.Ifx8fs/assets.sha256"
+}

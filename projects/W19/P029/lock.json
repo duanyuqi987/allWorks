@@ -1,0 +1,17 @@
+{
+  "week": "W19",
+  "project": "P029",
+  "commit": "8088f6cfb42a8f307dc614735197796a86ce8490",
+  "upstream": "https://github.com/NVlabs/HOVER.git",
+  "source_ref": "refs/heads/main",
+  "mode": "simulator",
+  "environment": "envs/P029/sim2sim-cpu",
+  "environment_evidence": "runs/W19/P029/20261230T022810Z-env.h0fyT9/pip-freeze.txt",
+  "official_runtime": "Ubuntu 22.04.5, Python 3.10.12, PyTorch 2.3.1+cpu, MuJoCo 3.1.6",
+  "source_license": "Apache-2.0",
+  "phc_commit": "0f2dc40fad167236e73bbf5ecce0c0bc8830bd03",
+  "smplsim_commit": "dd65a86023f3391cb7eb4e80b98d2da7eae84121",
+  "default_motion_result": "runs/W19/P029/20261230T022814Z-official.XhhzWI/stderr.log",
+  "dependency_patch_sha256": "runs/W19/P029/20261230T022715Z-fetch.oDWrtT/vendor-patch.sha256",
+  "neutral_fixture_sha256": "9e264d02f8b011f013546eaa4745fd4ba3fde91855a148d7332af10c37af309b"
+}

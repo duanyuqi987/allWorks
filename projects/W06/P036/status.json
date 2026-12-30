@@ -1,0 +1,36 @@
+{
+  "week": "W06",
+  "project": "P036",
+  "commit": "856dde20aee659246248e20734ef9ba5214f5e44",
+  "official_mode": "cpu",
+  "checkout": "passed",
+  "environment": "passed",
+  "analysis": "passed",
+  "official": "passed",
+  "upstream_tests": "not_applicable",
+  "automation": "passed",
+  "summary": "CPU 官方图像复跑两次均得到 cat(0.82) 与 dog(0.56)。高阈值输出为空，课程断言 3 项。",
+  "blockers": [],
+  "evidence": {
+    "checkout": [
+      "projects/W06/P036/checkout.json"
+    ],
+    "environment": [
+      "runs/W06/P036/20261229T095237Z-env.JGK7bC/pip-freeze.txt",
+      "runs/W06/P036/20261229T095237Z-env.JGK7bC/exit-code.txt"
+    ],
+    "analysis": [
+      "projects/W06/P036/source.md"
+    ],
+    "official": [
+      "runs/W06/P036/20261229T100003Z-official.r6ouFE/stdout.log",
+      "runs/W06/P036/20261229T100003Z-official.r6ouFE/inputs.sha256"
+    ],
+    "upstream_tests": [
+      "projects/W06/P036/source.md"
+    ],
+    "automation": [
+      "runs/W06/P036/20261229T100017Z-contract.ykNQ3v/stderr.log"
+    ]
+  }
+}

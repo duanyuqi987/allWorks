@@ -1,0 +1,13 @@
+{
+  "week": "W39",
+  "project": "P072",
+  "commit": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+  "upstream": "https://github.com/microsoft/markitdown.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "environment": "envs/P072/3ad018d01cdd2227f8e0942c18b199df547503b5",
+  "environment_evidence": "runs/W39/P072/20261229T102149Z-env.2s59M1",
+  "dependency_manifest": "runs/W39/P072/20261229T102149Z-env.2s59M1/pip-freeze.txt",
+  "inputs_sha256": "runs/W39/P072/20261229T102245Z-official.SHn0cV/inputs.sha256"
+}

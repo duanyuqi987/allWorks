@@ -1,0 +1,82 @@
+--- a/kokoro/custom_stft.py
++++ b/kokoro/custom_stft.py
+@@ -74,21 +74,17 @@
+         )
+ 
+         # Precompute inverse DFT
+-        # Real iFFT formula => scale = 1/n_fft, doubling for bins 1..freq_bins-2 if n_fft even, etc.
+-        # For simplicity, we won't do the "DC/nyquist not doubled" approach here. 
+-        # If you want perfect real iSTFT, you can add that logic. 
+-        # This version just yields good approximate reconstruction with Hann + typical overlap.
++        # The missing negative frequencies contribute a second copy of the
++        # interior bins. DC and the even-length Nyquist bin have no mirror.
+         inv_scale = 1.0 / self.n_fft
+-        n = np.arange(self.n_fft)
+-        angle_t = 2 * np.pi * np.outer(n, k) / self.n_fft  # shape (n_fft, freq_bins)
+-        idft_cos = np.cos(angle_t).T  # => (freq_bins, n_fft)
+-        idft_sin = np.sin(angle_t).T  # => (freq_bins, n_fft)
+-
+-        # Multiply by window again for typical overlap-add
+-        # We also incorporate the scale factor 1/n_fft
+-        inv_window = window_tensor.numpy() * inv_scale
+-        backward_real = idft_cos * inv_window  # (freq_bins, n_fft)
+-        backward_imag = idft_sin * inv_window
++        mirror = np.full(self.freq_bins, 2.0)
++        mirror[0] = 1.0
++        if self.n_fft % 2 == 0:
++            mirror[-1] = 1.0
++        angle_t = 2 * np.pi * np.outer(n, k) / self.n_fft
++        inverse_window = window_tensor.numpy() * inv_scale
++        backward_real = np.cos(angle_t).T * mirror[:, None] * inverse_window
++        backward_imag = np.sin(angle_t).T * mirror[:, None] * inverse_window
+ 
+         # We'll implement iSTFT as real+imag conv_transpose with stride=hop.
+         self.register_buffer(
+@@ -148,15 +144,6 @@
+         real_part = magnitude * torch.cos(phase)
+         imag_part = magnitude * torch.sin(phase)
+ 
+-        # conv_transpose wants shape (B, freq_bins, frames). We'll treat "frames" as time dimension
+-        # so we do (B, freq_bins, frames) => (B, freq_bins, frames)
+-        # But PyTorch conv_transpose1d expects (B, in_channels, input_length)
+-        real_part = real_part  # (B, freq_bins, frames)
+-        imag_part = imag_part
+-
+-        # real iSTFT => convolve with "backward_real", "backward_imag", and sum
+-        # We'll do 2 conv_transpose calls, each giving (B, 1, time),
+-        # then add them => (B, 1, time).
+         real_rec = F.conv_transpose1d(
+             real_part,
+             self.weight_backward_real,  # shape (freq_bins, 1, filter_length)
+@@ -171,21 +158,18 @@
+             stride=self.hop_length,
+             padding=0,
+         )
+-        # sum => (B, 1, time)
+-        waveform = real_rec - imag_rec  # typical real iFFT has minus for imaginary part
++        waveform = real_rec - imag_rec
++        window_power = self.window.square().reshape(1, 1, self.n_fft)
++        frame_weights = torch.ones_like(real_part[:, :1])
++        envelope = F.conv_transpose1d(frame_weights, window_power, stride=self.hop_length)
++        waveform = waveform / envelope.clamp_min(1e-11)
+ 
+-        # If we used "center=True" in forward, we should remove pad
+-        if self.center:
+-            pad_len = self.n_fft // 2
+-            # Because of transposed convolution, total length might have extra samples
+-            # We remove `pad_len` from start & end if possible
+-            waveform = waveform[..., pad_len:-pad_len]
++        start = self.n_fft // 2 if self.center else 0
++        if length is not None:
++            waveform = waveform[..., start : start + length]
++        elif start:
++            waveform = waveform[..., start:-start]
+ 
+-        # If a specific length is desired, clamp
+-        if length is not None:
+-            waveform = waveform[..., :length]
+-
+-        # shape => (B, T)
+         return waveform
+ 
+     def forward(self, x: torch.Tensor):

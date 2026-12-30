@@ -1,0 +1,14 @@
+{
+  "week": "W09",
+  "project": "P039",
+  "url": "https://github.com/NVlabs/FoundationStereo.git",
+  "course_path": "weeks/W09/P039_foundationstereo",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "6e8806816b533e4d13ddbb95ffa907b797060a62",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\n6e8806816b533e4d13ddbb95ffa907b797060a62\tHEAD",
+  "run": "runs/W09/P039/20261229T095208Z-fetch.EyrdwC",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T17:52:11+08:00"
+}

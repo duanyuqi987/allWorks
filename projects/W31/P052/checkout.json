@@ -1,0 +1,14 @@
+{
+  "week": "W31",
+  "project": "P052",
+  "url": "https://github.com/ggml-org/whisper.cpp.git",
+  "course_path": "weeks/W31/P052_whisper_cpp",
+  "status": "passed",
+  "ref": "refs/heads/master",
+  "commit": "c331e9ca30b539cb5104150cabd654b6d6cd011c",
+  "selection": "默认分支源码快照，发行环境待按用例选定",
+  "remote_refs": "ref: refs/heads/master\tHEAD\nc331e9ca30b539cb5104150cabd654b6d6cd011c\tHEAD",
+  "run": "runs/W31/P052/20261229T101326Z-fetch.4chP9O",
+  "previous_errors": [],
+  "checked_at": "2026-12-29T18:13:30+08:00"
+}

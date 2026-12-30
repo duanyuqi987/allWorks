@@ -1,0 +1,8 @@
+{
+  "week": "W44",
+  "project": "P087",
+  "commit": "3b5bddd7d9c47439c782a8e32d32eaf6b977c5d4",
+  "source_ref": "refs/heads/main",
+  "runtime": "Ubuntu 22.04，Python 3.12，锁定 E2B SDK 与本机 HTTP 测试夹具",
+  "environment_evidence": "runs/W44/P087/20261230T021312Z-env.29b5T8/pip-freeze.txt"
+}

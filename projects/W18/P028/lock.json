@@ -1,0 +1,13 @@
+{
+  "week": "W18",
+  "project": "P028",
+  "commit": "750f1fa052641f0fde43669d50cb4e407dabe6c8",
+  "upstream": "https://github.com/LeCAR-Lab/human2humanoid.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu_contract_only",
+  "environment": "envs/P028/cpu-contract",
+  "environment_evidence": "runs/W18/P028/20261230T015908Z-env.92W3Lp/pip-freeze.txt",
+  "official_runtime": "Isaac Gym Preview 4 + Python 3.8 + OmniH2O Student",
+  "source_license": "CC-BY-NC-4.0"
+}

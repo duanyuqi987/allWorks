@@ -1,0 +1,15 @@
+{
+  "week": "W22",
+  "project": "P011",
+  "url": "https://github.com/mavlink/MAVSDK.git",
+  "course_path": "weeks/W22/P011_mavsdk",
+  "status": "passed",
+  "ref": "refs/tags/v4.7.0",
+  "commit": "f58565492ef8fe1e0080e1101d40f775919204d5",
+  "selection": "PyPI 4.7.0 原生 wheel 对应发行标签，保留初始快照",
+  "remote_refs": "f58565492ef8fe1e0080e1101d40f775919204d5\trefs/tags/v4.7.0",
+  "run": "runs/W22/P011/20261230T013759Z-fetch.260bUh",
+  "previous_errors": [],
+  "checked_at": "2026-12-30T09:40:11+08:00",
+  "repo_path": "upstream/W22/P011-v4.7.0"
+}

@@ -1,0 +1,12 @@
+{
+  "week": "W12",
+  "project": "P046",
+  "commit": "d9af94e189bb6b66ace541aed1c9898f058a6cf1",
+  "upstream": "https://github.com/introlab/rtabmap.git",
+  "source_ref": "refs/heads/master",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cpu",
+  "environment": "envs/P046/d9af94e189bb6b66ace541aed1c9898f058a6cf1",
+  "environment_evidence": "runs/W12/P046/20261229T101711Z-build.vQVNO9",
+  "inputs_sha256": "runs/W12/P046/20261229T101555Z-official.bASY1A/inputs.sha256"
+}

@@ -1,0 +1,43 @@
+{
+  "week": "W26",
+  "project": "P009",
+  "commit": "368f636e6de3c8b776d62b1ab5d96cd8d1164bd8",
+  "official_mode": "local_service",
+  "summary": "OpenHD portable ground 成功构建，UDP 回环和 3 项目标通过，未知参数被拒。",
+  "blockers": [],
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "checkout": "passed",
+  "evidence": {
+    "environment": [
+      "runs/W26/P009/20261230T015737Z-env.KuBylO/exit-code.txt",
+      "runs/W26/P009/20261230T015737Z-env.KuBylO/argv.sh",
+      "runs/W26/P009/20261230T015737Z-env.KuBylO/stdout.log",
+      "runs/W26/P009/20261230T015737Z-env.KuBylO/stderr.log"
+    ],
+    "official": [
+      "runs/W26/P009/20261230T015944Z-official.BMjhh5/exit-code.txt",
+      "runs/W26/P009/20261230T015944Z-official.BMjhh5/argv.sh",
+      "runs/W26/P009/20261230T015944Z-official.BMjhh5/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W26/P009/20261230T015944Z-upstream-test.ITEFNA/exit-code.txt",
+      "runs/W26/P009/20261230T015944Z-upstream-test.ITEFNA/argv.sh",
+      "runs/W26/P009/20261230T015944Z-upstream-test.ITEFNA/stdout.log"
+    ],
+    "automation": [
+      "runs/W26/P009/20261230T020100Z-contract.XsNAf0/exit-code.txt",
+      "runs/W26/P009/20261230T020100Z-contract.XsNAf0/argv.sh",
+      "runs/W26/P009/20261230T020100Z-contract.XsNAf0/stdout.log"
+    ],
+    "analysis": [
+      "projects/W26/P009/source.md"
+    ],
+    "checkout": [
+      "projects/W26/P009/checkout.json"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "week": "W36",
+  "project": "P064",
+  "commit": "2679150eefca398121e6d8685977dd139aee73b0",
+  "source_ref": "refs/heads/main",
+  "upstream": "https://github.com/pollen-robotics/reachy_mini_conversation_app.git",
+  "mode": "simulator",
+  "environment": "envs/P064/2679150eefca398121e6d8685977dd139aee73b0",
+  "environment_evidence": "runs/W36/P064/20261230T023425Z-env.7VpzQx/pip-freeze.txt",
+  "official_runtime": "Ubuntu 22.04.5, Python 3.12.13, uv 0.13.4, Reachy Mini SDK 1.12.0, MuJoCo 3.3.0 CPU",
+  "source_license": "Apache-2.0",
+  "uv_lock_sha256": "965f1d0c1e293ded0b949c8366a5e633a0c3a4b5c9c3f33dfc4b8ddc16036373",
+  "inputs_sha256": "runs/W36/P064/20261230T023711Z-fetch.qMYgSV/avatars.sha256",
+  "gi_headers_sha256": "runs/W36/P064/20261230T023425Z-env.7VpzQx/gi-headers.sha256"
+}

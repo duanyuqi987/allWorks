@@ -1,0 +1,12 @@
+{
+  "week": "W37",
+  "project": "P065",
+  "commit": "dd0cc4e44a210ef5e286f5f2c62f54ac909bc502",
+  "upstream": "https://github.com/openai/openai-agents-python.git",
+  "source_ref": "refs/heads/main",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "local_service",
+  "environment": "envs/P065/dd0cc4e44a210ef5e286f5f2c62f54ac909bc502",
+  "environment_evidence": "runs/W37/P065/20261229T102356Z-env.w9APIy",
+  "dependency_manifest": "runs/W37/P065/20261229T102356Z-env.w9APIy/pip-freeze.txt"
+}
