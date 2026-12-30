@@ -43,7 +43,7 @@ Robot {
     HingeJoint {
       jointParameters HingeJointParameters { axis 0 1 0 anchor 0 0.068 0 }
       device [
-        RotationalMotor { name "left motor" maxVelocity 8 }
+        RotationalMotor { name "left motor" maxVelocity 8 sound "" }
         PositionSensor { name "left encoder" }
       ]
       endPoint Solid {
@@ -53,16 +53,16 @@ Robot {
         children [
           Shape {
             appearance PBRAppearance { baseColor 0.12 0.12 0.12 metalness 0 }
-            geometry DEF WHEEL Cylinder { radius 0.032 height 0.018 }
+            geometry DEF LEFT_WHEEL Cylinder { radius 0.032 height 0.018 }
           }
         ]
-        boundingObject USE WHEEL
+        boundingObject USE LEFT_WHEEL
       }
     }
     HingeJoint {
       jointParameters HingeJointParameters { axis 0 1 0 anchor 0 -0.068 0 }
       device [
-        RotationalMotor { name "right motor" maxVelocity 8 }
+        RotationalMotor { name "right motor" maxVelocity 8 sound "" }
         PositionSensor { name "right encoder" }
       ]
       endPoint Solid {
@@ -72,10 +72,10 @@ Robot {
         children [
           Shape {
             appearance PBRAppearance { baseColor 0.12 0.12 0.12 metalness 0 }
-            geometry USE WHEEL
+            geometry DEF RIGHT_WHEEL Cylinder { radius 0.032 height 0.018 }
           }
         ]
-        boundingObject USE WHEEL
+        boundingObject USE RIGHT_WHEEL
       }
     }
   ]

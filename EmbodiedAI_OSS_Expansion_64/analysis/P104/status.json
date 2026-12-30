@@ -1,0 +1,57 @@
+{
+  "commit": "778ac9e2147ae4b9053db8489196f9d38cd5d9ad",
+  "checkout": "passed",
+  "checkout_mode": "sparse",
+  "checked_out_files": 160,
+  "tracked_files": 5520,
+  "analysis": "passed",
+  "summary": "Drake v1.51.1 固定发行源码稀疏检出，CPU 官方摆杆样例和六项上游测试通过。SDK 对照角度误差 6.31e-5 rad，AutoDiff 与解析梯度一致，OSQP 有界力矩解为 0.2 N·m。",
+  "blockers": [],
+  "runtime_release": {
+    "name": "drake",
+    "version": "1.51.1",
+    "source_ref": "refs/tags/v1.51.1",
+    "source_commit": "778ac9e2147ae4b9053db8489196f9d38cd5d9ad",
+    "wheel_sha256": "26dad57cad2bebe619c9f0a29e1c6aa59f1e15b98c462e5343bd4ee03e187ff9"
+  },
+  "evidence": {
+    "analysis": [
+      "analysis/P104/SOURCE_MAP.md",
+      "analysis/P104/source_scope.txt"
+    ],
+    "environment": [
+      "runs/W51/P104/20261230T063219Z-env.iY7OYI/exit-code.txt",
+      "runs/W51/P104/20261230T063219Z-env.iY7OYI/argv.sh",
+      "runs/W51/P104/20261230T063219Z-env.iY7OYI/stdout.log"
+    ],
+    "offline": [
+      "runs/W51/P104/20261230T063219Z-offline.iQsSPG/exit-code.txt",
+      "runs/W51/P104/20261230T063219Z-offline.iQsSPG/argv.sh",
+      "runs/W51/P104/20261230T063219Z-offline.iQsSPG/stdout.log"
+    ],
+    "official": [
+      "runs/W51/P104/20261230T063233Z-official.gW73Hi/exit-code.txt",
+      "runs/W51/P104/20261230T063233Z-official.gW73Hi/argv.sh",
+      "runs/W51/P104/20261230T063233Z-official.gW73Hi/stdout.log",
+      "runs/W51/P104/20261230T063233Z-official.gW73Hi/stderr.log",
+      "runs/W51/P104/20261230T063233Z-official.qTxGZW/exit-code.txt",
+      "runs/W51/P104/20261230T063233Z-official.qTxGZW/argv.sh",
+      "runs/W51/P104/20261230T063233Z-official.qTxGZW/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W51/P104/20261230T063233Z-upstream-test.l5MXCJ/exit-code.txt",
+      "runs/W51/P104/20261230T063233Z-upstream-test.l5MXCJ/argv.sh",
+      "runs/W51/P104/20261230T063233Z-upstream-test.l5MXCJ/stderr.log"
+    ],
+    "automation": [
+      "runs/W51/P104/20261230T063219Z-contract.wpRlYc/exit-code.txt",
+      "runs/W51/P104/20261230T063219Z-contract.wpRlYc/argv.sh",
+      "runs/W51/P104/20261230T063219Z-contract.wpRlYc/stderr.log"
+    ]
+  },
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
+}

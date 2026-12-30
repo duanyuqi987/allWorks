@@ -1,0 +1,51 @@
+{
+  "environment": "passed",
+  "offline": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "upstream_tests": "passed",
+  "evidence": {
+    "analysis": [
+      "analysis/P102/SOURCE_MAP.md"
+    ],
+    "environment": [
+      "runs/W50/P102/20261230T063204Z-env.ejEwU0/exit-code.txt",
+      "runs/W50/P102/20261230T063204Z-env.ejEwU0/argv.sh",
+      "runs/W50/P102/20261230T063204Z-env.ejEwU0/stdout.log"
+    ],
+    "offline": [
+      "runs/W50/P102/20261230T063204Z-offline.qhblsT/exit-code.txt",
+      "runs/W50/P102/20261230T063204Z-offline.qhblsT/argv.sh",
+      "runs/W50/P102/20261230T063204Z-offline.qhblsT/stdout.log",
+      "runs/W50/P102/20261230T063204Z-offline.fhno8R/exit-code.txt",
+      "runs/W50/P102/20261230T063204Z-offline.fhno8R/argv.sh",
+      "runs/W50/P102/20261230T063204Z-offline.fhno8R/stdout.log"
+    ],
+    "automation": [
+      "runs/W50/P102/20261230T063205Z-contract.qhF6gf/exit-code.txt",
+      "runs/W50/P102/20261230T063205Z-contract.qhF6gf/argv.sh",
+      "runs/W50/P102/20261230T063205Z-contract.qhF6gf/stdout.log",
+      "runs/W50/P102/20261230T063205Z-contract.qhF6gf/metrics.json",
+      "runs/W50/P102/20261230T063205Z-contract.qhF6gf/odometry.csv"
+    ],
+    "official": [
+      "runs/W50/P102/20261230T063738Z-official.VS1NTB/exit-code.txt",
+      "runs/W50/P102/20261230T063738Z-official.VS1NTB/argv.sh",
+      "runs/W50/P102/20261230T063738Z-official.VS1NTB/stdout.log",
+      "runs/W50/P102/20261230T063738Z-official.VS1NTB/official.log",
+      "runs/W50/P102/20261230T063738Z-official.VS1NTB/world-localization.patch",
+      "runs/W50/P102/20261230T063738Z-official.VS1NTB/official-process-exit-code.txt",
+      "runs/W50/P102/20261230T063738Z-official.VS1NTB/upstream-asset-blobs.txt"
+    ],
+    "upstream_tests": [
+      "runs/W50/P102/20261230T064059Z-upstream-test.96YfAz/exit-code.txt",
+      "runs/W50/P102/20261230T064059Z-upstream-test.96YfAz/argv.sh",
+      "runs/W50/P102/20261230T064059Z-upstream-test.96YfAz/stdout.log",
+      "runs/W50/P102/20261230T064059Z-upstream-test.96YfAz/upstream-results.txt",
+      "runs/W50/P102/20261230T064059Z-upstream-test.96YfAz/upstream-test-blobs.txt"
+    ]
+  },
+  "official": "passed",
+  "summary": "R2025a/Xvfb 软件渲染通过。官方位置传感器样例将同版物理 PROTO 映射为本地资源后采集到 396 帧，运动学差速车通过 190 帧里程计和固定噪声核验，6 个离线用例通过。 1 项上游 Supervisor API 回归报告通过，缩放字段写入有空值诊断。",
+  "blockers": []
+}

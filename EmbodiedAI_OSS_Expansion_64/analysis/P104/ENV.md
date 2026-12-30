@@ -10,7 +10,7 @@
 | 绘图后端 | 如运行上游平面可视化示例，使用 Matplotlib `Agg` |
 | 求解器 | `OsqpSolver`，在 SDK 案例中求解单变量带界二次规划 |
 
-`v1.51.1` 的 PyPI 元数据在此平台上声明 `Mosek==11.1.2`。教学安装从明确列出的 wheel 白名单取包，OSQP 场景不需 MOSEK 及其许可证。该有意裁剪需要和完整环境检查区分，当前版本在线文档所说的 MOSEK extra 与 `v1.51.1` wheel 的元数据并不相同。 [实际包锁](../../labs/P104/requirements.lock) · [v1.51.1 元数据](https://pypi.org/pypi/drake/1.51.1/json) · [Drake 安装说明](https://drake.mit.edu/pip.html)
+`v1.51.1` 的 PyPI 元数据在此平台上声明 `Mosek==11.1.2`。教学安装只安装锁内的 14 个 wheel，OSQP 场景无需 MOSEK 及其许可证。`pip check` 仅报告缺少 MOSEK，摆杆导入和 OSQP 可用性断言通过，环境验证退出 0。安装脚本清除继承的 `PYTHONPATH` 和 `PYTHONHOME`，避免宿主 ROS 软件进入此虚拟环境。 [实际包锁](../../labs/P104/requirements.lock) · [环境日志](../../runs/W51/P104/20261230T063219Z-env.iY7OYI/stdout.log) · [依赖检查](../../runs/W51/P104/20261230T063219Z-env.iY7OYI/pip-check.txt) · [v1.51.1 元数据](https://pypi.org/pypi/drake/1.51.1/json)
 
 ```bash
 cd /media/ps/lanyuebot/ThirdWorks/allWorks/EmbodiedAI_OSS_Expansion_64

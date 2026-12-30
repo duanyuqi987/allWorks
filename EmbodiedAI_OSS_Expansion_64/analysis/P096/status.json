@@ -1,0 +1,63 @@
+{
+  "week": "W49",
+  "project_id": "P096",
+  "commit": "de0e1b204e988a2a014e24dcf17883f272fc119c",
+  "source_ref": "refs/tags/4.2.0",
+  "repo_path": "repos/P096",
+  "checkout_mode": "sparse",
+  "checked_out_files": 160,
+  "tracked_files": 2553,
+  "mode": "cpu",
+  "analysis": "passed",
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "MuJoCo 4.2.0 在 CPU 上完成官方 humanoid 的 50 步、自由落体接触、Euler 与 RK4 能量对照和 MJCF/URDF 等价验证。上游 8 项，离线 4 项，真实契约 4 项及 C++ 对照通过。审计稀疏检出 160/2553 条路径。",
+  "limits": [
+    "稀疏工作树仅物化验收需要的路径，完整路径见源码树清单。",
+    "执行范围为 CPU 无头仿真。"
+  ],
+  "blockers": [],
+  "evidence": {
+    "analysis": [
+      "analysis/P096/SOURCE_MAP.md",
+      "analysis/P096/source_tree.txt"
+    ],
+    "environment": [
+      "runs/W49/P096/20261230T063120Z-env.G6Nsju/exit-code.txt",
+      "runs/W49/P096/20261230T063120Z-env.G6Nsju/argv.sh",
+      "runs/W49/P096/20261230T063120Z-env.G6Nsju/commit.txt",
+      "runs/W49/P096/20261230T063120Z-env.G6Nsju/stdout.log"
+    ],
+    "offline": [
+      "runs/W49/P096/20261230T063121Z-offline.XhYw5Y/exit-code.txt",
+      "runs/W49/P096/20261230T063121Z-offline.XhYw5Y/argv.sh",
+      "runs/W49/P096/20261230T063121Z-offline.XhYw5Y/commit.txt",
+      "runs/W49/P096/20261230T063121Z-offline.XhYw5Y/stdout.log",
+      "runs/W49/P096/20261230T063121Z-offline.XhYw5Y/stderr.log"
+    ],
+    "official": [
+      "runs/W49/P096/20261230T063121Z-official.92yEOr/exit-code.txt",
+      "runs/W49/P096/20261230T063121Z-official.92yEOr/argv.sh",
+      "runs/W49/P096/20261230T063121Z-official.92yEOr/commit.txt",
+      "runs/W49/P096/20261230T063121Z-official.92yEOr/metrics.json",
+      "runs/W49/P096/20261230T063121Z-official.92yEOr/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W49/P096/20261230T063121Z-upstream-test.XPR3Hy/exit-code.txt",
+      "runs/W49/P096/20261230T063121Z-upstream-test.XPR3Hy/argv.sh",
+      "runs/W49/P096/20261230T063121Z-upstream-test.XPR3Hy/commit.txt",
+      "runs/W49/P096/20261230T063121Z-upstream-test.XPR3Hy/stderr.log"
+    ],
+    "automation": [
+      "runs/W49/P096/20261230T063121Z-contract.ZDmdoW/exit-code.txt",
+      "runs/W49/P096/20261230T063121Z-contract.ZDmdoW/argv.sh",
+      "runs/W49/P096/20261230T063121Z-contract.ZDmdoW/commit.txt",
+      "runs/W49/P096/20261230T063121Z-contract.ZDmdoW/stderr.log",
+      "runs/W49/P096/20261230T063121Z-contract.ZDmdoW/cpp_metrics.json"
+    ]
+  },
+  "checked_at": "2026-12-30T14:33:37+08:00"
+}

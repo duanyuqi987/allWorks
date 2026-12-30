@@ -5,6 +5,18 @@ image=${P103_IMAGE:-yuanling-roverlab@sha256:97caaee6e5606e736238d46df2bd0db4c1f
 mode=${1:-env}
 container="allworks-p103-${EW_RUN_DIR##*.}"
 docker image inspect --format '{{.Id}} {{.Architecture}} {{json .RepoDigests}}' "$image" > "$EW_RUN_DIR/image.lock"
+source_mount=()
+if [[ "$mode" == upstream-test ]]; then
+    rev=$(git -C "$EW_REPO" rev-parse HEAD)
+    source="$EW_ROOT/cache/P103/source-$rev"
+    for file in test/integration/diff_drive_system.cc test/helpers/{Relay,EnvTestFixture}.hh \
+        test/plugins/MockSystem.{hh,cc} test/worlds/diff_drive.sdf test/test_config.hh.in; do
+        blob=$(git -C "$EW_REPO" ls-tree HEAD -- "$file" | awk '{print $3}')
+        test "$blob" = "$(git -C "$EW_REPO" hash-object "$source/$file")"
+        printf '%s  %s\n' "$blob" "$file"
+    done > "$EW_RUN_DIR/upstream-test-blobs.txt"
+    source_mount=(-v "$source:/upstream:ro")
+fi
 
 # 包装器被中断时仅回收当前隔离容器。
 cleanup() {
@@ -14,7 +26,7 @@ trap cleanup EXIT
 docker run --pull=never --rm --name "$container" --network none --cap-drop ALL \
     --security-opt=no-new-privileges --read-only --tmpfs /tmp:rw,exec,nosuid,size=256m \
     --cpus 3 --memory 4g --user "$(id -u):$(id -g)" --workdir /out --entrypoint /bin/bash \
-    -v "$EW_LAB:/lab:ro" -v "$EW_RUN_DIR:/out:rw" "$image" -ec '
+    -v "$EW_LAB:/lab:ro" -v "$EW_RUN_DIR:/out:rw" "${source_mount[@]}" "$image" -ec '
       export HOME=/tmp ROS_HOME=/tmp/ros ROS_DOMAIN_ID=103 ROS_LOCALHOST_ONLY=1
       export GZ_IP=127.0.0.1 GZ_PARTITION=allworks_p103 PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
       source /opt/ros/humble/setup.bash
@@ -34,6 +46,9 @@ docker run --pull=never --rm --name "$container" --network none --cap-drop ALL \
               gz sdf -k "$world"
               gz sim -s -r --iterations 150 -v 3 "$world"
               exit
+              ;;
+          upstream-test)
+              exec bash /lab/upstream-case.sh
               ;;
           bridge) ;;
           *) exit 2 ;;

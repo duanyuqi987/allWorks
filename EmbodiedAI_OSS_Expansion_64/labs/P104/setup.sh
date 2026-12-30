@@ -5,6 +5,7 @@ root=$(cd -- "$lab/../.." && pwd -P)
 cache="$root/cache/P104"
 venv="$root/envs/P104/venv"
 mkdir -p "$cache/wheels" "$cache/tmp"
+unset PYTHONPATH PYTHONHOME
 export PIP_CONFIG_FILE=/dev/null PIP_CACHE_DIR="$cache/pip" TMPDIR="$cache/tmp"
 export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
 

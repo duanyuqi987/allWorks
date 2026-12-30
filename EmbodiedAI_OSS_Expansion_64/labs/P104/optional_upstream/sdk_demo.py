@@ -29,12 +29,11 @@ def simulate_drake(model: Pendulum, initial: tuple[float, float], duration_s: fl
     simulator.get_mutable_integrator().set_target_accuracy(1e-9)
     context = simulator.get_mutable_context()
     set_parameters(plant, context, model)
-    state = plant.get_mutable_state(context)
-    state.set_theta(initial[0])
-    state.set_thetadot(initial[1])
+    context.SetContinuousState(initial)
     plant.get_input_port().FixValue(context, [0.0])
     simulator.AdvanceTo(duration_s)
-    return state.theta(), state.thetadot()
+    angle, speed = simulator.get_context().get_continuous_state_vector().CopyToVector()
+    return float(angle), float(speed)
 
 
 def check_autodiff(model: Pendulum, angle_rad: float) -> list[float]:

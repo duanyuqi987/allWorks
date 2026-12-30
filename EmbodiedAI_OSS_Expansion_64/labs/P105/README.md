@@ -12,7 +12,8 @@ L1 通过 PyBullet `DIRECT` 完成 480 个固定步。小球和平面由几何�
 
 ```bash
 bash setup.sh
-unshare --user --map-root-user --net --kill-child \
+env -u PYTHONPATH -u PYTHONHOME PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 \
+  unshare --user --map-root-user --net --kill-child \
   ../../envs/P105/venv/bin/python -m optional_upstream.sdk_demo
 ```
 

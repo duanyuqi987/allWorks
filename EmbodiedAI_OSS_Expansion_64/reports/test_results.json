@@ -27,8 +27,8 @@
       "pending": 49
     },
     "upstream_tests": {
-      "passed": 5,
-      "pending": 50
+      "passed": 6,
+      "pending": 49
     },
     "automation": {
       "passed": 6,
@@ -39,7 +39,7 @@
     "sparse": 48,
     "full": 7
   },
-  "all_stages_passed": 5,
+  "all_stages_passed": 6,
   "source_audit": {
     "passed": 53,
     "failed": 2

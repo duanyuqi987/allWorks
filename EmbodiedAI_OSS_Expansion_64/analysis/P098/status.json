@@ -1,0 +1,63 @@
+{
+  "week": "W49",
+  "project_id": "P098",
+  "commit": "45eab8c8187dcc87cb460cceb336c6da6a363226",
+  "source_ref": "refs/tags/1.0.54",
+  "repo_path": "repos/P098",
+  "checkout_mode": "sparse",
+  "checked_out_files": 160,
+  "tracked_files": 2483,
+  "mode": "cpu",
+  "analysis": "passed",
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "dm_control 1.0.54 与 MuJoCo 4.2.0 在 CPU 上完成官方 cartpole/balance 的 20 步，同种子逐样本一致。上游 4 项、离线 3 项、真实契约 2 项通过。审计稀疏检出 160/2483 条路径。",
+  "limits": [
+    "稀疏工作树仅物化验收需要的路径，完整路径见源码树清单。",
+    "执行范围为 CPU 无头仿真。",
+    "NumPy 2.6.0 下上游索引代码产生数组 shape 赋值弃用提示。"
+  ],
+  "blockers": [],
+  "evidence": {
+    "analysis": [
+      "analysis/P098/SOURCE_MAP.md",
+      "analysis/P098/source_tree.txt"
+    ],
+    "environment": [
+      "runs/W49/P098/20261230T063120Z-env.jPvgEv/exit-code.txt",
+      "runs/W49/P098/20261230T063120Z-env.jPvgEv/argv.sh",
+      "runs/W49/P098/20261230T063120Z-env.jPvgEv/commit.txt",
+      "runs/W49/P098/20261230T063120Z-env.jPvgEv/stdout.log"
+    ],
+    "offline": [
+      "runs/W49/P098/20261230T063121Z-offline.LqLq5c/exit-code.txt",
+      "runs/W49/P098/20261230T063121Z-offline.LqLq5c/argv.sh",
+      "runs/W49/P098/20261230T063121Z-offline.LqLq5c/commit.txt",
+      "runs/W49/P098/20261230T063121Z-offline.LqLq5c/stdout.log",
+      "runs/W49/P098/20261230T063121Z-offline.LqLq5c/stderr.log"
+    ],
+    "official": [
+      "runs/W49/P098/20261230T063121Z-official.PpF7mb/exit-code.txt",
+      "runs/W49/P098/20261230T063121Z-official.PpF7mb/argv.sh",
+      "runs/W49/P098/20261230T063121Z-official.PpF7mb/commit.txt",
+      "runs/W49/P098/20261230T063121Z-official.PpF7mb/metrics.json",
+      "runs/W49/P098/20261230T063121Z-official.PpF7mb/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W49/P098/20261230T063121Z-upstream-test.OIergy/exit-code.txt",
+      "runs/W49/P098/20261230T063121Z-upstream-test.OIergy/argv.sh",
+      "runs/W49/P098/20261230T063121Z-upstream-test.OIergy/commit.txt",
+      "runs/W49/P098/20261230T063121Z-upstream-test.OIergy/stderr.log"
+    ],
+    "automation": [
+      "runs/W49/P098/20261230T063122Z-contract.bH5EEp/exit-code.txt",
+      "runs/W49/P098/20261230T063122Z-contract.bH5EEp/argv.sh",
+      "runs/W49/P098/20261230T063122Z-contract.bH5EEp/commit.txt",
+      "runs/W49/P098/20261230T063122Z-contract.bH5EEp/stderr.log"
+    ]
+  },
+  "checked_at": "2026-12-30T14:33:37+08:00"
+}

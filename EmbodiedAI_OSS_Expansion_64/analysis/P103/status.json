@@ -1,0 +1,47 @@
+{
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "upstream_tests": "passed",
+  "evidence": {
+    "analysis": [
+      "analysis/P103/SOURCE_MAP.md"
+    ],
+    "environment": [
+      "runs/W50/P103/20261230T063204Z-env.laj2Ac/exit-code.txt",
+      "runs/W50/P103/20261230T063204Z-env.laj2Ac/argv.sh",
+      "runs/W50/P103/20261230T063204Z-env.laj2Ac/stdout.log"
+    ],
+    "offline": [
+      "runs/W50/P103/20261230T063204Z-offline.LqZqPm/exit-code.txt",
+      "runs/W50/P103/20261230T063204Z-offline.LqZqPm/argv.sh",
+      "runs/W50/P103/20261230T063204Z-offline.LqZqPm/stdout.log",
+      "runs/W50/P103/20261230T063204Z-offline.TpFgLI/exit-code.txt",
+      "runs/W50/P103/20261230T063204Z-offline.TpFgLI/argv.sh",
+      "runs/W50/P103/20261230T063204Z-offline.TpFgLI/stdout.log"
+    ],
+    "official": [
+      "runs/W50/P103/20261230T063205Z-official.YOmi5Z/exit-code.txt",
+      "runs/W50/P103/20261230T063205Z-official.YOmi5Z/argv.sh",
+      "runs/W50/P103/20261230T063205Z-official.YOmi5Z/stdout.log"
+    ],
+    "automation": [
+      "runs/W50/P103/20261230T063208Z-contract.nQAnpZ/exit-code.txt",
+      "runs/W50/P103/20261230T063208Z-contract.nQAnpZ/argv.sh",
+      "runs/W50/P103/20261230T063208Z-contract.nQAnpZ/stdout.log",
+      "runs/W50/P103/20261230T063208Z-contract.nQAnpZ/bridge.log",
+      "runs/W50/P103/20261230T063208Z-contract.nQAnpZ/gazebo.log"
+    ],
+    "upstream_tests": [
+      "runs/W50/P103/20261230T063738Z-upstream-test.otfga9/exit-code.txt",
+      "runs/W50/P103/20261230T063738Z-upstream-test.otfga9/argv.sh",
+      "runs/W50/P103/20261230T063738Z-upstream-test.otfga9/stdout.log",
+      "runs/W50/P103/20261230T063738Z-upstream-test.otfga9/diff-drive-test.xml",
+      "runs/W50/P103/20261230T063738Z-upstream-test.otfga9/upstream-test-blobs.txt"
+    ]
+  },
+  "summary": "Harmonic 8.16.0 标签与运行库配对。官方 SDF、Humble 仿真时钟/TF 和停车实验通过，7 个离线用例通过。同版上游源码的 2 个差速坐标系 GTest 通过。",
+  "blockers": []
+}

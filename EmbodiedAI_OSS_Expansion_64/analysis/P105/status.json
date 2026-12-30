@@ -1,0 +1,70 @@
+{
+  "commit": "d3afe76132fc76b0f9b2359cbaef47a3766e7fbb",
+  "checkout": "passed",
+  "checkout_mode": "sparse",
+  "checked_out_files": 160,
+  "tracked_files": 7603,
+  "analysis": "passed",
+  "summary": "PyBullet 3.2.7 官方 Jacobian 示例和合成 DIRECT 球面接触、单轴关节通过。静止法向力 9.81 N，越界查询被拒绝。独立缓存按固定 Git 源码编译 Test_Collision，CTest 1 项及内部 GoogleTest 5 项均通过。",
+  "blockers": [],
+  "runtime_release": {
+    "name": "pybullet",
+    "version": "3.2.7",
+    "wheel_sha256": "814e6b0c035a634b5c46f69065effb085cc451886dda4140576be2f34b461940"
+  },
+  "evidence": {
+    "analysis": [
+      "analysis/P105/SOURCE_MAP.md",
+      "analysis/P105/source_scope.txt"
+    ],
+    "environment": [
+      "runs/W51/P105/20261230T063219Z-env.Dpuj1K/exit-code.txt",
+      "runs/W51/P105/20261230T063219Z-env.Dpuj1K/argv.sh",
+      "runs/W51/P105/20261230T063219Z-env.Dpuj1K/stdout.log"
+    ],
+    "offline": [
+      "runs/W51/P105/20261230T063219Z-offline.CiYBC1/exit-code.txt",
+      "runs/W51/P105/20261230T063219Z-offline.CiYBC1/argv.sh",
+      "runs/W51/P105/20261230T063219Z-offline.CiYBC1/stdout.log"
+    ],
+    "official": [
+      "runs/W51/P105/20261230T063233Z-official.CDBWLf/exit-code.txt",
+      "runs/W51/P105/20261230T063233Z-official.CDBWLf/argv.sh",
+      "runs/W51/P105/20261230T063233Z-official.CDBWLf/stdout.log",
+      "runs/W51/P105/20261230T063233Z-official.CDBWLf/stderr.log",
+      "runs/W51/P105/20261230T063233Z-official.CDBWLf/metrics.json",
+      "runs/W51/P105/20261230T063233Z-official.FSyjPv/exit-code.txt",
+      "runs/W51/P105/20261230T063233Z-official.FSyjPv/argv.sh",
+      "runs/W51/P105/20261230T063233Z-official.FSyjPv/stdout.log",
+      "runs/W51/P105/20261230T063233Z-official.FSyjPv/stderr.log"
+    ],
+    "automation": [
+      "runs/W51/P105/20261230T063219Z-contract.RbFOK7/exit-code.txt",
+      "runs/W51/P105/20261230T063219Z-contract.RbFOK7/argv.sh",
+      "runs/W51/P105/20261230T063219Z-contract.RbFOK7/stderr.log"
+    ],
+    "upstream_tests": [
+      "runs/W51/P105/20261230T063610Z-build.BCHtC8/exit-code.txt",
+      "runs/W51/P105/20261230T063610Z-build.BCHtC8/collision-source.json",
+      "runs/W51/P105/20261230T063644Z-build.f0M6JV/exit-code.txt",
+      "runs/W51/P105/20261230T063644Z-build.f0M6JV/stdout.log",
+      "runs/W51/P105/20261230T063709Z-upstream-test.fAD0fF/exit-code.txt",
+      "runs/W51/P105/20261230T063709Z-upstream-test.fAD0fF/argv.sh",
+      "runs/W51/P105/20261230T063709Z-upstream-test.fAD0fF/stdout.log",
+      "runs/W51/P105/20261230T063709Z-upstream-test.fAD0fF/ctest.xml"
+    ]
+  },
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "automation": "passed",
+  "upstream_tests": "passed",
+  "native_collision": {
+    "commit": "d3afe76132fc76b0f9b2359cbaef47a3766e7fbb",
+    "scope": "Test_Collision",
+    "ctest_cases": 1,
+    "gtest_cases": 5,
+    "source_evidence": "runs/W51/P105/20261230T063610Z-build.BCHtC8/collision-source.json",
+    "initial_config_failure": "runs/W51/P105/20261230T063219Z-build.H0v3lI/stderr.log"
+  }
+}

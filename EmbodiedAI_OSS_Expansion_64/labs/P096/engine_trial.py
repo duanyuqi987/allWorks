@@ -164,15 +164,30 @@ def write_results(output, metrics, rows):
         writer.writerows(rows)
 
 
+def official_model_smoke(path):
+    """载入上游的完整模型，用相同 SDK 验证无头步进和状态有效性。"""
+    model = mujoco.MjModel.from_xml_path(str(path))
+    data = mujoco.MjData(model)
+    for _ in range(50):
+        step_and_refresh(model, data)
+    if data.time <= 0 or not np.isfinite(data.qpos).all() or not np.isfinite(data.qvel).all():
+        raise AssertionError("上游模型的仿真状态无效")
+    return {"model": path.name, "steps": 50, "simulated_s": float(data.time),
+            "qpos_size": model.nq, "qvel_size": model.nv, "actuators": model.nu}
+
+
 def main():
     """执行完整真实引擎实验，并在指定目录写入证据。"""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--official-model", type=Path)
     args = parser.parse_args()
     drops = collect_drops()
     pendulums, traces = collect_pendulums()
     metrics = {"level": "L1", "engine": mujoco.mj_versionString(), "free_fall": drops,
                "pendulum": pendulums, "formats": compare_model_formats()}
+    if args.official_model is not None:
+        metrics["official_model"] = official_model_smoke(args.official_model)
     write_results(args.output, metrics, traces)
     print(json.dumps(metrics, indent=2, allow_nan=False))
 

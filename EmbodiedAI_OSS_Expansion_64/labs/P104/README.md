@@ -12,7 +12,8 @@ L1 通过真实 `PendulumPlant`、`Simulator`、`AutoDiffXd` 与 OSQP 检查 1 �
 
 ```bash
 bash setup.sh
-unshare --user --map-root-user --net --kill-child \
+env -u PYTHONPATH -u PYTHONHOME PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 \
+  unshare --user --map-root-user --net --kill-child \
   ../../envs/P104/venv/bin/python -m optional_upstream.sdk_demo
 ```
 
