@@ -10,23 +10,25 @@
   "upstream_tests": "pending",
   "automation": "pending",
   "blockers": [
-    "NVIDIA 设备驱动探针退出码 9，模型访问尚未验明。",
-    "识别到 RTX 5080（PCI 10de:2c02）。活动内核 6.8.0-149-generic 未绑定 NVIDIA 模块，nvidia-smi 退出 9。NoNewPrivs=1 阻止本会话提权，驱动尚未安装。"
+    "SAM 3 官方模型访问需要授权，目前图像推理未运行。"
   ],
-  "summary": "已确认上游图像预处理、提示、掩膜坐标和测试入口。",
+  "summary": "RTX 5080 的 Python 3.12 / PyTorch 2.8 CUDA 张量探针通过。SAM 3 官方权重匿名访问返回 HTTP 401。",
   "evidence": {
     "checkout": [
       "projects/W06/P034/checkout.json"
     ],
     "environment": [
-      "runs/W06/P034/20261229T100156Z-env.va45zR/stdout.log"
+      "runs/W06/P034/20261230T064735Z-env.f7ESFf/exit-code.txt",
+      "runs/W06/P034/20261230T064735Z-env.f7ESFf/stdout.log"
     ],
     "analysis": [
       "projects/W06/P034/source.md"
     ],
     "official": [
       "projects/W06/P034/reproduction.md",
-      "reports/nvidia-driver-20261230.md"
+      "reports/nvidia-driver-20261230.md",
+      "runs/W06/P034/20261230T064735Z-official.goPHXE/exit-code.txt",
+      "runs/W06/P034/20261230T064735Z-official.goPHXE/stdout.log"
     ]
   }
 }

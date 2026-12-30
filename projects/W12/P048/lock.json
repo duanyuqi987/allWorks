@@ -1,0 +1,12 @@
+{
+  "week": "W12",
+  "project": "P048",
+  "commit": "5bd2d73da901ce0ba279c997a4c1f9f632b9309c",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cuda",
+  "upstream": "https://github.com/nvidia-isaac/nvblox.git",
+  "source_ref": "refs/heads/public",
+  "runtime": "RTX 5080 sm_120，驱动 595.112.13，CUDA Toolkit 13.0.88，CMake 4.5",
+  "environment_evidence": "runs/W12/P048/20261230T064538Z-env.o4w2bD/binaries.sha256",
+  "checked_at": "2026-12-30T14:49:51+08:00"
+}

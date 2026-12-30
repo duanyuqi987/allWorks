@@ -224,7 +224,12 @@ def main():
         group = [row for row in rows if row["week"] == week]
         content = [f"# {week} 学习与复现", "", f"更新于 {timestamp}。", "",
                    table(group), "", notes(group), ""]
-        (REPORTS / f"{week}.md").write_text("\n".join(content), encoding="utf-8")
+        path = REPORTS / f"{week}.md"
+        next_text = "\n".join(content)
+        old_lines = path.read_text(encoding="utf-8").splitlines() if path.is_file() else []
+        new_lines = next_text.splitlines()
+        if old_lines[:2] != new_lines[:2] or old_lines[3:] != new_lines[3:]:
+            path.write_text(next_text, encoding="utf-8")
     write_tsv(rows)
     for field in FIELDS:
         print(field, dict(counts[field]))

@@ -3,10 +3,10 @@
   "project": "P080",
   "commit": "20075509ce2717af1d8a2ea545511ec1fcd519dc",
   "host": "Ubuntu 22.04.5 x86_64",
-  "mode": "local_service",
+  "mode": "simulator",
   "upstream": "https://github.com/mobile-next/mobile-mcp.git",
   "source_ref": "refs/heads/main",
-  "runtime": "Node.js 24，锁定 Mobile MCP 源码原生构建，隔离 stdio",
+  "runtime": "Ubuntu 22.04，Node.js 24，Android API 34 x86_64，Emulator 37.4.5，KVM 与 SwiftShader",
   "environment_evidence": "runs/W43/P080/20261230T021117Z-env.w8XZeg/stdout.log",
-  "checked_at": "2026-12-30T10:35:25+08:00"
+  "checked_at": "2026-12-30T14:49:51+08:00"
 }

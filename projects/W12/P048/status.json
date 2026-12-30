@@ -2,28 +2,41 @@
   "week": "W12",
   "project": "P048",
   "commit": "5bd2d73da901ce0ba279c997a4c1f9f632b9309c",
-  "official_mode": null,
-  "checkout": "passed",
-  "environment": "pending",
-  "analysis": "passed",
-  "official": "blocked",
-  "automation": "pending",
-  "upstream_tests": "pending",
-  "blockers": [
-    "官方构建要求 CUDA Toolkit。此工作站暂无可用 CUDA 运行态。",
-    "识别到 RTX 5080（PCI 10de:2c02）。活动内核 6.8.0-149-generic 未绑定 NVIDIA 模块，nvidia-smi 退出 9。NoNewPrivs=1 阻止本会话提权，驱动尚未安装。"
-  ],
+  "official_mode": "cuda",
+  "summary": "固定源码在 RTX 5080 完成合成平面和球场景，10 项通过，球内相机比较 15516 体素，LiDAR 比较 60892 体素，大误差均为 0。Mapper 11 项、无效深度 5 项通过。",
+  "blockers": [],
   "evidence": {
     "checkout": [
       "projects/W12/P048/checkout.json"
     ],
-    "official": [
-      "projects/W12/P048/reproduction.md",
-      "reports/nvidia-driver-20261230.md",
-      "reports/gpu-prerequisites.md"
-    ],
     "analysis": [
       "projects/W12/P048/source.md"
+    ],
+    "environment": [
+      "runs/W12/P048/20261230T064538Z-env.o4w2bD/exit-code.txt",
+      "runs/W12/P048/20261230T064538Z-env.o4w2bD/argv.sh",
+      "runs/W12/P048/20261230T064538Z-env.o4w2bD/binaries.sha256"
+    ],
+    "official": [
+      "runs/W12/P048/20261230T064422Z-official.3AcLHx/exit-code.txt",
+      "runs/W12/P048/20261230T064422Z-official.3AcLHx/argv.sh",
+      "runs/W12/P048/20261230T064422Z-official.3AcLHx/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W12/P048/20261230T064538Z-upstream-test.UrFRSj/exit-code.txt",
+      "runs/W12/P048/20261230T064538Z-upstream-test.UrFRSj/argv.sh",
+      "runs/W12/P048/20261230T064538Z-upstream-test.UrFRSj/stdout.log"
+    ],
+    "automation": [
+      "runs/W12/P048/20261230T064538Z-contract.UJeoZ9/exit-code.txt",
+      "runs/W12/P048/20261230T064538Z-contract.UJeoZ9/argv.sh",
+      "runs/W12/P048/20261230T064538Z-contract.UJeoZ9/metrics.json"
     ]
-  }
+  },
+  "checkout": "passed",
+  "analysis": "passed",
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed"
 }
