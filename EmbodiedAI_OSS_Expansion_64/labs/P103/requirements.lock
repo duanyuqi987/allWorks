@@ -1,0 +1,8 @@
+# L0 只用系统 Python 3.10 标准库。L1 的 Debian 包固定在本地容器中。
+platform=linux/amd64
+image=yuanling-roverlab@sha256:97caaee6e5606e736238d46df2bd0db4c1f54d85b44bb66f299016a08fdcf7b9
+gazebo_tag=gz-sim8_8.16.0
+gazebo_tag_commit=1f03fd8b5c61b68361dd5a8ea42532873eae810a
+gz-sim8-cli=8.16.0-1~jammy
+ros-humble-ros-gzharmonic-bridge=0.244.12-3jammy
+world_sha256=6d6a182ed978681656cf8ffa24b62fe102ec14459e7d2d2fa205cfb299a17375

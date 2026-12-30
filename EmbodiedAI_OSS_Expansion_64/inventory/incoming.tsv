@@ -1,0 +1,65 @@
+record_id	short_url	display_prefix	candidate_owner_repo	identity_status	category	learning_task
+A01	https://t.co/QuHWhOiLiZ	github.com/google-deepmin	google-deepmind/mujoco	redirect	物理引擎	刚体约束、接触求解、积分；MJCF/URDF资产、关节与传感器状态；合成自由落体和摆杆能量误差
+A02	https://t.co/LGV3BVXvLb	github.com/google-deepmin	google-deepmind/mujoco_warp	redirect	GPU物理引擎	Warp批量物理、接触和GPU数据布局；同一场景单/多环境步进与显存曲线；不要用CPU/GPU测试互相冒充
+A03	https://t.co/HlcpWvKBuT	github.com/google-deepmin	google-deepmind/dm_control	redirect	控制任务环境	MuJoCo任务封装、observation/action/reward/reset/step；官方最小控制任务与固定种子回放
+A04	https://t.co/yrDUVeL1ed	github.com/Genesis-Embodi	Genesis-Embodied-AI/genesis-world	redirect	通用仿真	物理、碰撞、传感器、渲染与并行环境；桌面落体与接触实验、CPU/GPU记录
+A05	https://t.co/EiK88vButR	github.com/newton-physics	newton-physics/newton	redirect	GPU物理	Warp物理、接触与求解器适配；同一关节模型轨迹、步速和显存基准
+A06	https://t.co/0BlUqXLPeY	github.com/isaac-sim/Isaa	isaac-sim/IsaacSim	redirect	数字孪生/渲染	USD、PhysX、相机/深度/IMU、ROS2 bridge；先空场景/合成工位、核查驱动与渲染
+A07	https://t.co/3EzXDz5hs9	github.com/cyberbotics/we	cyberbotics/webots	redirect	机器人仿真	世界文件、控制器和传感器；虚拟差速机器人记录里程计与噪声
+A08	https://t.co/Kt4R3NawQX	github.com/gazebosim/gz-s	gazebosim/gz-sim	redirect	ROS2兼容仿真	SDF、ECS、系统插件、物理与传感器；按发行版关联ros_gz，虚拟小车时钟/TF检查
+A09	https://t.co/n4RyPHhElb	github.com/RobotLocomotio	RobotLocomotion/drake	redirect	模型与优化	多体动力学、自动微分、数学规划、轨迹优化；摆杆/两连杆动力学对照
+A10	https://t.co/phj29f20RB	github.com/bulletphysics/	bulletphysics/bullet3	redirect	物理引擎	碰撞检测、约束求解、PyBullet绑定；DIRECT模式合成关节/接触测试
+A11	https://t.co/FvhAHM4ZwI	github.com/haosulab/SAPIEN	haosulab/SAPIEN	redirect	具身仿真后端	关节物体、相机、接触和渲染；虚拟开合关节与RGB-D标定对照
+A12	https://t.co/VDPossdfZZ	github.com/mani-skill/Man	mani-skill/ManiSkill	redirect	操作学习	任务向量化、示范、奖励和仿真操作基准；官方小任务随机/示范基线
+A13	https://t.co/JYoBFLmrxl	github.com/ARISE-Initiati	ARISE-Initiative/robosuite	redirect	操作仿真	MuJoCo机器人/控制器/环境封装；pick-place最小虚拟环境、动作空间和数据回放
+A14	https://t.co/sNQmsPPQnS	github.com/robocasa/roboc	robocasa/robocasa	redirect	家庭操作场景	程序化场景、物体资产、操作任务和评测；受支持最小厨房环境、资产授权核查
+A15	https://t.co/RPOKfmZdkE	github.com/Lifelong-Robot	Lifelong-Robot-Learning/LIBERO	redirect	持续学习基准	任务套件、语言任务、示范、跨任务泛化；有授权数据的样例任务回放
+A16	https://t.co/SeB3Za2aJU	github.com/Farama-Foundat	Farama-Foundation/Gymnasium-Robotics	redirect	RL机器人环境	Gymnasium目标条件环境、成功判定、terminated/truncated；合成任务reset/step
+B01	https://t.co/XQZk7wikNK	github.com/leggedrobotics	leggedrobotics/legged_gym;leggedrobotics/rsl_rl	candidate	步态训练	PPO、奖励、观测与域随机化；若是legged_gym复用P020，否则核查具体算法仓库
+B02	https://t.co/Z460ehwahW	github.com/erwincoumans/m	erwincoumans/motion_imitation	candidate	模仿学习	参考动物动作、运动模仿reward和相位；受许可动作在仿真中对齐并评价跟踪误差
+B03	https://t.co/SRtoH4L7JP	github.com/robfiras/loco-	robfiras/loco-mujoco	candidate	足式模仿基准	参考轨迹/专家数据、环境和跟踪指标；若确认则复用P024
+B04	https://t.co/fdXjmzQBzN	github.com/chengxuxin/ext	chengxuxin/extreme-parkour	candidate	地形适应策略	视觉/地形观测、教师学生、课程学习；复现虚拟地形样例，记录跌倒和失效拒绝
+B05	https://t.co/zc3vaTql2y	github.com/stack-of-tasks	stack-of-tasks/pinocchio	candidate	刚体动力学	FK/IK基础、Jacobian、RNEA/ABA/CRBA；合成两连杆与有限差分雅可比
+B06	https://t.co/SNMrleXTo4	github.com/loco-3d/crocod	loco-3d/crocoddyl	candidate	最优控制	接触序列、DDP/FDDP及代价；虚拟摆杆最优控制、残差和约束
+B07	https://t.co/BOTLU7vzh3	github.com/iit-DLSLab/Qua	iit-DLSLab/Quadruped-PyMPC	candidate	MPC	单刚体模型、优化与接触约束；离线求解器收敛和虚拟轨迹误差
+B08	https://t.co/Q2b0SkKcDL	github.com/silvery107/rl-	silvery107/rl-mpc-locomotion	candidate	RL与MPC	RL高层候选与模型控制接口；读取奖励、优化器边界及仿真比较
+B09	https://t.co/tqkRxMK7jV	github.com/ShuoYangRoboti	ShuoYangRobotics/Cerberus;ShuoYangRobotics/A1-QP-MPC-Controller	candidate	地面感知/状态估计	若为Cerberus研究视觉惯性腿里程计；若为A1控制器读状态估计与接触；公开授权数据回放
+B10	https://t.co/36HZqslulW	github.com/leggedrobotics	leggedrobotics/elevation_mapping_cupy;leggedrobotics/elevation_mapping	candidate	高程地图	点云投影、高程滤波和不确定性；阶梯合成点云与地图误差
+B11	https://t.co/djmZ1lKZo3	github.com/ZiwenZhuang/pa	ZiwenZhuang/parkour	candidate	地形感知/策略	视觉地形输入、动作策略和课程；虚拟地形任务验证，禁止直接下发真机动作
+B12	https://t.co/koi2DShjn3	github.com/leggedrobotics	leggedrobotics/traversability_estimation;leggedrobotics/terrain-grounded-imagination;leggedrobotics/elevation_mapping_cupy	candidate	可通行性/地形学习	按确认仓库研究坡度/粗糙度、语义置信或地形世界模型；离线地图和拒绝边界
+B13	https://t.co/1K10FzqxVT	github.com/open-dynamic-r	open-dynamic-robot-initiative/open_robot_actuator_hardware	candidate	开源关节硬件	审查BOM、CAD、传动比、编码器、电气和机械许可证；虚拟载荷与接口文档，不采购或上电
+B14	https://t.co/GH29yUrpZR	github.com/mjbots/moteus	mjbots/moteus	display	伺服驱动	固件、位置/速度/电流反馈、CAN协议与保护；仅读取源码和Mock遥测
+B15	https://t.co/q1nrSk0WHE	github.com/odriverobotics	odriverobotics/ODrive;odriverobotics/ODriveHardware	candidate	电机控制/硬件	识别历史开源版本与当前型号限制；电流/速度控制原理、故障状态模拟，不刷固件
+B16	https://t.co/utiGuDvwAV	github.com/simplefoc/Ardu	simplefoc/Arduino-FOC	candidate	FOC库	Clarke/Park变换、PI电流环与PWM原理；用数学合成输入及库公开测试，不接真实电机
+C01	https://t.co/34PmMwckpR	github.com/PetoiCamp/Open	PetoiCamp/OpenCat-Quadruped-Robot;PetoiCamp/OpenCatEsp32-Quadruped-Robot;PetoiCamp/OpenCat-Old	candidate	桌面四足	硬件布局、步态数据、固件入口与版本；虚拟关节角/姿态日志与BOM评估
+C02	https://t.co/C6JDRz8y7u	github.com/mangdangroboti	mangdangroboticsclub/mini_pupper;mangdangroboticsclub/mini-pupper-ros	candidate	Mini Pupper	套件、ROS接口、URDF和步态；仅模拟器加载模型或静态文档整理
+C03	https://t.co/xQZFCS3ZMQ	github.com/Nate711/pupper	Nate711/PupperPythonSim;Nate711/PupperSimulation	candidate	Stanford Pupper	历史Python控制、同仿真接口、关节映射；核查是否迁移StanfordQuadruped，不能自动替换原记录
+C04	https://t.co/3f4bfOycPY	github.com/mike4192/spotM	mike4192/spotMicro	candidate	Spot Micro	ROS/URDF、IK与步态，按实际分支复现虚拟模型；存档维护情况
+C05	https://t.co/NCF2GfHTtL	github.com/chvmp/champ	chvmp/champ	candidate	四足步态	层级控制、步态、IK和ROS/Gazebo；旧ROS隔离、虚拟基线
+C06	https://t.co/yx0Th3t2jc	github.com/mit-biomimetic	mit-biomimetics/Cheetah-Software	candidate	四足经典控制	状态估计、MPC/WBC及关节控制接口；仿真/数学样例和源码导读
+C07	https://t.co/MMS8Y8HtAY	github.com/leggedrobotics	leggedrobotics/ocs2;leggedrobotics/legged_gym	candidate	最优控制/步态	按实际仓库区分OCS2优化与RL环境；只在仿真做闭环或读源
+C08	https://t.co/46XPH00uvg	github.com/OpenQuadruped/	OpenQuadruped/spot_mini_mini;OpenQuadruped/Model-S	candidate	四足步态/硬件	Bezier步态、域随机化或Model-S模型；合成步态曲线/模型审计
+C09	https://t.co/5GSSvG8hEA	github.com/google-deepmin	google-deepmind/mujoco;google-deepmind/mujoco_menagerie	candidate	四足仿真资产	区分MuJoCo引擎与Menagerie模型仓库；若为已有P019或A01复用，不复制
+C10	https://t.co/mRKR7amBvM	github.com/unitreerobotic	unitreerobotics/unitree_mujoco	candidate	厂商仿真	Unitree模型、模拟通信和SDK映射；虚拟Go系列关节状态验证，不接实际机器人
+C11	https://t.co/yrDUVeL1ed	github.com/Genesis-Embodi	Genesis-Embodied-AI/genesis-world	redirect	四足仿真	复用A04源代码；追加虚拟足式模型实验与类别标签
+C12	https://t.co/mIVRc540O6	github.com/isaac-sim/Isaa	isaac-sim/IsaacLab;isaac-sim/IsaacSim	candidate	仿真/训练	区分物理渲染平台和训练框架；若确认P017或A06复用
+C13	https://t.co/wYD4nVPzH3	github.com/google-deepmin	google-deepmind/mujoco_playground;google-deepmind/dm_control	candidate	并行RL	读取JAX/MJX或控制任务，固定种子rollout；若是P018或A03复用
+C14	https://t.co/X0ZYAZigjE	github.com/leggedrobotics	leggedrobotics/legged_gym;leggedrobotics/rsl_rl	candidate	RL训练	核查是否学习环境或策略算法；P020或B01可能复用
+C15	https://t.co/AXIrNFjLVC	github.com/Improbable-AI/	Improbable-AI/walk-these-ways	candidate	条件策略	行为条件、步态参数、奖励及仿真训练；仿真回放对比，不使用实机部署程序
+C16	https://t.co/QVQv7sEC8P	github.com/unitreerobotic	unitreerobotics/unitree_rl_gym;unitreerobotics/unitree_rl_lab;unitreerobotics/unitree_rl_mjlab	candidate	厂商RL框架	区分Isaac Gym/Isaac Lab/MuJoCo版本；确认P021是否复用
+D01	https://t.co/pvZ3obSZrQ	github.com/robotmcp/ros-m	robotmcp/ros-mcp-server	candidate	ROS MCP	工具schema、rosbridge及权限；仅模拟/只读topic列表与状态读取
+D02	https://t.co/8a2Ntj6Q1C	github.com/nasa-jpl/rosa	nasa-jpl/rosa	display	ROS Agent	工具、消息与诊断；仅Mock ROS或虚拟系统只读查询
+D03	https://t.co/94d51emLLc	github.com/RobotecAI/rai	RobotecAI/rai	display	机器人智能体	Agent编排、ROS2工具和多模态；沙箱下读取状态、返回来源、不操作执行器
+D04	https://t.co/mOfGb51rf4	github.com/AI4ROS/llama_r	AI4ROS/llama_ros	candidate	本地LLM/VLM ROS2	llama.cpp模型装载、ROS接口、资源管理；本地已许可模型可选，先Mock文本查询
+D05	https://t.co/V8N5329ASV	github.com/dimensionalOS/	dimensionalOS/dimos	candidate	具身Agent OS	模块/消息/技能、空间记忆与工具；仅官方回放或虚拟数据，不接真实机器人
+D06	https://t.co/thZCA78T0Q	github.com/OpenMind/OM1	OpenMind/OM1	display	机器人AI中间层	传感器适配、多模态策略与动作接口；模拟输入、只读意图、权限边界
+D07	https://t.co/thWmLcHCWd	github.com/Physical-Intel	Physical-Intelligence/openpi	candidate	VLA	视觉语言动作、动作chunk、数据预处理；合法weights可选，离线shape/数据schema或仿真评测
+D08	https://t.co/cXToOvOlVo	github.com/NVIDIA/Isaac-G	NVIDIA/Isaac-GR00T	candidate	VLA基础模型	多模态策略、动作空间和embodiment适配；若确认复用P031，新增模拟案例
+D09	https://t.co/tF6EkvTxRd	github.com/neka-nat/freec	neka-nat/freecad-mcp	candidate	CAD MCP	MCP/RPC、FreeCAD文档、参数建模；在独立临时项目生成简单几何，人工审查
+D10	https://t.co/2VjX3yZROH	github.com/mixelpixx/KiCA	mixelpixx/kicad-mcp-server	candidate	EDA MCP	KiCad原理图/PCB工具、规则检查；仅隔离的示意电路和DRC，不生产电路板
+D11	https://t.co/9kXBLH6QBH	github.com/jhacksman/Open	jhacksman/OpenSCAD-MCP-Server	candidate	参数CAD MCP	文本参数化模型、语法与工具schema；生成/检查虚拟非承重部件
+D12	https://t.co/lHBD3nLEpI	github.com/ahujasid/mcp-f	ahujasid/mcp-for-blender	candidate	3D建模 MCP	Blender场景/插件接口；模拟资产的尺度与导出，不自动执行不可信脚本
+D13	https://t.co/DSLVthbz2l	github.com/huggingface/le	huggingface/lerobot	candidate	机器人学习	数据集schema、BC/ACT/Diffusion等策略与训练评估；公开许可数据/合成小集，先离线
+D14	https://t.co/ZD7ZffdL6q	github.com/openvla/openvla	openvla/openvla	display	开放VLA	视觉语言编码、动作token与解码；先合法模型的离线shape/基准任务评估
+D15	https://t.co/BwcKQD88mc	github.com/omni-mcp/isaac	omni-mcp/isaac-sim-mcp	candidate	仿真MCP	仿真场景、工具权限和本地接口；虚拟场景只读检查与模拟操作，不对外开放
+D16	https://t.co/yrDUVeL1ed	github.com/Genesis-Embodi	Genesis-Embodied-AI/genesis-world	redirect	Agent仿真	复用A04，新增只读虚拟状态/任务交互与回归场景

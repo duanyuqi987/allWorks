@@ -1,0 +1,759 @@
+{
+  "https://t.co/QuHWhOiLiZ": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/google-deepmind/mujoco",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "google-deepmind/mujoco",
+    "checked_at": "2026-12-30T14:06:29+08:00"
+  },
+  "https://t.co/LGV3BVXvLb": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/google-deepmind/mujoco_warp",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "google-deepmind/mujoco_warp",
+    "checked_at": "2026-12-30T14:06:29+08:00"
+  },
+  "https://t.co/HlcpWvKBuT": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/google-deepmind/dm_control",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "google-deepmind/dm_control",
+    "checked_at": "2026-12-30T14:06:29+08:00"
+  },
+  "https://t.co/yrDUVeL1ed": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/Genesis-Embodied-AI/genesis-world",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "Genesis-Embodied-AI/genesis-world",
+    "checked_at": "2026-12-30T14:06:29+08:00"
+  },
+  "https://t.co/EiK88vButR": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/newton-physics/newton",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "newton-physics/newton",
+    "checked_at": "2026-12-30T14:06:29+08:00"
+  },
+  "https://t.co/0BlUqXLPeY": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/isaac-sim/IsaacSim",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "isaac-sim/IsaacSim",
+    "checked_at": "2026-12-30T14:10:02+08:00"
+  },
+  "https://t.co/3EzXDz5hs9": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/cyberbotics/webots",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "cyberbotics/webots",
+    "checked_at": "2026-12-30T14:06:30+08:00"
+  },
+  "https://t.co/Kt4R3NawQX": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/gazebosim/gz-sim",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "gazebosim/gz-sim",
+    "checked_at": "2026-12-30T14:06:36+08:00"
+  },
+  "https://t.co/n4RyPHhElb": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/RobotLocomotion/drake",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "RobotLocomotion/drake",
+    "checked_at": "2026-12-30T14:06:30+08:00"
+  },
+  "https://t.co/phj29f20RB": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/bulletphysics/bullet3",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "bulletphysics/bullet3",
+    "checked_at": "2026-12-30T14:06:30+08:00"
+  },
+  "https://t.co/FvhAHM4ZwI": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/haosulab/SAPIEN",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "haosulab/SAPIEN",
+    "checked_at": "2026-12-30T14:06:30+08:00"
+  },
+  "https://t.co/VDPossdfZZ": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/mani-skill/ManiSkill",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "mani-skill/ManiSkill",
+    "checked_at": "2026-12-30T14:06:31+08:00"
+  },
+  "https://t.co/JYoBFLmrxl": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/ARISE-Initiative/robosuite",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "ARISE-Initiative/robosuite",
+    "checked_at": "2026-12-30T14:06:31+08:00"
+  },
+  "https://t.co/sNQmsPPQnS": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/robocasa/robocasa",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "robocasa/robocasa",
+    "checked_at": "2026-12-30T14:06:31+08:00"
+  },
+  "https://t.co/RPOKfmZdkE": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/Lifelong-Robot-Learning/LIBERO",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "Lifelong-Robot-Learning/LIBERO",
+    "checked_at": "2026-12-30T14:06:31+08:00"
+  },
+  "https://t.co/SeB3Za2aJU": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/Farama-Foundation/Gymnasium-Robotics",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "Farama-Foundation/Gymnasium-Robotics",
+    "checked_at": "2026-12-30T14:06:36+08:00"
+  },
+  "https://t.co/XQZk7wikNK": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/leggedrobotics/legged_gym",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "leggedrobotics/legged_gym",
+    "checked_at": "2026-12-30T14:06:37+08:00"
+  },
+  "https://t.co/Z460ehwahW": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/erwincoumans/motion_imitation",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "erwincoumans/motion_imitation",
+    "checked_at": "2026-12-30T14:06:36+08:00"
+  },
+  "https://t.co/SRtoH4L7JP": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/robfiras/loco-mujoco",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "robfiras/loco-mujoco",
+    "checked_at": "2026-12-30T14:06:35+08:00"
+  },
+  "https://t.co/fdXjmzQBzN": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/chengxuxin/extreme-parkour",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "chengxuxin/extreme-parkour",
+    "checked_at": "2026-12-30T14:06:36+08:00"
+  },
+  "https://t.co/zc3vaTql2y": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/stack-of-tasks/pinocchio",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "stack-of-tasks/pinocchio",
+    "checked_at": "2026-12-30T14:06:36+08:00"
+  },
+  "https://t.co/SNMrleXTo4": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/loco-3d/crocoddyl",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "loco-3d/crocoddyl",
+    "checked_at": "2026-12-30T14:06:38+08:00"
+  },
+  "https://t.co/BOTLU7vzh3": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/iit-DLSLab/Quadruped-PyMPC",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "iit-DLSLab/Quadruped-PyMPC",
+    "checked_at": "2026-12-30T14:06:36+08:00"
+  },
+  "https://t.co/Q2b0SkKcDL": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/silvery107/rl-mpc-locomotion",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "silvery107/rl-mpc-locomotion",
+    "checked_at": "2026-12-30T14:06:36+08:00"
+  },
+  "https://t.co/tqkRxMK7jV": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/ShuoYangRobotics/Cerberus",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "ShuoYangRobotics/Cerberus",
+    "checked_at": "2026-12-30T14:09:58+08:00"
+  },
+  "https://t.co/36HZqslulW": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/leggedrobotics/elevation_mapping_cupy",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "leggedrobotics/elevation_mapping_cupy",
+    "checked_at": "2026-12-30T14:06:37+08:00"
+  },
+  "https://t.co/djmZ1lKZo3": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/ZiwenZhuang/parkour",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "ZiwenZhuang/parkour",
+    "checked_at": "2026-12-30T14:06:38+08:00"
+  },
+  "https://t.co/koi2DShjn3": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/leggedrobotics/wild_visual_navigation",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "leggedrobotics/wild_visual_navigation",
+    "checked_at": "2026-12-30T14:06:37+08:00"
+  },
+  "https://t.co/1K10FzqxVT": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "open-dynamic-robot-initiative/open_robot_actuator_hardware",
+    "checked_at": "2026-12-30T14:06:43+08:00"
+  },
+  "https://t.co/GH29yUrpZR": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/mjbots/moteus",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "mjbots/moteus",
+    "checked_at": "2026-12-30T14:06:38+08:00"
+  },
+  "https://t.co/q1nrSk0WHE": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/odriverobotics/ODrive",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "odriverobotics/ODrive",
+    "checked_at": "2026-12-30T14:06:41+08:00"
+  },
+  "https://t.co/utiGuDvwAV": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/simplefoc/Arduino-FOC",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "simplefoc/Arduino-FOC",
+    "checked_at": "2026-12-30T14:09:57+08:00"
+  },
+  "https://t.co/34PmMwckpR": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "PetoiCamp/OpenCatEsp32-Quadruped-Robot",
+    "checked_at": "2026-12-30T14:06:41+08:00"
+  },
+  "https://t.co/C6JDRz8y7u": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/mangdangroboticsclub/minipupper",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "mangdangroboticsclub/minipupper",
+    "checked_at": "2026-12-30T14:06:43+08:00"
+  },
+  "https://t.co/xQZFCS3ZMQ": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/Nate711/pupperv3-monorepo",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "Nate711/pupperv3-monorepo",
+    "checked_at": "2026-12-30T14:10:00+08:00"
+  },
+  "https://t.co/3f4bfOycPY": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/mike4192/spotMicro",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "mike4192/spotMicro",
+    "checked_at": "2026-12-30T14:06:41+08:00"
+  },
+  "https://t.co/NCF2GfHTtL": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/chvmp/champ",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "chvmp/champ",
+    "checked_at": "2026-12-30T14:06:42+08:00"
+  },
+  "https://t.co/yx0Th3t2jc": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/mit-biomimetics/Cheetah-Software",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "mit-biomimetics/Cheetah-Software",
+    "checked_at": "2026-12-30T14:06:43+08:00"
+  },
+  "https://t.co/MMS8Y8HtAY": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/leggedrobotics/ocs2",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "leggedrobotics/ocs2",
+    "checked_at": "2026-12-30T14:06:47+08:00"
+  },
+  "https://t.co/46XPH00uvg": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/OpenQuadruped/spot_mini_mini",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "OpenQuadruped/spot_mini_mini",
+    "checked_at": "2026-12-30T14:06:50+08:00"
+  },
+  "https://t.co/5GSSvG8hEA": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/google-deepmind/mujoco_menagerie",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "google-deepmind/mujoco_menagerie",
+    "checked_at": "2026-12-30T14:06:48+08:00"
+  },
+  "https://t.co/mRKR7amBvM": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/unitreerobotics/unitree_mujoco",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "unitreerobotics/unitree_mujoco",
+    "checked_at": "2026-12-30T14:06:43+08:00"
+  },
+  "https://t.co/mIVRc540O6": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/isaac-sim/IsaacLab",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "isaac-sim/IsaacLab",
+    "checked_at": "2026-12-30T14:06:44+08:00"
+  },
+  "https://t.co/wYD4nVPzH3": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/google-deepmind/mujoco_playground",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "google-deepmind/mujoco_playground",
+    "checked_at": "2026-12-30T14:06:44+08:00"
+  },
+  "https://t.co/X0ZYAZigjE": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/leggedrobotics/rsl_rl",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "leggedrobotics/rsl_rl",
+    "checked_at": "2026-12-30T14:06:51+08:00"
+  },
+  "https://t.co/AXIrNFjLVC": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/Improbable-AI/walk-these-ways",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "Improbable-AI/walk-these-ways",
+    "checked_at": "2026-12-30T14:10:07+08:00"
+  },
+  "https://t.co/QVQv7sEC8P": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/unitreerobotics/unitree_rl_gym",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "unitreerobotics/unitree_rl_gym",
+    "checked_at": "2026-12-30T14:09:58+08:00"
+  },
+  "https://t.co/pvZ3obSZrQ": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/robotmcp/ros-mcp-server",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "robotmcp/ros-mcp-server",
+    "checked_at": "2026-12-30T14:06:44+08:00"
+  },
+  "https://t.co/8a2Ntj6Q1C": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/nasa-jpl/rosa",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "nasa-jpl/rosa",
+    "checked_at": "2026-12-30T14:06:54+08:00"
+  },
+  "https://t.co/94d51emLLc": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/RobotecAI/rai",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "RobotecAI/rai",
+    "checked_at": "2026-12-30T14:06:47+08:00"
+  },
+  "https://t.co/mOfGb51rf4": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/AI4ROS/llama_ros",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "AI4ROS/llama_ros",
+    "checked_at": "2026-12-30T14:06:50+08:00"
+  },
+  "https://t.co/V8N5329ASV": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/dimensionalOS/dimos",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "dimensionalOS/dimos",
+    "checked_at": "2026-12-30T14:06:51+08:00"
+  },
+  "https://t.co/thZCA78T0Q": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/OpenMind/OM1",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "OpenMind/OM1",
+    "checked_at": "2026-12-30T14:06:50+08:00"
+  },
+  "https://t.co/thWmLcHCWd": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/Physical-Intelligence/openpi",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "Physical-Intelligence/openpi",
+    "checked_at": "2026-12-30T14:06:48+08:00"
+  },
+  "https://t.co/cXToOvOlVo": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/NVIDIA/Isaac-GR00T",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "NVIDIA/Isaac-GR00T",
+    "checked_at": "2026-12-30T14:06:48+08:00"
+  },
+  "https://t.co/tF6EkvTxRd": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/neka-nat/freecad-mcp",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "neka-nat/freecad-mcp",
+    "checked_at": "2026-12-30T14:06:50+08:00"
+  },
+  "https://t.co/2VjX3yZROH": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "mixelpixx/KiCAD-MCP-Server",
+    "checked_at": "2026-12-30T14:06:54+08:00"
+  },
+  "https://t.co/9kXBLH6QBH": {
+    "attempts": [
+      {
+        "http": 200,
+        "location": null,
+        "curl_exit": 28
+      },
+      {
+        "http": 301,
+        "location": "https://github.com/jhacksman/OpenSCAD-MCP-Server",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "jhacksman/OpenSCAD-MCP-Server",
+    "checked_at": "2026-12-30T14:10:06+08:00"
+  },
+  "https://t.co/lHBD3nLEpI": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/ahujasid/mcp-for-blender",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "ahujasid/mcp-for-blender",
+    "checked_at": "2026-12-30T14:06:52+08:00"
+  },
+  "https://t.co/DSLVthbz2l": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/huggingface/lerobot",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "huggingface/lerobot",
+    "checked_at": "2026-12-30T14:06:52+08:00"
+  },
+  "https://t.co/ZD7ZffdL6q": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/openvla/openvla",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "openvla/openvla",
+    "checked_at": "2026-12-30T14:06:52+08:00"
+  },
+  "https://t.co/BwcKQD88mc": {
+    "attempts": [
+      {
+        "http": 301,
+        "location": "https://github.com/omni-mcp/isaac-sim-mcp",
+        "curl_exit": 0
+      }
+    ],
+    "owner_repo": "omni-mcp/isaac-sim-mcp",
+    "checked_at": "2026-12-30T14:06:55+08:00"
+  }
+}

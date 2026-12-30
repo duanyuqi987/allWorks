@@ -1,0 +1,54 @@
+{
+  "P096": {
+    "project": "P096",
+    "repo_id": 400501136,
+    "canonical": "google-deepmind/mujoco",
+    "url": "https://github.com/google-deepmind/mujoco.git",
+    "week": "W49",
+    "checked_at": "2026-12-30T14:16:22+08:00",
+    "license": "Apache-2.0",
+    "archived": false,
+    "size_kib": 166803,
+    "state": "blocked",
+    "reason": "Command '['git', '-c', 'http.version=HTTP/1.1', '-c', 'core.hooksPath=/dev/null', '-c', 'protocol.file.allow=never', '-c', 'credential.helper=', '-c', 'fetch.recurseSubmodules=false', 'checkout', '--detach', 'ecf86b6ba86381ff198e9fd12c91db9da798847e']' timed out after 180 seconds"
+  },
+  "P099": {
+    "project": "P099",
+    "repo_id": 712225112,
+    "canonical": "Genesis-Embodied-AI/genesis-world",
+    "url": "https://github.com/Genesis-Embodied-AI/genesis-world.git",
+    "week": "W49",
+    "checked_at": "2026-12-30T14:16:22+08:00",
+    "license": "Apache-2.0",
+    "archived": false,
+    "size_kib": 152441,
+    "state": "blocked",
+    "reason": "Command '['git', '-c', 'http.version=HTTP/1.1', '-c', 'core.hooksPath=/dev/null', '-c', 'protocol.file.allow=never', '-c', 'credential.helper=', '-c', 'fetch.recurseSubmodules=false', 'checkout', '--detach', 'c5c7499ed91fb41123d6414afdc6cc32433cb3a4']' timed out after 180 seconds"
+  },
+  "P097": {
+    "project": "P097",
+    "repo_id": 950268214,
+    "canonical": "google-deepmind/mujoco_warp",
+    "url": "https://github.com/google-deepmind/mujoco_warp.git",
+    "week": "W49",
+    "checked_at": "2026-12-30T14:16:22+08:00",
+    "license": "Apache-2.0",
+    "archived": false,
+    "size_kib": 83495,
+    "state": "blocked",
+    "reason": "Command '['git', '-c', 'http.version=HTTP/1.1', '-c', 'core.hooksPath=/dev/null', '-c', 'protocol.file.allow=never', '-c', 'credential.helper=', '-c', 'fetch.recurseSubmodules=false', 'checkout', '--detach', 'f2d09aeae2b6350805e04937d64735ff13b1d26c']' timed out after 180 seconds"
+  },
+  "P098": {
+    "project": "P098",
+    "repo_id": 115744122,
+    "canonical": "google-deepmind/dm_control",
+    "url": "https://github.com/google-deepmind/dm_control.git",
+    "week": "W49",
+    "checked_at": "2026-12-30T14:16:22+08:00",
+    "license": "Apache-2.0",
+    "archived": false,
+    "size_kib": 99646,
+    "state": "blocked",
+    "reason": "Command '['git', '-c', 'http.version=HTTP/1.1', '-c', 'core.hooksPath=/dev/null', '-c', 'protocol.file.allow=never', '-c', 'credential.helper=', '-c', 'fetch.recurseSubmodules=false', 'checkout', '--detach', '45eab8c8187dcc87cb460cceb336c6da6a363226']' timed out after 180 seconds"
+  }
+}

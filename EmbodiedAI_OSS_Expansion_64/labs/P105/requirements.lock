@@ -1,0 +1,2 @@
+# CPython 3.10、Linux x86_64 的 PyPI 二进制发行包。
+pybullet==3.2.7 --hash=sha256:814e6b0c035a634b5c46f69065effb085cc451886dda4140576be2f34b461940

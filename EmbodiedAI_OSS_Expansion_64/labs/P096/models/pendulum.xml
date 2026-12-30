@@ -1,0 +1,15 @@
+<mujoco model="undamped_pendulum">
+  <option timestep="0.01" gravity="0 0 -9.81" integrator="Euler">
+    <flag energy="enable"/>
+  </option>
+  <worldbody>
+    <body name="pendulum">
+      <inertial pos="0 0 -1" mass="1" diaginertia="0.001 0.001 0.001"/>
+      <joint name="hinge" type="hinge" axis="0 1 0"/>
+      <geom type="sphere" pos="0 0 -1" size="0.04" contype="0" conaffinity="0"/>
+    </body>
+  </worldbody>
+  <sensor>
+    <jointpos name="angle" joint="hinge"/>
+  </sensor>
+</mujoco>

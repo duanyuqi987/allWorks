@@ -1,0 +1,10 @@
+{
+  "B12": {
+    "canonical": "leggedrobotics/wild_visual_navigation",
+    "evidence": "2026-12-30 本机原短链记录了 GitHub 跳转。落点组织与原显示前缀一致。该官方仓库 README 对应野外视觉导航和自监督可通行性学习，满足原条目主题。候选地址是手册中的推测。https://github.com/leggedrobotics/wild_visual_navigation"
+  },
+  "C03": {
+    "canonical": "Nate711/pupperv3-monorepo",
+    "evidence": "2026-12-30 本机直接观察到短链落点。与原显示前缀同一所有者。实际 README 标识 Pupper V3 Codebase，并有独立 x86 Ubuntu 仿真章节。保留手册中的两个历史候选供对照。https://github.com/Nate711/pupperv3-monorepo"
+  }
+}

@@ -1,0 +1,8 @@
+# L0 只用系统 Python 3.10 标准库。L1 使用 R2025a 官方便携包的控制器 API。
+platform=linux/amd64
+image=yuanling-roverlab@sha256:97caaee6e5606e736238d46df2bd0db4c1f54d85b44bb66f299016a08fdcf7b9
+webots_tag=R2025a
+webots_release_commit=c6793d8f7230a311c4bc2a3101d9f1a8bc0aa01b
+webots_archive=https://github.com/cyberbotics/webots/releases/download/R2025a/webots-R2025a-x86-64.tar.bz2
+xvfb=2:21.1.4-2ubuntu1.7~22.04.16
+libgl1-mesa-dri=23.2.1-1ubuntu3.1~22.04.4
