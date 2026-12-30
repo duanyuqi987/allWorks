@@ -1,0 +1,53 @@
+{
+  "P096": {
+    "pin": {"ref": "refs/tags/4.2.0", "sha": "de0e1b204e988a2a014e24dcf17883f272fc119c"},
+    "paths": [
+      "model/humanoid/humanoid.xml", "python/mujoco/rollout_test.py", "python/mujoco/rollout.py",
+      "include/mujoco/mujoco.h", "src/engine/engine_forward.c", "src/engine/engine_collision_driver.c",
+      "sample", "test/engine", "include/mujoco"
+    ]
+  },
+  "P098": {
+    "pin": {"ref": "refs/tags/1.0.54", "sha": "45eab8c8187dcc87cb460cceb336c6da6a363226"},
+    "paths": [
+      "dm_control/suite/cartpole.py", "dm_control/suite/cartpole.xml",
+      "dm_control/suite/suite_test.py", "dm_control/mjcf/loader_test.py",
+      "dm_control/rl", "dm_control/suite", "dm_control/mjcf", "dm_control/mujoco"
+    ]
+  },
+  "P102": {
+    "pin": {"ref": "refs/tags/R2025a", "sha": "c6793d8f7230a311c4bc2a3101d9f1a8bc0aa01b"},
+    "paths": [
+      "LICENSE", "src/controller/c/robot.c", "src/controller/c/motor.c",
+      "src/controller/c/position_sensor.c", "src/controller/c/supervisor.c",
+      "src/webots/nodes/WbRobot.cpp", "src/webots/nodes/WbPositionSensor.cpp",
+      "src/webots/nodes/utils/WbKinematicDifferentialWheels.cpp",
+      "projects/samples/devices/worlds/position_sensor.wbt",
+      "projects/samples/devices/controllers/position_sensor"
+    ]
+  },
+  "P103": {
+    "pin": {"ref": "refs/tags/gz-sim8_8.16.0", "sha": "1f03fd8b5c61b68361dd5a8ea42532873eae810a"},
+    "paths": [
+      "LICENSE", "CMakeLists.txt", "examples/worlds/diff_drive.sdf",
+      "src/Server.cc", "src/SimulationRunner.cc", "src/systems/diff_drive",
+      "test/integration/diff_drive_system.cc", "test/worlds/diff_drive.sdf"
+    ]
+  },
+  "P104": {
+    "pin": {"ref": "refs/tags/v1.51.1", "sha": "778ac9e2147ae4b9053db8489196f9d38cd5d9ad"},
+    "paths": [
+      "LICENSE.TXT", "bindings/pydrake/examples/test/pendulum_test.py",
+      "bindings/pydrake/examples/multibody/run_planar_scenegraph_visualizer.py",
+      "bindings/pydrake/systems/planar_scenegraph_visualizer.py",
+      "bindings/pydrake/examples", "examples/pendulum", "systems/analysis", "multibody/plant"
+    ]
+  },
+  "P105": {
+    "paths": [
+      "LICENSE.txt", "CMakeLists.txt", "examples/HelloWorld", "examples/SharedMemory",
+      "examples/pybullet/examples/hello_pybullet.py", "test/collision",
+      "src/BulletDynamics", "src/BulletCollision", "src/LinearMath"
+    ]
+  }
+}

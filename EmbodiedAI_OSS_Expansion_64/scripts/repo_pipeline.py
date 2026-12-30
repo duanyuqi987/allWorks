@@ -6,14 +6,16 @@ from collections import Counter
 from concurrent.futures import as_completed, ThreadPoolExecutor
 import csv
 from datetime import datetime
+import fcntl
 from html import unescape
 import json
-import os
 from pathlib import Path
 import re
 import subprocess
 import tempfile
 from urllib.parse import urlsplit
+
+from source_checkout import fetch_checkout, git, resolve as resolve_source
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -241,41 +243,7 @@ def resolve(only_baseline=False):
     print(result["summary"], "旧库身份待核", len(pending))
 
 
-def git(cwd, *args, timeout=95):
-    """以只读公开协议操作，跳过全局 hook 和权重过滤。"""
-    env = dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_LFS_SKIP_SMUDGE="1",
-               GIT_CONFIG_GLOBAL="/dev/null", GIT_CONFIG_SYSTEM="/dev/null")
-    process = subprocess.run(
-        ["git", "-c", "http.version=HTTP/1.1", "-c", "core.hooksPath=/dev/null", "-c", "protocol.file.allow=never",
-         "-c", "credential.helper=", "-c", "fetch.recurseSubmodules=false",
-         *args], text=True, cwd=cwd, env=env, capture_output=True, timeout=timeout,
-    )
-    if process.returncode != 0:
-        raise RuntimeError(process.stderr.strip()[-700:])
-    return process.stdout.strip()
-
-
-def fetch_checkout(destination, url, revision, branch):
-    """只在独立暂存目录检出固定 SHA，确认身份后发布。"""
-    with tempfile.TemporaryDirectory(prefix=f".{destination.name}-", dir=destination.parent) as staging:
-        temporary = Path(staging) / "checkout"
-        temporary.mkdir()
-        git(temporary, "init", "--template=")
-        git(temporary, "remote", "add", "origin", url)
-        git(temporary, "config", "http.version", "HTTP/1.1")
-        git(temporary, "config", "remote.origin.promisor", "true")
-        git(temporary, "config", "remote.origin.partialclonefilter", "blob:none")
-        ref = "refs/heads/" + branch if branch else revision
-        git(temporary, "fetch", "--filter=blob:none", "--depth=1", "--no-tags", "--no-recurse-submodules",
-            "origin", ref, timeout=200)
-        observed = git(temporary, "rev-parse", "FETCH_HEAD^{commit}")
-        if observed != revision:
-            raise ValueError(f"公开分支已移动，固定 SHA 为 {revision}，本次返回 {observed}")
-        git(temporary, "checkout", "--detach", revision, timeout=180)
-        temporary.rename(destination)
-
-
-def checkout(entry, previous, allow_large):
+def checkout(entry, previous, allow_large, sources, force_sparse):
     """验证或下载单个项目，返回实际工作树与证据。"""
     project, name = entry["project_id"], entry["canonical"]
     url = f"https://github.com/{name}.git"
@@ -287,14 +255,21 @@ def checkout(entry, previous, allow_large):
         if not NAME.fullmatch(name) or not re.fullmatch(r"P\d{3}", project):
             raise ValueError("无效的项目身份")
         if not dest.exists():
-            if (entry.get("size_kib") or 0) > LARGE_KIB and not allow_large:
+            size = entry.get("size_kib") or 0
+            if size > LARGE_KIB and not allow_large and not force_sparse:
                 raise ValueError("GitHub 体积提示超过 512 MiB，待确认")
-            remote = git(ROOT, "ls-remote", "--symref", url, "HEAD")
-            revision = re.search(r"(?m)^([0-9a-f]{40})\s+HEAD$", remote)
-            branch = re.search(r"(?m)^ref: refs/heads/(.+)\s+HEAD$", remote)
-            if revision is None:
-                raise ValueError("上游未提供可固定的 HEAD")
-            fetch_checkout(dest, url, revision[1], branch[1] if branch else None)
+            setup = sources.get(project, {})
+            ref, revision = resolve_source(ROOT, url, setup.get("pin"))
+            record.update(ref=ref, requested_sha=revision)
+            partial = force_sparse or size == 0 or size > 12 * 1024
+            try:
+                fetch_checkout(dest, url, ref, revision, partial, setup.get("paths", []))
+            except RuntimeError as exc:
+                if partial:
+                    raise
+                record["initial_full_error"] = str(exc)[:600]
+                fetch_checkout(dest, url, ref, revision, True, setup.get("paths", []))
+        record.setdefault("ref", previous.get("ref", "HEAD"))
         return verify_checkout(dest, url, record, previous)
     except (RuntimeError, ValueError, OSError, subprocess.TimeoutExpired) as exc:
         return dict(record, state="blocked", reason=str(exc)[:700])
@@ -307,28 +282,36 @@ def verify_checkout(dest, url, record, previous):
     commit = git(dest, "rev-parse", "HEAD")
     if not SHA.fullmatch(commit) or (previous.get("sha") and previous["sha"] != commit) or git(dest, "status", "--porcelain"):
         raise ValueError("现有仓库包含修改或其提交与下载锁不同")
-    files = git(dest, "ls-tree", "-r", "--name-only", commit, timeout=65).splitlines()
+    files = git(dest, "ls-tree", "-r", "--name-only", commit, seconds=65).splitlines()
+    index = git(dest, "ls-files", "-t").splitlines()
+    sparse = any(line.startswith("S ") for line in index)
+    checked_out = [line[2:] for line in index if line.startswith("H ")]
     analysis = ROOT / "analysis" / dest.name
-    analysis.mkdir(exist_ok=True)
+    analysis.mkdir(parents=True, exist_ok=True)
     (analysis / "source_tree.txt").write_text("\n".join(files) + "\n")
+    (analysis / "source_scope.txt").write_text("\n".join(checked_out) + "\n")
     return dict(record, state="downloaded", sha=commit, tracked_files=len(files),
+                checkout_mode="sparse" if sparse else "full", checked_out_files=len(checked_out),
                 path=str(dest.relative_to(ROOT)), fetched_at=previous.get("fetched_at", now()))
 
 
-def download(ids, allow_large):
+def download(ids, allow_large, force_sparse, workers):
     """分批下载已确认且无重复的项目，只更新自有清单。"""
     manifest = read_json("resolved_manifest.json", {"records": []})
     records = [row for row in manifest["records"] if row["status"] == "new_verified"]
     selected = [row for row in records if not ids or row["record_id"] in ids or row["project_id"] in ids]
     existing = read_json("download_log.json", {})
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        pending = [pool.submit(checkout, row, existing.get(row["project_id"], {}), allow_large)
+    sources = read_json("source_scope.json", {})
+    (ROOT / "repos").mkdir(exist_ok=True)
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        pending = [pool.submit(checkout, row, existing.get(row["project_id"], {}), allow_large, sources, force_sparse)
                    for row in selected]
         for future in as_completed(pending):
             record = future.result()
             existing[record["project"]] = record
             write_json("download_log.json", existing)
-            print(record["project"], record["state"], record.get("sha", ""), record.get("reason", ""), flush=True)
+            print(record["project"], record["state"], record.get("checkout_mode", ""),
+                  record.get("sha", ""), record.get("reason", ""), flush=True)
 
 
 def main():
@@ -337,9 +320,15 @@ def main():
     parser.add_argument("action", choices=["resolve", "baseline", "download"])
     parser.add_argument("--ids", nargs="*", default=[])
     parser.add_argument("--allow-large", action="store_true")
+    parser.add_argument("--sparse", action="store_true", help="只检出学习与用例所需的源码文件")
+    parser.add_argument("--workers", type=int, choices=range(1, 9), default=6, metavar="1–8")
     args = parser.parse_args()
     if args.action == "download":
-        download(set(args.ids), args.allow_large)
+        cache = ROOT / "cache"
+        cache.mkdir(exist_ok=True)
+        with (cache / "download.lock").open("a") as lock:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            download(set(args.ids), args.allow_large, args.sparse, args.workers)
     else:
         resolve(only_baseline=args.action == "baseline")
 

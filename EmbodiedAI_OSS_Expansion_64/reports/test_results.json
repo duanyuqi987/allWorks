@@ -8,28 +8,40 @@
   },
   "stages": {
     "checkout": {
-      "blocked": 11,
-      "pending": 44
+      "passed": 55
     },
     "environment": {
-      "pending": 55
+      "passed": 6,
+      "pending": 49
     },
     "analysis": {
-      "pending": 55
+      "passed": 6,
+      "pending": 49
     },
     "offline": {
-      "pending": 55
+      "passed": 6,
+      "pending": 49
     },
     "official": {
-      "pending": 55
+      "passed": 5,
+      "pending": 49,
+      "blocked": 1
     },
     "upstream_tests": {
-      "pending": 55
+      "passed": 3,
+      "pending": 51,
+      "blocked": 1
     },
     "automation": {
-      "pending": 55
+      "passed": 6,
+      "pending": 49
     }
   },
+  "checkout_mode": {
+    "sparse": 48,
+    "full": 7
+  },
+  "all_stages_passed": 3,
   "baseline_alias_unchecked": [],
   "final_unique_total": 150
 }

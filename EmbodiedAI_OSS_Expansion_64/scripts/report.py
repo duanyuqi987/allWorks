@@ -83,9 +83,12 @@ def project_status(item, download):
     info = read(folder / "status.json", {})
     sha = download.get("sha", "")
     stages = {"checkout": checkout_state(item, download)}
+    mode = {"full": "完整浅检出", "sparse": "稀疏检出"}.get(download.get("checkout_mode"), "待检出")
+    count = (f"本地 {download['checked_out_files']} 个文件，固定 Git 树 {download['tracked_files']} 个路径。"
+             if stages["checkout"] == "passed" else "")
     lines = [f"# {pid} {item['canonical']} 验收", "",
              f"{item['week']}，原记录 {item['record_id']}，仓库数字 ID {item['repo_id']}。",
-             f"固定 Git 提交 {sha or '待检出'}。", "",
+             f"固定 Git 提交 {sha or '待检出'}。{mode}。{count}", "",
              "| 阶段 | 状态 | 证据 |", "| --- | --- | --- |",
              f"| 源码检出 | {STATUS[stages['checkout']]} | [上游身份]({item['metadata_url']}) |"]
     for field, name in list(STAGES.items())[1:]:
@@ -97,12 +100,13 @@ def project_status(item, download):
         stages[field] = value
         evidence = " · ".join(link(Path(p).name, Path("../..") / p) for p in entries if (ROOT / p).is_file())
         lines.append(f"| {name} | {STATUS[value]} | {evidence or '—'} |")
-    pages = ("README.md", "SOURCE_MAP.md", "ENV.md", "EXPERIMENT.md", "LICENSE_REVIEW.md", "source_tree.txt")
+    pages = ("README.md", "SOURCE_MAP.md", "ENV.md", "EXPERIMENT.md", "LICENSE_REVIEW.md", "source_scope.txt")
     lines.extend(["", " · ".join(link(p, p) for p in pages if (ROOT / folder / p).is_file()), "",
                   info.get("summary", ""), download.get("reason", "")])
     lines.extend(f"- {part}" for part in info.get("blockers", []))
     write(folder / "status.md", lines)
-    return dict(item, stages=stages, reason=info.get("summary") or download.get("reason", ""))
+    return dict(item, stages=stages, checkout_mode=download.get("checkout_mode"),
+                reason=info.get("summary") or download.get("reason", ""))
 
 
 def project_link(item, prefix):
@@ -147,7 +151,11 @@ def overall(manifest, projects):
     """按身份、下载和实跑阶段输出当前成果。"""
     totals = {key: dict(Counter(row["stages"][key] for row in projects)) for key in STAGES}
     summary = manifest["summary"]
+    modes = Counter(row["checkout_mode"] for row in projects if row["stages"]["checkout"] == "passed")
+    complete = sum(all(row["stages"][key] == "passed" for key in STAGES if key != "upstream_tests")
+                   and row["stages"]["upstream_tests"] in ("passed", "not_applicable") for row in projects)
     snapshot = {"incoming_records": 64, "original_existing": 95, "identity": summary, "stages": totals,
+                "checkout_mode": dict(modes), "all_stages_passed": complete,
                 "baseline_alias_unchecked": manifest["baseline_alias_pending"]}
     if not summary.get("pending") and not manifest["baseline_alias_pending"]:
         snapshot["final_unique_total"] = 95 + len(projects)
@@ -155,6 +163,8 @@ def overall(manifest, projects):
     lines = ["# 增量项目验收", "", datetime.now().astimezone().isoformat(timespec="seconds"), "",
              f"64 条原始记录，{len(projects)} 个新增，{summary.get('existing', 0)} 条复用原项目，"
              f"{summary.get('duplicate_new', 0)} 条组内复用，{summary.get('pending', 0)} 条待核验。", "",
+             f"完整浅检出 {modes['full']} 个，稀疏检出 {modes['sparse']} 个，"
+             f"满足当前项目全部阶段的有 {complete} 个。", "",
              "| 阶段 | " + " | ".join(STATUS.values()) + " |",
              "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
     for key, stage in totals.items():
@@ -166,7 +176,8 @@ def overall(manifest, projects):
         key = project_link(row, Path(".."))
         s = row["stages"]
         reason = row["reason"].replace("\n", " ").replace("|", "/")
-        lines.append(f"| {key} | {row['canonical']} | {STATUS[s['checkout']]} | "
+        mode = {"full": "完整浅检出", "sparse": "稀疏检出"}.get(row["checkout_mode"], STATUS[s["checkout"]])
+        lines.append(f"| {key} | {row['canonical']} | {mode} | "
                      f"{STATUS[s['official']]} | {STATUS[s['upstream_tests']]} | {reason or '待执行'} |")
     write("reports/FINAL.md", lines)
     print(f"新增 {len(projects)} 个工作项，已通过源码检出 {totals['checkout'].get('passed', 0)} 个")
