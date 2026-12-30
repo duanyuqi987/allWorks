@@ -1,10 +1,12 @@
 # 增量项目验收
 
-2026-12-30T14:36:06+08:00
+2026-12-30T14:39:01+08:00
 
 64 条原始记录，55 个新增，7 条复用原项目，2 条组内复用，0 条待核验。
 
-完整浅检出 7 个，稀疏检出 48 个，满足当前项目全部阶段的有 3 个。
+完整浅检出 7 个，稀疏检出 48 个，满足当前项目全部阶段的有 5 个。
+
+静态源码检查通过 53 个，解析失败 2 个。
 
 | 阶段 | 通过 | 受阻 | 失败 | 待执行 | 无独立测试 | 证据有误 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -12,8 +14,8 @@
 | 环境 | 6 | 0 | 0 | 49 | 0 | 0 |
 | 源码分析 | 6 | 0 | 0 | 49 | 0 | 0 |
 | 离线实验 | 6 | 0 | 0 | 49 | 0 | 0 |
-| 官方案例 | 5 | 1 | 0 | 49 | 0 | 0 |
-| 上游测试 | 3 | 1 | 0 | 51 | 0 | 0 |
+| 官方案例 | 6 | 0 | 0 | 49 | 0 | 0 |
+| 上游测试 | 5 | 0 | 0 | 50 | 0 | 0 |
 | 课程自动化 | 6 | 0 | 0 | 49 | 0 | 0 |
 
 [64 周路线](../docs/64周学习路线.md) · [原始记录对照](../inventory/cross_reference.md)
@@ -26,10 +28,10 @@
 | [P099](../analysis/P099/status.md) | Genesis-Embodied-AI/genesis-world | 稀疏检出 | 待执行 | 待执行 | 待执行 |
 | [P100](../analysis/P100/status.md) | newton-physics/newton | 稀疏检出 | 待执行 | 待执行 | 待执行 |
 | [P101](../analysis/P101/status.md) | isaac-sim/IsaacSim | 稀疏检出 | 待执行 | 待执行 | 待执行 |
-| [P102](../analysis/P102/status.md) | cyberbotics/webots | 稀疏检出 | 受阻 | 待执行 | R2025a 稀疏检出。Webots 软件渲染和差速车 L1 通过。190 个同步样本，干净与加噪 RMSE 分别约 0.0013 mm 和 5.46 mm。6 个离线用例通过。 |
-| [P103](../analysis/P103/status.md) | gazebosim/gz-sim | 稀疏检出 | 通过 | 待执行 | Harmonic 8.16.0 稀疏检出与发行二进制匹配。官方 SDF 离屏启动通过。Humble 桥接验证时钟、同戳 TF 与里程计、前进和停车。7 个离线用例通过。 |
+| [P102](../analysis/P102/status.md) | cyberbotics/webots | 稀疏检出 | 通过 | 待执行 | R2025a/Xvfb 软件渲染通过。官方位置传感器样例将同版物理 PROTO 映射为本地资源后采集到 396 帧，运动学差速车通过 190 帧里程计和固定噪声核验，6 个离线用例通过。 |
+| [P103](../analysis/P103/status.md) | gazebosim/gz-sim | 稀疏检出 | 通过 | 通过 | Harmonic 8.16.0 标签与运行库配对。官方 SDF、Humble 仿真时钟/TF 和停车实验通过，7 个离线用例通过。同版上游源码的 2 个差速坐标系 GTest 通过。 |
 | [P104](../analysis/P104/status.md) | RobotLocomotion/drake | 稀疏检出 | 通过 | 通过 | Drake v1.51.1 固定发行源码稀疏检出，CPU 官方摆杆样例和六项上游测试通过。SDK 对照角度误差 6.31e-5 rad，AutoDiff 与解析梯度一致，OSQP 有界力矩解为 0.2 N·m。 |
-| [P105](../analysis/P105/status.md) | bulletphysics/bullet3 | 稀疏检出 | 通过 | 受阻 | PyBullet 3.2.7 官方 Jacobian 示例和合成 DIRECT 球面接触、单轴关节通过。静止法向力 9.81 N，越界查询被拒绝。固定 master 的 C++ 构建缺少稀疏范围之外的源码，上游碰撞测试暂受阻。 |
+| [P105](../analysis/P105/status.md) | bulletphysics/bullet3 | 稀疏检出 | 通过 | 通过 | PyBullet 3.2.7 官方 Jacobian 示例和合成 DIRECT 球面接触、单轴关节通过。静止法向力 9.81 N，越界查询被拒绝。独立缓存按固定 Git 源码编译 Test_Collision，CTest 1 项及内部 GoogleTest 5 项均通过。 |
 | [P106](../analysis/P106/status.md) | haosulab/SAPIEN | 稀疏检出 | 待执行 | 待执行 | 待执行 |
 | [P107](../analysis/P107/status.md) | mani-skill/ManiSkill | 稀疏检出 | 待执行 | 待执行 | 待执行 |
 | [P108](../analysis/P108/status.md) | ARISE-Initiative/robosuite | 稀疏检出 | 待执行 | 待执行 | 待执行 |

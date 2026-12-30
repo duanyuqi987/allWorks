@@ -1,0 +1,8 @@
+{
+  "project": "P101",
+  "commit": "ad7eb074b8a3e46ba52ab48dd655369119a9d12c",
+  "inspected": 160,
+  "python_parsed": 51,
+  "python_errors": [],
+  "evidence": "runs/W50/P101/20261230T063733Z-offline.ZetUT3/exit-code.txt"
+}

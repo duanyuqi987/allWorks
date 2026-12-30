@@ -1,0 +1,10 @@
+{
+  "project": "P125",
+  "commit": "2bbaabcea1cbe06931385726dfeac858cdd2c3b1",
+  "inspected": 54,
+  "python_parsed": 9,
+  "python_errors": [
+    "servo_move_keyboard/scripts/servoConfigTest.py:148 multiple exception types must be parenthesized"
+  ],
+  "evidence": "runs/W57/P125/20261230T063734Z-offline.inAZOz/exit-code.txt"
+}

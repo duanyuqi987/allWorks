@@ -12,6 +12,7 @@ W49，原记录 A01，仓库数字 ID 400501136。
 | 官方案例 | 通过 | [exit-code.txt](../../runs/W49/P096/20261230T063121Z-official.92yEOr/exit-code.txt) · [argv.sh](../../runs/W49/P096/20261230T063121Z-official.92yEOr/argv.sh) · [commit.txt](../../runs/W49/P096/20261230T063121Z-official.92yEOr/commit.txt) · [metrics.json](../../runs/W49/P096/20261230T063121Z-official.92yEOr/metrics.json) · [stdout.log](../../runs/W49/P096/20261230T063121Z-official.92yEOr/stdout.log) |
 | 上游测试 | 通过 | [exit-code.txt](../../runs/W49/P096/20261230T063121Z-upstream-test.XPR3Hy/exit-code.txt) · [argv.sh](../../runs/W49/P096/20261230T063121Z-upstream-test.XPR3Hy/argv.sh) · [commit.txt](../../runs/W49/P096/20261230T063121Z-upstream-test.XPR3Hy/commit.txt) · [stderr.log](../../runs/W49/P096/20261230T063121Z-upstream-test.XPR3Hy/stderr.log) |
 | 课程自动化 | 通过 | [exit-code.txt](../../runs/W49/P096/20261230T063121Z-contract.ZDmdoW/exit-code.txt) · [argv.sh](../../runs/W49/P096/20261230T063121Z-contract.ZDmdoW/argv.sh) · [commit.txt](../../runs/W49/P096/20261230T063121Z-contract.ZDmdoW/commit.txt) · [stderr.log](../../runs/W49/P096/20261230T063121Z-contract.ZDmdoW/stderr.log) · [cpp_metrics.json](../../runs/W49/P096/20261230T063121Z-contract.ZDmdoW/cpp_metrics.json) |
+| 静态源码检查 | 通过 | [上游入口与解析结果](SOURCE_INDEX.md) |
 
 [README.md](README.md) · [SOURCE_MAP.md](SOURCE_MAP.md) · [ENV.md](ENV.md) · [EXPERIMENT.md](EXPERIMENT.md) · [LICENSE_REVIEW.md](LICENSE_REVIEW.md) · [source_scope.txt](source_scope.txt)
 

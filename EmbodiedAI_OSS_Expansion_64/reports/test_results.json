@@ -23,14 +23,12 @@
       "pending": 49
     },
     "official": {
-      "passed": 5,
-      "pending": 49,
-      "blocked": 1
+      "passed": 6,
+      "pending": 49
     },
     "upstream_tests": {
-      "passed": 3,
-      "pending": 51,
-      "blocked": 1
+      "passed": 5,
+      "pending": 50
     },
     "automation": {
       "passed": 6,
@@ -41,7 +39,11 @@
     "sparse": 48,
     "full": 7
   },
-  "all_stages_passed": 3,
+  "all_stages_passed": 5,
+  "source_audit": {
+    "passed": 53,
+    "failed": 2
+  },
   "baseline_alias_unchecked": [],
   "final_unique_total": 150
 }

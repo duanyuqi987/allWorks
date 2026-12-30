@@ -1,0 +1,10 @@
+{
+  "project": "P150",
+  "commit": "6f96c5e79faa05492992c19918f8cd90b9243281",
+  "inspected": 160,
+  "python_parsed": 15,
+  "python_errors": [
+    "ai/rl/pupper_mjx_rl_use_this.py:28 invalid syntax"
+  ],
+  "evidence": "runs/W57/P150/20261230T063734Z-offline.hB9Zgk/exit-code.txt"
+}

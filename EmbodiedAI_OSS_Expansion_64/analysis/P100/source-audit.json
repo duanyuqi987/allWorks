@@ -1,0 +1,8 @@
+{
+  "project": "P100",
+  "commit": "59871638a8bf8c8a13b8cd3fe25c4a8b1d5809ca",
+  "inspected": 160,
+  "python_parsed": 27,
+  "python_errors": [],
+  "evidence": "runs/W50/P100/20261230T063733Z-offline.qlnEPc/exit-code.txt"
+}

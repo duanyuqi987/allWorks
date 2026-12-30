@@ -100,12 +100,20 @@ def project_status(item, download):
         stages[field] = value
         evidence = " · ".join(link(Path(p).name, Path("../..") / p) for p in entries if (ROOT / p).is_file())
         lines.append(f"| {name} | {STATUS[value]} | {evidence or '—'} |")
+    audit = read(folder / "source-audit.json", {})
+    audit_state = "pending"
+    if sha and audit.get("commit") == sha:
+        if audit.get("python_errors"):
+            audit_state = "failed"
+        else:
+            audit_state = "passed" if report_evidence([audit["evidence"]], sha, "source_audit") else "invalid"
+        lines.append(f"| 静态源码检查 | {STATUS[audit_state]} | [上游入口与解析结果](SOURCE_INDEX.md) |")
     pages = ("README.md", "SOURCE_MAP.md", "ENV.md", "EXPERIMENT.md", "LICENSE_REVIEW.md", "source_scope.txt")
     lines.extend(["", " · ".join(link(p, p) for p in pages if (ROOT / folder / p).is_file()), "",
                   info.get("summary", ""), download.get("reason", "")])
     lines.extend(f"- {part}" for part in info.get("blockers", []))
     write(folder / "status.md", lines)
-    return dict(item, stages=stages, checkout_mode=download.get("checkout_mode"),
+    return dict(item, stages=stages, source_audit=audit_state, checkout_mode=download.get("checkout_mode"),
                 reason=info.get("summary") or download.get("reason", ""))
 
 
@@ -154,8 +162,9 @@ def overall(manifest, projects):
     modes = Counter(row["checkout_mode"] for row in projects if row["stages"]["checkout"] == "passed")
     complete = sum(all(row["stages"][key] == "passed" for key in STAGES if key != "upstream_tests")
                    and row["stages"]["upstream_tests"] in ("passed", "not_applicable") for row in projects)
+    audits = Counter(row["source_audit"] for row in projects)
     snapshot = {"incoming_records": 64, "original_existing": 95, "identity": summary, "stages": totals,
-                "checkout_mode": dict(modes), "all_stages_passed": complete,
+                "checkout_mode": dict(modes), "all_stages_passed": complete, "source_audit": dict(audits),
                 "baseline_alias_unchecked": manifest["baseline_alias_pending"]}
     if not summary.get("pending") and not manifest["baseline_alias_pending"]:
         snapshot["final_unique_total"] = 95 + len(projects)
@@ -165,6 +174,7 @@ def overall(manifest, projects):
              f"{summary.get('duplicate_new', 0)} 条组内复用，{summary.get('pending', 0)} 条待核验。", "",
              f"完整浅检出 {modes['full']} 个，稀疏检出 {modes['sparse']} 个，"
              f"满足当前项目全部阶段的有 {complete} 个。", "",
+             f"静态源码检查通过 {audits['passed']} 个，解析失败 {audits['failed']} 个。", "",
              "| 阶段 | " + " | ".join(STATUS.values()) + " |",
              "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
     for key, stage in totals.items():

@@ -12,6 +12,7 @@ W49，原记录 A03，仓库数字 ID 115744122。
 | 官方案例 | 通过 | [exit-code.txt](../../runs/W49/P098/20261230T063121Z-official.PpF7mb/exit-code.txt) · [argv.sh](../../runs/W49/P098/20261230T063121Z-official.PpF7mb/argv.sh) · [commit.txt](../../runs/W49/P098/20261230T063121Z-official.PpF7mb/commit.txt) · [metrics.json](../../runs/W49/P098/20261230T063121Z-official.PpF7mb/metrics.json) · [stdout.log](../../runs/W49/P098/20261230T063121Z-official.PpF7mb/stdout.log) |
 | 上游测试 | 通过 | [exit-code.txt](../../runs/W49/P098/20261230T063121Z-upstream-test.OIergy/exit-code.txt) · [argv.sh](../../runs/W49/P098/20261230T063121Z-upstream-test.OIergy/argv.sh) · [commit.txt](../../runs/W49/P098/20261230T063121Z-upstream-test.OIergy/commit.txt) · [stderr.log](../../runs/W49/P098/20261230T063121Z-upstream-test.OIergy/stderr.log) |
 | 课程自动化 | 通过 | [exit-code.txt](../../runs/W49/P098/20261230T063122Z-contract.bH5EEp/exit-code.txt) · [argv.sh](../../runs/W49/P098/20261230T063122Z-contract.bH5EEp/argv.sh) · [commit.txt](../../runs/W49/P098/20261230T063122Z-contract.bH5EEp/commit.txt) · [stderr.log](../../runs/W49/P098/20261230T063122Z-contract.bH5EEp/stderr.log) |
+| 静态源码检查 | 通过 | [上游入口与解析结果](SOURCE_INDEX.md) |
 
 [README.md](README.md) · [SOURCE_MAP.md](SOURCE_MAP.md) · [ENV.md](ENV.md) · [EXPERIMENT.md](EXPERIMENT.md) · [LICENSE_REVIEW.md](LICENSE_REVIEW.md) · [source_scope.txt](source_scope.txt)
 

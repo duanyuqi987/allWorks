@@ -12,6 +12,7 @@ W51，原记录 A09，仓库数字 ID 16256144。
 | 官方案例 | 通过 | [exit-code.txt](../../runs/W51/P104/20261230T063233Z-official.gW73Hi/exit-code.txt) · [argv.sh](../../runs/W51/P104/20261230T063233Z-official.gW73Hi/argv.sh) · [stdout.log](../../runs/W51/P104/20261230T063233Z-official.gW73Hi/stdout.log) · [stderr.log](../../runs/W51/P104/20261230T063233Z-official.gW73Hi/stderr.log) · [exit-code.txt](../../runs/W51/P104/20261230T063233Z-official.qTxGZW/exit-code.txt) · [argv.sh](../../runs/W51/P104/20261230T063233Z-official.qTxGZW/argv.sh) · [stdout.log](../../runs/W51/P104/20261230T063233Z-official.qTxGZW/stdout.log) |
 | 上游测试 | 通过 | [exit-code.txt](../../runs/W51/P104/20261230T063233Z-upstream-test.l5MXCJ/exit-code.txt) · [argv.sh](../../runs/W51/P104/20261230T063233Z-upstream-test.l5MXCJ/argv.sh) · [stderr.log](../../runs/W51/P104/20261230T063233Z-upstream-test.l5MXCJ/stderr.log) |
 | 课程自动化 | 通过 | [exit-code.txt](../../runs/W51/P104/20261230T063219Z-contract.wpRlYc/exit-code.txt) · [argv.sh](../../runs/W51/P104/20261230T063219Z-contract.wpRlYc/argv.sh) · [stderr.log](../../runs/W51/P104/20261230T063219Z-contract.wpRlYc/stderr.log) |
+| 静态源码检查 | 通过 | [上游入口与解析结果](SOURCE_INDEX.md) |
 
 [README.md](README.md) · [SOURCE_MAP.md](SOURCE_MAP.md) · [ENV.md](ENV.md) · [EXPERIMENT.md](EXPERIMENT.md) · [LICENSE_REVIEW.md](LICENSE_REVIEW.md) · [source_scope.txt](source_scope.txt)
 
