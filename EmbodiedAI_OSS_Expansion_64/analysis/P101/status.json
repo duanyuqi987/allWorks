@@ -1,0 +1,63 @@
+{
+  "week": "W50",
+  "project_id": "P101",
+  "commit": "ad7eb074b8a3e46ba52ab48dd655369119a9d12c",
+  "source_ref": "refs/tags/v6.3.0",
+  "repo_path": "repos/P101",
+  "checkout_mode": "sparse",
+  "checked_out_files": 160,
+  "tracked_files": 8851,
+  "mode": "simulator",
+  "runtime": {
+    "distribution": "isaacsim==4.5.0.0",
+    "build": "4.5.0-rc.36+release.19112.f59b3005.gl",
+    "python": "3.10.20",
+    "driver": "595.112.13",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "official_example_blob": "20fb87b77f01ea286d93af8fefb1490d0456a7c3",
+    "upstream_tests_origin": "Isaac Sim 4.5 安装包内的 isaacsim.core.api 仿真上下文原生测试"
+  },
+  "analysis": "passed",
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "固定 6.3 Git 提交的官方原版 Hello World 在 Isaac Sim 4.5.0.0 完成 100 次 Kit 更新。CPU PhysX 合成立方体完成 240 步，首次触地 0.5083 s，末段平均支撑力 9.8100 N。4 个离线测试和 4.5 发行包里 2 个上游仿真上下文测试通过。6.3 二进制匹配运行及传感器和桥接用例待验证。",
+  "limits": [
+    "官方 6.3 Git 示例与 4.5 二进制组合验证，无头环境只核对了 Vulkan 活动设备。",
+    "4.5 原生上游测试随已安装的软件包分发，与 6.3 Git 源码使用不同版本证据。",
+    "无头 CPU PhysX 场景使用合成几何和接触力。"
+  ],
+  "blockers": [],
+  "evidence": {
+    "environment": [
+      "runs/W50/P101/20261230T070812Z-env.Pd0DIo/exit-code.txt",
+      "runs/W50/P101/20261230T070812Z-env.Pd0DIo/stdout.log"
+    ],
+    "analysis": [
+      "analysis/P101/SOURCE_MAP.md",
+      "analysis/P101/source_scope.txt",
+      "analysis/P101/LICENSE_REVIEW.md"
+    ],
+    "offline": [
+      "runs/W50/P101/20261230T070813Z-offline.HnPc9I/exit-code.txt",
+      "runs/W50/P101/20261230T070813Z-offline.HnPc9I/stderr.log"
+    ],
+    "official": [
+      "runs/W50/P101/20261230T070813Z-official.I9vt9x/exit-code.txt",
+      "runs/W50/P101/20261230T070813Z-official.I9vt9x/example-blob.txt",
+      "runs/W50/P101/20261230T070813Z-official.I9vt9x/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W50/P101/20261230T070821Z-upstream-test.X9Gkvs/exit-code.txt",
+      "runs/W50/P101/20261230T070821Z-upstream-test.X9Gkvs/metrics.json"
+    ],
+    "automation": [
+      "runs/W50/P101/20261230T070816Z-contract.kpyx1X/exit-code.txt",
+      "runs/W50/P101/20261230T070816Z-contract.kpyx1X/metrics.json",
+      "runs/W50/P101/20261230T070816Z-contract.kpyx1X/trace.json",
+      "labs/P101/verify.sh"
+    ]
+  }
+}

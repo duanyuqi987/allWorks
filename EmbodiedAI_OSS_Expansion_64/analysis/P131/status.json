@@ -1,0 +1,40 @@
+{
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "offline": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "summary": "RSL-RL 6.1.0 固定源码在 CPU 完成 PPO 官方学习夹具 5 项，全套 297 项通过、12 项跳过，存储测试 42 项。课程两轮学习的同种子参数差为 0。",
+  "blockers": [],
+  "evidence": {
+    "environment": [
+      "runs/W60/P131/20261230T065027Z-env.UEhnPF/exit-code.txt",
+      "runs/W60/P131/20261230T065027Z-env.UEhnPF/stdout.log",
+      "runs/W60/P131/20261230T065027Z-env.UEhnPF/argv.sh"
+    ],
+    "official": [
+      "runs/W60/P131/20261230T064422Z-official.mRkriH/exit-code.txt",
+      "runs/W60/P131/20261230T064422Z-official.mRkriH/stdout.log",
+      "runs/W60/P131/20261230T064422Z-official.mRkriH/argv.sh"
+    ],
+    "upstream_tests": [
+      "runs/W60/P131/20261230T065027Z-upstream-test.2uhL53/exit-code.txt",
+      "runs/W60/P131/20261230T065027Z-upstream-test.2uhL53/stdout.log",
+      "runs/W60/P131/20261230T065027Z-upstream-test.2uhL53/argv.sh"
+    ],
+    "offline": [
+      "runs/W60/P131/20261230T065027Z-offline.gacUIV/exit-code.txt",
+      "runs/W60/P131/20261230T065027Z-offline.gacUIV/stdout.log",
+      "runs/W60/P131/20261230T065027Z-offline.gacUIV/argv.sh"
+    ],
+    "automation": [
+      "runs/W60/P131/20261230T065027Z-contract.H5O5Ji/exit-code.txt",
+      "runs/W60/P131/20261230T065027Z-contract.H5O5Ji/stdout.log",
+      "runs/W60/P131/20261230T065027Z-contract.H5O5Ji/argv.sh"
+    ],
+    "analysis": [
+      "analysis/P131/SOURCE_MAP.md"
+    ]
+  }
+}

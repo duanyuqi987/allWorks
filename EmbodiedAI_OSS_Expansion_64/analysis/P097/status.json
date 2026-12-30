@@ -1,0 +1,40 @@
+{
+  "environment": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "offline": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "summary": "原版摆杆基准两世界各 16 步，数学测试 29 项通过。Warp CPU/CUDA 与原生 MuJoCo 的 qpos 最大差约 3.12e-7，批内世界差为 0。",
+  "evidence": {
+    "environment": [
+      "runs/W49/P097/20261230T065646Z-env.HnkA33/exit-code.txt",
+      "runs/W49/P097/20261230T065646Z-env.HnkA33/argv.sh",
+      "runs/W49/P097/20261230T065646Z-env.HnkA33/stdout.log"
+    ],
+    "official": [
+      "runs/W49/P097/20261230T065741Z-official.anSVxs/exit-code.txt",
+      "runs/W49/P097/20261230T065741Z-official.anSVxs/argv.sh",
+      "runs/W49/P097/20261230T065741Z-official.anSVxs/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W49/P097/20261230T065646Z-upstream-test.FhqbWj/exit-code.txt",
+      "runs/W49/P097/20261230T065646Z-upstream-test.FhqbWj/argv.sh",
+      "runs/W49/P097/20261230T065646Z-upstream-test.FhqbWj/stdout.log"
+    ],
+    "offline": [
+      "runs/W49/P097/20261230T070036Z-offline.6k1Jx9/exit-code.txt",
+      "runs/W49/P097/20261230T070036Z-offline.6k1Jx9/argv.sh",
+      "runs/W49/P097/20261230T070036Z-offline.6k1Jx9/stdout.log"
+    ],
+    "automation": [
+      "runs/W49/P097/20261230T070036Z-contract.yWqDkr/exit-code.txt",
+      "runs/W49/P097/20261230T070036Z-contract.yWqDkr/argv.sh",
+      "runs/W49/P097/20261230T070036Z-contract.yWqDkr/stdout.log"
+    ],
+    "analysis": [
+      "analysis/P097/SOURCE_MAP.md"
+    ]
+  },
+  "blockers": []
+}

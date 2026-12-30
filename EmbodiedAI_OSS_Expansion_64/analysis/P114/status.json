@@ -1,0 +1,40 @@
+{
+  "environment": "passed",
+  "official": "passed",
+  "offline": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "summary": "Pinocchio 4.1.0 的原版六轴示例和 8 项上游绑定测试通过。16 组 RNEA/ABA 最大加速度残差 4.885e-15，质量矩阵均为正定。",
+  "blockers": [],
+  "evidence": {
+    "environment": [
+      "runs/W54/P114/20261230T070716Z-env.jMZVzt/exit-code.txt",
+      "runs/W54/P114/20261230T070716Z-env.jMZVzt/argv.sh",
+      "runs/W54/P114/20261230T070716Z-env.jMZVzt/stdout.log"
+    ],
+    "official": [
+      "runs/W54/P114/20261230T070857Z-official.143Y6y/exit-code.txt",
+      "runs/W54/P114/20261230T070857Z-official.143Y6y/argv.sh",
+      "runs/W54/P114/20261230T070857Z-official.143Y6y/stdout.log"
+    ],
+    "offline": [
+      "runs/W54/P114/20261230T071150Z-offline.479anU/exit-code.txt",
+      "runs/W54/P114/20261230T071150Z-offline.479anU/argv.sh",
+      "runs/W54/P114/20261230T071150Z-offline.479anU/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W54/P114/20261230T071050Z-upstream-test.qIUZI0/exit-code.txt",
+      "runs/W54/P114/20261230T071050Z-upstream-test.qIUZI0/argv.sh",
+      "runs/W54/P114/20261230T071050Z-upstream-test.qIUZI0/stdout.log"
+    ],
+    "automation": [
+      "runs/W54/P114/20261230T071150Z-contract.zGavsF/exit-code.txt",
+      "runs/W54/P114/20261230T071150Z-contract.zGavsF/argv.sh",
+      "runs/W54/P114/20261230T071150Z-contract.zGavsF/stdout.log"
+    ],
+    "analysis": [
+      "analysis/P114/SOURCE_MAP.md"
+    ]
+  }
+}

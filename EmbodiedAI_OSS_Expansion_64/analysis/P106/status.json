@@ -1,0 +1,59 @@
+{
+  "commit": "788fd0afb009ad48558ff1e51243cb92a1573c73",
+  "checkout": "passed",
+  "checkout_mode": "sparse",
+  "checked_out_files": 160,
+  "tracked_files": 1557,
+  "environment": "passed",
+  "analysis": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "summary": "SAPIEN 3.0.3 原版离屏示例用 Mesa llvmpipe 生成 128×128 RGB，六项 CPU 上游单测通过。课程滑轨十组目标最大误差 0.471 mm，落地球心高 0.05 m，RGB-D 内外参与合成几何一致，越界输入按预期拒绝。",
+  "blockers": [],
+  "runtime_release": {
+    "name": "sapien",
+    "version": "3.0.3",
+    "release_commit": "731622eac5b140b320076c8a1b6eb4b553c3ccd4",
+    "wheel_sha256": "9a5eb4dc2efdf9b451cdd77a955d45578a5d81474d4e98089bbc36eeb4a07e45",
+    "physics": "PhysX CPU",
+    "renderer": "Mesa llvmpipe LLVM 15.0.7"
+  },
+  "evidence": {
+    "analysis": [
+      "analysis/P106/SOURCE_MAP.md",
+      "runs/W51/P106/20261230T071112Z-build.aVmb8V/source-blobs.json"
+    ],
+    "environment": [
+      "runs/W51/P106/20261230T070900Z-env.2QW7xU/exit-code.txt",
+      "runs/W51/P106/20261230T070900Z-env.2QW7xU/assets.sha256",
+      "runs/W51/P106/20261230T071200Z-env.Ysb13z/exit-code.txt",
+      "runs/W51/P106/20261230T071200Z-env.Ysb13z/stdout.log"
+    ],
+    "offline": [
+      "runs/W51/P106/20261230T071454Z-offline.zTQKAB/exit-code.txt",
+      "runs/W51/P106/20261230T071454Z-offline.zTQKAB/argv.sh",
+      "runs/W51/P106/20261230T071454Z-offline.zTQKAB/metrics.json"
+    ],
+    "official": [
+      "runs/W51/P106/20261230T071355Z-official.YKXQ2R/exit-code.txt",
+      "runs/W51/P106/20261230T071355Z-official.YKXQ2R/argv.sh",
+      "runs/W51/P106/20261230T071355Z-official.YKXQ2R/metrics.json",
+      "runs/W51/P106/20261230T071355Z-official.YKXQ2R/sapien_offscreen.png"
+    ],
+    "upstream_tests": [
+      "runs/W51/P106/20261230T071214Z-upstream-test.2SbCHX/exit-code.txt",
+      "runs/W51/P106/20261230T071214Z-upstream-test.2SbCHX/argv.sh",
+      "runs/W51/P106/20261230T071214Z-upstream-test.2SbCHX/stderr.log"
+    ],
+    "automation": [
+      "runs/W51/P106/20261230T071454Z-contract.TMNhJ9/exit-code.txt",
+      "runs/W51/P106/20261230T071454Z-contract.TMNhJ9/metrics.json",
+      "runs/W51/P106/20261230T071454Z-contract.tokcEL/exit-code.txt",
+      "runs/W51/P106/20261230T071454Z-contract.tokcEL/metrics.json",
+      "runs/W51/P106/20261230T071454Z-contract.PpAAkR/exit-code.txt",
+      "runs/W51/P106/20261230T071454Z-contract.PpAAkR/negative.log"
+    ]
+  }
+}

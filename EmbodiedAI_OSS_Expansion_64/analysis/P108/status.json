@@ -1,0 +1,58 @@
+{
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "summary": "Robosuite v1.5.0 的公开 PickPlaceCan 运行 6 步，7 维动作，0.30 s。课程状态回放最大绝对差 2.75 × 10⁻¹³，畸形维度被拒绝。固定检出与 v1.5.0 共用的原版 Lift 回放脚本通过 100 步逐元素精确比较。离线六项通过。",
+  "blockers": [
+    "固定检出 1.5.2 已分析并解析，运行用于 Robosuite v1.5.0 和 MuJoCo 3.2.6。1.5.2 要求 MuJoCo >=3.3.0，完整新版本运行待验证。",
+    "短动作序列到达回合时限，放置成功条件未满足。"
+  ],
+  "evidence": {
+    "analysis": [
+      "analysis/P108/SOURCE_MAP.md"
+    ],
+    "environment": [
+      "runs/W52/P108/20261230T064932Z-env.IeDFNf/exit-code.txt",
+      "runs/W52/P108/20261230T064932Z-env.IeDFNf/argv.sh",
+      "runs/W52/P108/20261230T064932Z-env.IeDFNf/result.json",
+      "runs/W52/P108/20261230T064932Z-env.IeDFNf/mounts.txt"
+    ],
+    "offline": [
+      "runs/W52/P108/20261230T064932Z-offline.JuegAt/exit-code.txt",
+      "runs/W52/P108/20261230T064932Z-offline.JuegAt/argv.sh",
+      "runs/W52/P108/20261230T064932Z-offline.JuegAt/stderr.log"
+    ],
+    "official": [
+      "runs/W52/P108/20261230T065147Z-official.d0CG5g/exit-code.txt",
+      "runs/W52/P108/20261230T065147Z-official.d0CG5g/argv.sh",
+      "runs/W52/P108/20261230T065147Z-official.d0CG5g/result.json",
+      "runs/W52/P108/20261230T065147Z-official.d0CG5g/trajectory.json"
+    ],
+    "upstream_tests": [
+      "runs/W52/P108/20261230T065247Z-upstream-test.NujyvT/exit-code.txt",
+      "runs/W52/P108/20261230T065247Z-upstream-test.NujyvT/argv.sh",
+      "runs/W52/P108/20261230T065247Z-upstream-test.NujyvT/stdout.log",
+      "runs/W52/P108/20261230T065247Z-upstream-test.NujyvT/test-source.txt"
+    ],
+    "automation": [
+      "runs/W52/P108/20261230T065151Z-contract.AXVFzS/exit-code.txt",
+      "runs/W52/P108/20261230T065151Z-contract.AXVFzS/argv.sh",
+      "runs/W52/P108/20261230T065151Z-contract.AXVFzS/result.json",
+      "runs/W52/P108/20261230T065151Z-contract.AXVFzS/trajectory.json"
+    ]
+  },
+  "runtime": {
+    "release": "v1.5.0",
+    "commit": "1a8701b90c07c6595ace4af9935d7c5ebe1baed3"
+  },
+  "fixed_source_execution": {
+    "commit": "5ce6643f3092639d08f7b0f90ed1c6a84f50552c",
+    "environment": "pending",
+    "official": "pending",
+    "automation": "pending",
+    "upstream_tests": "pending"
+  }
+}

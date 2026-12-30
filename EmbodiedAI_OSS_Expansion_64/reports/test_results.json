@@ -11,35 +11,35 @@
       "passed": 55
     },
     "environment": {
-      "passed": 6,
-      "pending": 49
+      "passed": 16,
+      "pending": 39
     },
     "analysis": {
-      "passed": 6,
-      "pending": 49
+      "passed": 16,
+      "pending": 39
     },
     "offline": {
-      "passed": 6,
-      "pending": 49
+      "passed": 16,
+      "pending": 39
     },
     "official": {
-      "passed": 6,
-      "pending": 49
+      "passed": 16,
+      "pending": 39
     },
     "upstream_tests": {
-      "passed": 6,
-      "pending": 49
+      "passed": 16,
+      "pending": 39
     },
     "automation": {
-      "passed": 6,
-      "pending": 49
+      "passed": 16,
+      "pending": 39
     }
   },
   "checkout_mode": {
     "sparse": 48,
     "full": 7
   },
-  "all_stages_passed": 6,
+  "all_stages_passed": 16,
   "source_audit": {
     "passed": 53,
     "failed": 2

@@ -155,6 +155,9 @@ unittest/packaging/cmake/CMakeLists.txt
 unittest/packaging/external/CMakeLists.txt
 unittest/packaging/pinocchio_header/CMakeLists.txt
 unittest/python/CMakeLists.txt
+unittest/python/bindings_aba.py
+unittest/python/bindings_rnea.py
 unittest/python/casadi/CMakeLists.txt
 unittest/python/pybind11/CMakeLists.txt
+unittest/python/test_case.py
 utils/CMakeLists.txt

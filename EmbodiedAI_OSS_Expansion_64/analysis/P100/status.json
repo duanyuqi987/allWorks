@@ -1,0 +1,40 @@
+{
+  "environment": "passed",
+  "official": "passed",
+  "offline": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "summary": "Newton 固定源码的 CPU 双摆完成默认 100 帧。114 个 CPU 上游用例与 224 个子测试通过，独立复跑两刚体位置和姿态序列的最大差为 0。",
+  "blockers": [],
+  "evidence": {
+    "environment": [
+      "runs/W50/P100/20261230T070237Z-env.jm7gP0/exit-code.txt",
+      "runs/W50/P100/20261230T070237Z-env.jm7gP0/argv.sh",
+      "runs/W50/P100/20261230T070237Z-env.jm7gP0/stdout.log"
+    ],
+    "official": [
+      "runs/W50/P100/20261230T070804Z-official.SSbeH6/exit-code.txt",
+      "runs/W50/P100/20261230T070804Z-official.SSbeH6/argv.sh",
+      "runs/W50/P100/20261230T070804Z-official.SSbeH6/stdout.log"
+    ],
+    "offline": [
+      "runs/W50/P100/20261230T071050Z-offline.oUyMGu/exit-code.txt",
+      "runs/W50/P100/20261230T071050Z-offline.oUyMGu/argv.sh",
+      "runs/W50/P100/20261230T071050Z-offline.oUyMGu/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W50/P100/20261230T070716Z-upstream-test.mNjA4a/exit-code.txt",
+      "runs/W50/P100/20261230T070716Z-upstream-test.mNjA4a/argv.sh",
+      "runs/W50/P100/20261230T070716Z-upstream-test.mNjA4a/stdout.log"
+    ],
+    "automation": [
+      "runs/W50/P100/20261230T071510Z-contract.Tjr9Eb/exit-code.txt",
+      "runs/W50/P100/20261230T071510Z-contract.Tjr9Eb/argv.sh",
+      "runs/W50/P100/20261230T071510Z-contract.Tjr9Eb/stdout.log"
+    ],
+    "analysis": [
+      "analysis/P100/SOURCE_MAP.md"
+    ]
+  }
+}

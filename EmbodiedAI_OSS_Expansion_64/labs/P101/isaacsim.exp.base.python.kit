@@ -1,0 +1,26 @@
+[package]
+title = "Isaac Sim headless smoke"
+version = "0.1.0"
+
+[dependencies]
+"isaacsim.simulation_app" = {}
+"isaacsim.core.api" = {}
+"omni.kit.loop" = {}
+"omni.physx" = {}
+"omni.physx.tensors" = {}
+
+[settings]
+app.name = "Isaac-Sim-P101"
+app.version = "4.5.0"
+app.content.emptyStageOnStart = false
+app.enableStdoutOutput = true
+app.audio.enabled = false
+app.vulkan = true
+app.asyncRendering = false
+app.extensions.registryEnabled = false
+renderer.enabled = "rtx"
+isaac.startup.ros_bridge_extension = ""
+
+[settings.app.python]
+interceptSysStdOutput = false
+logSysStdOutput = false

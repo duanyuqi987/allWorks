@@ -127,9 +127,8 @@ def fetch_blobs(repo, ids):
             fetch_blobs(repo, ids[middle:])
 
 
-def checkout_sparse(repo, revision, scopes):
-    """检出文件清单完全可核对的源码子集，原始 Git 树保持可读。"""
-    files = selected_blobs(repo, revision, scopes)
+def materialize(repo, files):
+    """获取目标文件的 Git 对象并更新稀疏索引。"""
     if not files:
         raise ValueError("固定提交没有可安全检出的源码文件")
     local = set(git(repo, "cat-file", "--batch-all-objects", "--batch-check=%(objectname)").splitlines())
@@ -138,7 +137,27 @@ def checkout_sparse(repo, revision, scopes):
         fetch_blobs(repo, missing[start:start + 20])
     git(repo, "sparse-checkout", "set", "--no-cone", "--stdin",
         stdin="".join(f"/{blob.path}\n" for blob in files))
+
+
+def checkout_sparse(repo, revision, scopes):
+    """检出文件清单完全可核对的源码子集，原始 Git 树保持可读。"""
+    materialize(repo, selected_blobs(repo, revision, scopes))
     git(repo, "checkout", "--detach", revision, seconds=80)
+
+
+def expand_sources(repo, revision, prefixes):
+    """按用户的复现目录补齐源码与文本资源，并保留已有文件范围。"""
+    if git(repo, "status", "--porcelain") or git(repo, "rev-parse", "HEAD") != revision:
+        raise ValueError("扩展前的工作树包含修改或提交与锁不符")
+    if not all(SAFE_PATH.fullmatch(p) for p in prefixes):
+        raise ValueError("源码目录参数包含无效字符")
+    existing = {line[2:] for line in git(repo, "ls-files", "-t").splitlines() if line.startswith("H ")}
+    all_files = list(regular_blobs(repo, revision))
+    selected = [b for b in all_files if b.path in existing or any(
+        b.path == p or (b.path.startswith(p.rstrip("/") + "/") and Path(b.path).suffix in SOURCE_SUFFIXES)
+        for p in prefixes
+    )]
+    materialize(repo, selected)
 
 
 def fetch_checkout(destination, url, ref, revision, partial, scopes):

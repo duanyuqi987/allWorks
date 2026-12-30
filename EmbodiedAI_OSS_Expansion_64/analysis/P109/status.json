@@ -1,0 +1,62 @@
+{
+  "environment": "passed",
+  "offline": "passed",
+  "official": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "summary": "RoboCasa v0.2 的公开 OpenDrawer 在本机对应资产上运行 6 步，12 维动作，0.30 s。关闭默认初始化噪声后同种子短回合关节位置误差为零。原版测试加载单个白色水槽 MJCF，报告 0.0461 s。离线五项通过。",
+  "blockers": [
+    "固定检出 RoboCasa365 1.0.1 已分析并解析。有效运行来自 v0.2、Robosuite v1.5.0 和 MuJoCo 3.2.6，新版依赖及对应资产的环境待验证。",
+    "v0.2 原确定性测试仍因 Robosuite v1.5.0 移除 load_controller_config 在收集环节退出 1。上游测试通过证据限水槽加载选例。",
+    "六步零动作后抽屉未打开。示范数据、训练和策略检查点均未参与运行。"
+  ],
+  "evidence": {
+    "analysis": [
+      "analysis/P109/SOURCE_MAP.md"
+    ],
+    "environment": [
+      "runs/W52/P109/20261230T064932Z-env.tyhnrI/exit-code.txt",
+      "runs/W52/P109/20261230T064932Z-env.tyhnrI/argv.sh",
+      "runs/W52/P109/20261230T064932Z-env.tyhnrI/result.json",
+      "runs/W52/P109/20261230T064932Z-env.tyhnrI/mounts.txt"
+    ],
+    "offline": [
+      "runs/W52/P109/20261230T064932Z-offline.RyJKnc/exit-code.txt",
+      "runs/W52/P109/20261230T064932Z-offline.RyJKnc/argv.sh",
+      "runs/W52/P109/20261230T064932Z-offline.RyJKnc/stderr.log"
+    ],
+    "official": [
+      "runs/W52/P109/20261230T065247Z-official.TO04tP/exit-code.txt",
+      "runs/W52/P109/20261230T065247Z-official.TO04tP/argv.sh",
+      "runs/W52/P109/20261230T065247Z-official.TO04tP/result.json",
+      "runs/W52/P109/20261230T065247Z-official.TO04tP/trajectory.json"
+    ],
+    "upstream_tests": [
+      "runs/W52/P109/20261230T065300Z-upstream-test.HknaRV/exit-code.txt",
+      "runs/W52/P109/20261230T065300Z-upstream-test.HknaRV/argv.sh",
+      "runs/W52/P109/20261230T065300Z-upstream-test.HknaRV/stdout.log",
+      "runs/W52/P109/20261230T065300Z-upstream-test.HknaRV/test-source.txt",
+      "runs/W52/P109/20261230T065201Z-upstream-test.brrapW/exit-code.txt",
+      "runs/W52/P109/20261230T065201Z-upstream-test.brrapW/argv.sh",
+      "runs/W52/P109/20261230T065201Z-upstream-test.brrapW/stderr.log"
+    ],
+    "automation": [
+      "runs/W52/P109/20261230T065257Z-contract.xPXGNS/exit-code.txt",
+      "runs/W52/P109/20261230T065257Z-contract.xPXGNS/argv.sh",
+      "runs/W52/P109/20261230T065257Z-contract.xPXGNS/result.json",
+      "runs/W52/P109/20261230T065257Z-contract.xPXGNS/trajectory.json"
+    ]
+  },
+  "runtime": {
+    "release": "v0.2",
+    "commit": "756598a5be52e052339bb2d957426e39015c2afb"
+  },
+  "fixed_source_execution": {
+    "commit": "8471065f52d088a0070d310c0d6ed599d099089e",
+    "environment": "pending",
+    "official": "pending",
+    "automation": "pending",
+    "upstream_tests": "pending"
+  }
+}

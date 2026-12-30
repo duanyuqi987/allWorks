@@ -15,7 +15,7 @@ import subprocess
 import tempfile
 from urllib.parse import urlsplit
 
-from source_checkout import fetch_checkout, git, resolve as resolve_source
+from source_checkout import expand_sources, fetch_checkout, git, resolve as resolve_source
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -243,7 +243,7 @@ def resolve(only_baseline=False):
     print(result["summary"], "旧库身份待核", len(pending))
 
 
-def checkout(entry, previous, allow_large, sources, force_sparse):
+def checkout(entry, previous, allow_large, sources, force_sparse, includes):
     """验证或下载单个项目，返回实际工作树与证据。"""
     project, name = entry["project_id"], entry["canonical"]
     url = f"https://github.com/{name}.git"
@@ -270,6 +270,10 @@ def checkout(entry, previous, allow_large, sources, force_sparse):
                 record["initial_full_error"] = str(exc)[:600]
                 fetch_checkout(dest, url, ref, revision, True, setup.get("paths", []))
         record.setdefault("ref", previous.get("ref", "HEAD"))
+        if includes:
+            if previous.get("checkout_mode") != "sparse" or git(dest, "remote", "get-url", "origin") != url:
+                raise ValueError("源码补充要求已有锁定的稀疏检出")
+            expand_sources(dest, previous["sha"], includes)
         return verify_checkout(dest, url, record, previous)
     except (RuntimeError, ValueError, OSError, subprocess.TimeoutExpired) as exc:
         return dict(record, state="blocked", reason=str(exc)[:700])
@@ -295,7 +299,7 @@ def verify_checkout(dest, url, record, previous):
                 path=str(dest.relative_to(ROOT)), fetched_at=previous.get("fetched_at", now()))
 
 
-def download(ids, allow_large, force_sparse, workers):
+def download(ids, allow_large, force_sparse, workers, includes):
     """分批下载已确认且无重复的项目，只更新自有清单。"""
     manifest = read_json("resolved_manifest.json", {"records": []})
     records = [row for row in manifest["records"] if row["status"] == "new_verified"]
@@ -304,7 +308,7 @@ def download(ids, allow_large, force_sparse, workers):
     sources = read_json("source_scope.json", {})
     (ROOT / "repos").mkdir(exist_ok=True)
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        pending = [pool.submit(checkout, row, existing.get(row["project_id"], {}), allow_large, sources, force_sparse)
+        pending = [pool.submit(checkout, row, existing.get(row["project_id"], {}), allow_large, sources, force_sparse, includes)
                    for row in selected]
         for future in as_completed(pending):
             record = future.result()
@@ -321,14 +325,17 @@ def main():
     parser.add_argument("--ids", nargs="*", default=[])
     parser.add_argument("--allow-large", action="store_true")
     parser.add_argument("--sparse", action="store_true", help="只检出学习与用例所需的源码文件")
+    parser.add_argument("--include", nargs="+", help="给单个已检出的稀疏仓库补充用例目录")
     parser.add_argument("--workers", type=int, choices=range(1, 9), default=6, metavar="1–8")
     args = parser.parse_args()
     if args.action == "download":
+        if args.include and len(args.ids) != 1:
+            parser.error("--include 需要通过 --ids 指定一个仓库")
         cache = ROOT / "cache"
         cache.mkdir(exist_ok=True)
         with (cache / "download.lock").open("a") as lock:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-            download(set(args.ids), args.allow_large, args.sparse, args.workers)
+            download(set(args.ids), args.allow_large, args.sparse, args.workers, args.include or [])
     else:
         resolve(only_baseline=args.action == "baseline")
 

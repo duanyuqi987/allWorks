@@ -1,0 +1,40 @@
+{
+  "environment": "passed",
+  "official": "passed",
+  "offline": "passed",
+  "upstream_tests": "passed",
+  "automation": "passed",
+  "analysis": "passed",
+  "summary": "Gymnasium-Robotics 1.4.3 的 FetchReach-v4 原版环境实跑 50 步。课程终点误差 0.523 mm，同种子指标一致，所选上游 8 项测试通过。",
+  "blockers": [],
+  "evidence": {
+    "environment": [
+      "runs/W52/P111/20261230T070316Z-env.opzDQ2/exit-code.txt",
+      "runs/W52/P111/20261230T070316Z-env.opzDQ2/argv.sh",
+      "runs/W52/P111/20261230T070316Z-env.opzDQ2/stdout.log"
+    ],
+    "official": [
+      "runs/W52/P111/20261230T070352Z-official.mXPlhv/exit-code.txt",
+      "runs/W52/P111/20261230T070352Z-official.mXPlhv/argv.sh",
+      "runs/W52/P111/20261230T070352Z-official.mXPlhv/stdout.log"
+    ],
+    "offline": [
+      "runs/W52/P111/20261230T070944Z-offline.H8uZ7b/exit-code.txt",
+      "runs/W52/P111/20261230T070944Z-offline.H8uZ7b/argv.sh",
+      "runs/W52/P111/20261230T070944Z-offline.H8uZ7b/stdout.log"
+    ],
+    "upstream_tests": [
+      "runs/W52/P111/20261230T070620Z-upstream-test.y0IKiM/exit-code.txt",
+      "runs/W52/P111/20261230T070620Z-upstream-test.y0IKiM/argv.sh",
+      "runs/W52/P111/20261230T070620Z-upstream-test.y0IKiM/stdout.log"
+    ],
+    "automation": [
+      "runs/W52/P111/20261230T070352Z-contract.3IuUSX/exit-code.txt",
+      "runs/W52/P111/20261230T070352Z-contract.3IuUSX/argv.sh",
+      "runs/W52/P111/20261230T070352Z-contract.3IuUSX/stdout.log"
+    ],
+    "analysis": [
+      "analysis/P111/SOURCE_MAP.md"
+    ]
+  }
+}
