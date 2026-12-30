@@ -2,28 +2,42 @@
   "week": "W09",
   "project": "P042",
   "commit": "a1b694b83e633c2cb6115b9063d940a687759392",
-  "official_mode": null,
+  "official_mode": "cuda",
   "checkout": "passed",
-  "environment": "pending",
+  "environment": "passed",
   "analysis": "passed",
-  "official": "blocked",
-  "automation": "pending",
-  "upstream_tests": "pending",
-  "blockers": [
-    "官方 RGB-D 位姿入口在初始化阶段使用 CUDA。工作站驱动探针退出 9。",
-    "识别到 RTX 5080（PCI 10de:2c02）。活动内核 6.8.0-149-generic 未绑定 NVIDIA 模块，nvidia-smi 退出 9。NoNewPrivs=1 阻止本会话提权，驱动尚未安装。"
-  ],
+  "official": "passed",
+  "automation": "passed",
+  "upstream_tests": "not_applicable",
+  "summary": "RTX 5080 上原版 mustard0 用官方权重完成首帧注册和次帧跟踪，252 个注册候选完成打分。两份对象到相机位姿通过刚体矩阵断言，帧间变化 0.4902 mm、1.4748°。课程空掩膜和未初始化跟踪负例通过。",
+  "blockers": [],
   "evidence": {
     "checkout": [
       "projects/W09/P042/checkout.json"
     ],
-    "official": [
-      "projects/W09/P042/reproduction.md",
-      "reports/nvidia-driver-20261230.md",
-      "reports/gpu-prerequisites.md"
+    "environment": [
+      "runs/W09/P042/20261230T064844Z-env.rPHuV6/stdout.log",
+      "runs/W09/P042/20261230T065214Z-env.OZVzM3/stdout.log",
+      "runs/W09/P042/20261230T070106Z-env.coj6DC/stdout.log",
+      "runs/W09/P042/20261230T065134Z-build.iK0Xct/stdout.log",
+      "runs/W09/P042/20261230T065612Z-build.7mf6xX/stdout.log",
+      "runs/W09/P042/20261230T070552Z-upstream-test.ECEHgH/stdout.log"
     ],
     "analysis": [
       "projects/W09/P042/source.md"
+    ],
+    "official": [
+      "runs/W09/P042/20261230T070529Z-official.uM3Ggk/exit-code.txt",
+      "runs/W09/P042/20261230T070529Z-official.uM3Ggk/metrics.json",
+      "runs/W09/P042/20261230T070529Z-official.uM3Ggk/demo/ob_in_cam/1581120424100262102.txt",
+      "runs/W09/P042/20261230T070529Z-official.uM3Ggk/demo/ob_in_cam/1581120424148532296.txt"
+    ],
+    "upstream_tests": [
+      "projects/W09/P042/source.md"
+    ],
+    "automation": [
+      "runs/W09/P042/20261230T065612Z-contract.Vf2QtQ/stdout.log",
+      "runs/W09/P042/20261230T065612Z-contract.Vf2QtQ/exit-code.txt"
     ]
   }
 }

@@ -1,0 +1,12 @@
+{
+  "week": "W09",
+  "project": "P039",
+  "commit": "6e8806816b533e4d13ddbb95ffa907b797060a62",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "mode": "cuda",
+  "upstream": "https://github.com/NVlabs/FoundationStereo.git",
+  "source_ref": "refs/heads/master",
+  "runtime": "Ubuntu 22.04，Python 3.11，PyTorch 2.7.0+cu128，RTX 5080，作者 ViT-S 11-33-40",
+  "environment_evidence": "runs/W09/P039/20261230T065311Z-build.hOWRlh/pip-freeze.txt",
+  "checked_at": "2026-12-30T15:14:05+08:00"
+}

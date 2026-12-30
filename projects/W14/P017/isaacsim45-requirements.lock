@@ -1,0 +1,4 @@
+# Isaac Lab v2.3.1 在已安装的 Isaac Sim 4.5 上的 Cartpole 运行依赖。
+flatdict==4.0.1 --hash=sha256:cd32f08fd31ed21eb09ebc76f06b6bd12046a24f77beb1fd0281917e47f26742
+gymnasium==1.2.0 --hash=sha256:fc4a1e4121a9464c29b4d7dc6ade3fbeaa36dea448682f5f71a6d2c17489ea76
+rsl-rl-lib==3.0.1 --hash=sha256:89ac8b1792cf542b4ade9487b4fd44d6b42112a852fa59c903704b180ae08adc

@@ -4,11 +4,14 @@
   "url": "https://github.com/isaac-sim/IsaacLab.git",
   "course_path": "weeks/W14/P017_isaaclab",
   "status": "passed",
-  "ref": "refs/heads/main",
-  "commit": "9ac1da9d12192428ccf6f27a22f057e5aa812655",
-  "selection": "默认分支源码快照，发行环境待按用例选定",
-  "remote_refs": "ref: refs/heads/main\tHEAD\n9ac1da9d12192428ccf6f27a22f057e5aa812655\tHEAD",
-  "run": "runs/W14/P017/20261229T095819Z-fetch.Bg4fNP",
+  "ref": "refs/tags/v2.3.1",
+  "commit": "5c2ec81cb17532d32f7922dd7fcaae40d123b71a",
+  "selection": "使用与本机 Isaac Sim 4.5 兼容的上游发行标签，默认分支快照另有锁定记录",
+  "remote_refs": "5c2ec81cb17532d32f7922dd7fcaae40d123b71a\trefs/tags/v2.3.1",
+  "run": "runs/W14/P017/20261230T064905Z-fetch.bsijSf",
   "previous_errors": [],
-  "checked_at": "2026-12-29T17:58:29+08:00"
+  "checked_at": "2026-12-30T14:50:07+08:00",
+  "repo_path": "upstream/W14/P017-2.3.1",
+  "materialized_paths": 1033,
+  "tree_paths": 1817
 }

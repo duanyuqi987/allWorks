@@ -81,6 +81,7 @@ def main():
     parser.add_argument("size", type=int)
     parser.add_argument("checksum")
     parser.add_argument("--algorithm", choices=("sha256", "sha1"), default="sha256")
+    parser.add_argument("--workers", type=int, choices=range(1, 17), default=6, metavar="1–16")
     args = parser.parse_args()
     digest_pattern = {"sha256": r"[a-f0-9]{64}", "sha1": r"[a-f0-9]{40}"}[args.algorithm]
     if (urlsplit(args.url).scheme != "https" or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._+-]*", args.filename)
@@ -93,7 +94,7 @@ def main():
         cache = root / "cache" / project / "ranges" / args.checksum
         cache.mkdir(parents=True, exist_ok=True)
         fetch = partial(download_chunk, size=args.size, url=args.url, cache=cache)
-        with ThreadPoolExecutor(max_workers=6) as pool:
+        with ThreadPoolExecutor(max_workers=args.workers) as pool:
             parts = list(pool.map(fetch, range(0, args.size, CHUNK)))
         assemble(destination, parts, args.size, args.algorithm, args.checksum)
     if destination.stat().st_size != args.size or file_digest(destination, args.algorithm) != args.checksum:

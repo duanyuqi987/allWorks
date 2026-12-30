@@ -1,0 +1,81 @@
+{
+  "week": "W09",
+  "project": "P042",
+  "upstream": "https://github.com/NVlabs/FoundationPose.git",
+  "source_ref": "refs/heads/main",
+  "commit": "a1b694b83e633c2cb6115b9063d940a687759392",
+  "checked_at": "2026-12-30T15:06:05+08:00",
+  "mode": "cuda",
+  "host": "Ubuntu 22.04.5 x86_64",
+  "runtime": {
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "driver": "595.112.13",
+    "compute_capability": "12.0",
+    "compiler": "GCC 12.3.0",
+    "cuda_toolkit": "12.8.1",
+    "nvcc": "12.8.93",
+    "cudart": "12.8.90",
+    "cccl": "12.8.90",
+    "python": "3.11.16",
+    "base_python": "/home/ps/anaconda3/envs/point2pose/bin/python",
+    "venv": "envs/P042/venv",
+    "packages": {
+      "torch": "2.7.0+cu128",
+      "torchvision": "0.22.0+cu128",
+      "numpy": "2.1.3",
+      "scipy": "1.15.2",
+      "open3d": "0.19.0",
+      "opencv-python": "4.11.0.86",
+      "trimesh": "4.6.9",
+      "kornia": "0.8.3",
+      "omegaconf": "2.3.0",
+      "h5py": "3.15.1",
+      "ruamel.yaml": "0.18.16",
+      "transformations": "2025.8.1",
+      "pybind11": "2.13.6",
+      "warp-lang": "1.14.0",
+      "ninja": "1.13.2",
+      "nvidia-cublas-cu12": "12.8.3.14",
+      "nvidia-cusparse-cu12": "12.5.7.53",
+      "nvidia-cusolver-cu12": "11.7.2.55"
+    },
+    "nvdiffrast": {
+      "version": "0.3.5",
+      "upstream": "https://github.com/NVlabs/nvdiffrast.git",
+      "commit": "20c4135fda78ae29d7658bea28b6c1d5b5e103e5",
+      "evidence": "runs/W09/P042/20261230T070106Z-env.coj6DC/stdout.log"
+    },
+    "pytorch3d": {
+      "version": "0.7.9",
+      "upstream": "https://github.com/facebookresearch/pytorch3d.git",
+      "commit": "33824be3cbc87a7dd1db0f6a9a9de9ac81b2d0ba",
+      "native_extension": "cpu",
+      "evidence": "runs/W09/P042/20261230T065134Z-build.iK0Xct/stdout.log"
+    },
+    "cuda_evidence": "runs/W09/P042/20261230T064444Z-fetch.8lc0kY/payloads.json",
+    "ninja_evidence": "runs/W09/P042/20261230T070045Z-env.N6Np6v/stdout.log",
+    "warp_evidence": "runs/W09/P042/20261230T064719Z-env.JJ7xBf/warp-local-source.json"
+  },
+  "inputs": {
+    "sequence": "mustard0",
+    "range_manifest": "runs/W09/P042/20261230T065134Z-fetch.7osYq7/mustard-inputs.json",
+    "rgb_frames": ["1581120424100262102", "1581120424148532296"],
+    "source": "https://github.com/NVlabs/FoundationPose/blob/a1b694b83e633c2cb6115b9063d940a687759392/readme.md#data-prepare",
+    "weights_manifest": "runs/W09/P042/20261230T065724Z-fetch.WEcduP/payloads.json",
+    "checkpoints": {
+      "refiner": {
+        "run": "2023-10-28-18-33-37",
+        "file": "assets/P042/weights/2023-10-28-18-33-37/model_best.pth",
+        "bytes": 68220109,
+        "local_sha256": "774700586ddc435d408fc01c9809c43e151232936369dfbea0f0f964ba471d60"
+      },
+      "scorer": {
+        "run": "2024-01-11-20-02-45",
+        "file": "assets/P042/weights/2024-01-11-20-02-45/model_best.pth",
+        "bytes": 190229389,
+        "local_sha256": "81924d384bf5c26c646ee4783104982ae3d1e049c181c36641b6a7aeae494c26"
+      }
+    }
+  },
+  "official_evidence": "runs/W09/P042/20261230T070529Z-official.uM3Ggk/metrics.json"
+}

@@ -44,3 +44,6 @@
 | 14:45:38 | Mobile MCP 需要从空列表推进到应用交互 | 已确认原工作环境无测试设备，Android 工具和镜像分段下载完成 | 使用本机 KVM、隔离网络与无头 API 34，编译课程计数器并执行 MCP 交互 | [P080 复现](../projects/W43/P080/reproduction.md) | 两个独立模拟器的计数均由 0 变为 1，无效点击均被拒绝 | 模拟器用例通过 |
 | 14:47:35 | SAM 3 恢复驱动后仍无法运行官方权重 | 已确认 CUDA 张量通过，匿名访问官方权重返回 HTTP 401 | 保留同版本权重访问探针及 GPU 运行证据 | [P034 复现](../projects/W06/P034/reproduction.md) | 128 元素 CUDA 求和为 256，权重访问退出 1 | 待获得官方权重授权 |
 | 14:50:27 | RSL-RL 全套测试的 ONNX 导出失败 | 已确认旧 ONNXScript 缺接口，升级后继承的旧 W&B 描述符与新 Protobuf 冲突 | 独立覆盖层锁定导出依赖，并为课程进程启用 Protobuf 的 Python 实现 | [P131 环境](../EmbodiedAI_OSS_Expansion_64/analysis/P131/ENV.md) | 复跑 297 项通过、12 项跳过，PPO 同种子最大参数差为 0 | 当前案例通过 |
+| 14:58:48 | Isaac Lab 默认源码与本机运行时主版本不同 | 已确认默认源码面向 Isaac Sim 6.3，工作站已有可运行的 Isaac Sim 4.5 | 为同一上游的兼容发行版建立固定检出和独立环境，短训后冷启动回放两次 | [P017 复现](../projects/W14/P017/reproduction.md) | 官方两环境 Cartpole 训练 32 步，上游 6 项通过，回放的五项轨迹最大差为 0 | v2.3.1 通过，默认 3.1 待配套运行时 |
+| 15:05:29 | FoundationPose 原 CUDA 插件需匹配 Blackwell | 已确认本机 PyTorch 为 cu128，旧容器和缺头文件的本地构建不能覆盖当前显卡 | 按 CUDA 12.8.1 构建独立扩展，核验作者权重及 RGB-D 样例 | [P042 复现](../projects/W09/P042/reproduction.md) | 官方两帧完成注册和跟踪，首帧 252 个位姿候选实际评分 | 当前 CUDA 案例通过 |
+| 15:10:50 | FoundationStereo 检查点包含默认权重模式未放行的配置元数据 | 已确认受限反序列化拒绝 NumPy 标量和 OmegaConf 配置元数据 | 核验作者检查点 SHA-256，保持 weights_only 并显式允许本例需要的基础数据类型 | [P039 复现](../projects/W09/P039/reproduction.md) | 官方双目产生 117,465 点，独立复跑有效深度最大绝对差为 0 | 当前 CUDA 案例通过 |

@@ -1,29 +1,54 @@
 {
   "week": "W14",
   "project": "P017",
-  "commit": "9ac1da9d12192428ccf6f27a22f057e5aa812655",
-  "official_mode": null,
+  "commit": "5c2ec81cb17532d32f7922dd7fcaae40d123b71a",
+  "release": "v2.3.1",
+  "official_mode": "cuda",
   "checkout": "passed",
-  "environment": "pending",
+  "environment": "passed",
   "analysis": "passed",
-  "official": "blocked",
-  "automation": "pending",
-  "upstream_tests": "pending",
-  "blockers": [
-    "W14 指定的 GPU 并行训练及 CUDA Cartpole 确定性对照待驱动可用。Newton CPU 单测仍待部署。",
-    "识别到 RTX 5080（PCI 10de:2c02）。活动内核 6.8.0-149-generic 未绑定 NVIDIA 模块，nvidia-smi 退出 9。NoNewPrivs=1 阻止本会话提权，驱动尚未安装。"
-  ],
+  "official": "passed",
+  "automation": "passed",
+  "upstream_tests": "passed",
+  "summary": "Isaac Lab v2.3.1 + Isaac Sim 4.5 在 RTX 5080 完成官方 Cartpole 两环境、32 步、一轮 PPO。回放校验 PhysX GPU 动力学实际启用，两次同种子各完成 20 步并触发 6 次重置，逐步指标最大绝对差为 0。上游原始仿真上下文测试 6 项通过。默认分支 3.1.0（9ac1da9）已锁定并完成源码导读，Isaac Sim 6.3 和 Newton 后端尚待该版本运行时。",
+  "blockers": [],
+  "default_branch": {
+    "commit": "9ac1da9d12192428ccf6f27a22f057e5aa812655",
+    "source": "projects/W14/P017/checkout-initial.json",
+    "analysis": "passed",
+    "environment": "blocked",
+    "official": "pending",
+    "upstream_tests": "pending",
+    "reason": "本机已安装的 Isaac Sim 4.5 与默认分支的 Isaac Sim 6.3 目标不匹配，该提交所需的 Newton 和 Warp 环境尚未建立。"
+  },
   "evidence": {
     "checkout": [
-      "projects/W14/P017/checkout.json"
+      "projects/W14/P017/checkout.json",
+      "runs/W14/P017/20261230T064905Z-fetch.bsijSf/exit-code.txt"
     ],
-    "official": [
-      "projects/W14/P017/reproduction.md",
-      "reports/nvidia-driver-20261230.md",
-      "reports/gpu-prerequisites.md"
+    "environment": [
+      "runs/W14/P017/20261230T065840Z-build.LPypb5/stdout.log",
+      "runs/W14/P017/20261230T065841Z-env.H0nQBn/stdout.log",
+      "projects/W14/P017/cartpole-assets.sha256"
     ],
     "analysis": [
-      "projects/W14/P017/source.md"
+      "projects/W14/P017/source.md",
+      "projects/W14/P017/source-index.md"
+    ],
+    "official": [
+      "runs/W14/P017/20261230T065842Z-official.Vbdryc/metrics.json",
+      "runs/W14/P017/20261230T065842Z-official.Vbdryc/stdout.log",
+      "projects/W14/P017/reproduction.md"
+    ],
+    "upstream_tests": [
+      "runs/W14/P017/20261230T065900Z-upstream-test.6DE8vu/stdout.log",
+      "runs/W14/P017/20261230T065900Z-upstream-test.6DE8vu/junit.xml"
+    ],
+    "automation": [
+      "runs/W14/P017/20261230T065848Z-contract.SuohpC/metrics.json",
+      "runs/W14/P017/20261230T065848Z-contract.SuohpC/first.json",
+      "runs/W14/P017/20261230T065848Z-contract.SuohpC/second.json",
+      "projects/W14/P017/verify.sh"
     ]
   }
 }

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>P017 Isaac Lab 2026-12-30 验证记录</title>
+<h1>P017 Isaac Lab 验证记录</h1>
+
+<h2><time datetime="2026-12-30T15:00:55+08:00">2026-12-30 15:00:55 +08:00</time></h2>
+<p>锁定与本机 Isaac Sim 4.5 兼容的 Isaac Lab v2.3.1 发行版。补齐 Cartpole 的环境准备、版本与模型哈希检查、官方训练、检查点回放和上游仿真上下文测试。默认分支 3.1 继续保留源码锁，运行需另配 Isaac Sim 6.3 或对应 Newton 环境。</p>
+<p>涉及 <a href="../checkout.json">发行版锁</a>、<a href="../verify.sh">验收入口</a>、<a href="../source.md">源码导读</a>、<a href="../reproduction.md">复现说明</a>、<a href="../status.md">阶段状态</a>。</p>
+
+<table>
+  <caption>复验结果，时间为 UTC+8</caption>
+  <thead><tr><th>时间</th><th>测试对象</th><th>命令或入口</th><th>配置或模型</th><th>场景</th><th>结果</th><th>关键指标</th><th>结论及后续</th></tr></thead>
+  <tbody>
+    <tr><td>14:58:40</td><td>隔离准备</td><td><code>verify.sh prepare</code></td><td>本地包与 USD 缓存</td><td>离线准备</td><td>通过</td><td>三个 USD 的 SHA-256 匹配</td><td>可从现有缓存重复准备。<a href="../../../../runs/W14/P017/20261230T065840Z-build.LPypb5/stdout.log">日志</a></td></tr>
+    <tr><td>14:58:41</td><td>CUDA 探针</td><td><code>verify.sh env</code></td><td>RTX 5080，CUDA 13.0</td><td>实际张量运算</td><td>通过</td><td>平方和 140</td><td>设备架构 sm_120。<a href="../../../../runs/W14/P017/20261230T065841Z-env.H0nQBn/stdout.log">日志</a></td></tr>
+    <tr><td>14:58:42</td><td>官方短训练</td><td><code>verify.sh official</code></td><td>Cartpole，种子 42，PPO</td><td>GPU、无头、两个环境</td><td>通过</td><td>32 步，检查点 45,575 字节</td><td>一轮采样及优化完成，进入检查点回放。<a href="../../../../runs/W14/P017/20261230T065842Z-official.Vbdryc/metrics.json">指标</a></td></tr>
+    <tr><td>14:58:48</td><td>检查点回放</td><td><code>verify.sh contract &lt;正式运行目录名&gt;</code></td><td>本轮检查点及 GPU PhysX</td><td>两个独立进程，每次两环境各 20 步</td><td>通过</td><td>每次 6 次重置，五项最大绝对差为 0</td><td>同种子回放可复现。<a href="../../../../runs/W14/P017/20261230T065848Z-contract.SuohpC/metrics.json">指标</a></td></tr>
+    <tr><td>14:59:00</td><td>上游测试</td><td><code>verify.sh upstream-test</code></td><td>发行版原生 pytest 配置</td><td>仿真上下文</td><td>通过</td><td>6 通过，66 条 TorchScript 弃用提示</td><td>六个用例退出 0。<a href="../../../../runs/W14/P017/20261230T065900Z-upstream-test.6DE8vu/junit.xml">JUnit</a></td></tr>
+  </tbody>
+</table>
